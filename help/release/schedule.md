@@ -29,11 +29,11 @@ In addition to the scheduled quality, security, and beta patches listed on this 
 
 Adobe Commerce patch releases are released based on the following guidelines:
 
-- **Isolated security patch file**—Individual, non-cumulative [security patch files](versioning-policy.md#isolated-security-patch-file) are released independently to enable faster remediation and are incorporated into the next full security patch. To apply an isolated security patch file, customers must be on the latest security-only patch release (the latest -p version) for their supported release line, as isolated security fixes are tested exclusively against that version.
+- **Isolated security patch file**—Individual, non-cumulative [security patch files](versioning-policy.md#isolated-security-patch-file) are released only for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their respective [security-only transitional periods](lifecycle-policy.md#security-only-transitional-period). These files provide limited security fixes and do not include quality fixes. Customers must be on the latest security patch release (the latest `-p` version) for their release line, as isolated security fixes are tested exclusively against that version. Isolated security patch files are not released for release lines in standard or extended support.
 
-- **Security patches**—At minimium, [security patches](versioning-policy.md#security-patch-release) are released annually for all [supported](lifecycle-policy.md) release lines. These patches include all previously released security, compliance, and quality hotfixes.  Adobe may release additional security patches if necessary, but it is not guaranteed.
+- **Security patches**—[Security patches](versioning-policy.md#security-patch-release) (`-p` releases) are released monthly for all Adobe Commerce release lines in [standard or extended support](lifecycle-policy.md). These cumulative patches include all previously released security, compliance, and quality hotfixes for the applicable release line.
 
-- **Patch**—A full [patch](versioning-policy.md#patch-release) for the Adobe Commerce 2.4.x LTS release line (3-year support period) is released annually (May).
+- **Patch**—A full [patch](versioning-policy.md#patch-release) for the Adobe Commerce 2.4.x LTS release line (3-year support period) is released annually.
 
 - **Alpha patches**–One [alpha patch](versioning-policy.md#alpha-patch-release) for Adobe Commerce 2.4.x LTS release line is released annually.
 
