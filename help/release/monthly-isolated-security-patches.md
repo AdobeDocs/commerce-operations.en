@@ -60,7 +60,7 @@ During this period, isolated security patch files replace monthly `-pN` releases
 | 2.4.4 | May 31, 2027 |
 | 2.4.5 | May 31, 2027 |
 | 2.4.6 | May 31, 2028 |
-Version 2.4.6 continues to receive monthly `-pN` releases while in extended support. It becomes eligible for isolated security patch files only when it enters its security-only transitional period in August 2027.
+Version 2.4.6 continues to receive monthly `-pN` releases while in extended support. It becomes eligible for isolated security patch files only when it enters its security-only transitional period in August 31, 2027.
 
 The security-only transitional period is a one-time, limited exception—not an extension of standard or extended support. Isolated security patch releases end when the transitional period ends. Customers must upgrade to a supported release or migrate before that date. See the [lifecycle policy](lifecycle-policy.md#end-of-support-dates) for the complete timeline.
 
