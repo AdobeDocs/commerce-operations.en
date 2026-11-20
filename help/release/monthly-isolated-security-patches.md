@@ -1,6 +1,6 @@
 ---
-title: "Monthly Isolated Security Patching Policy"
-description: "Learn about Adobe Commerce's monthly isolated security patches, delivered on Patch Tuesday to provide targeted CVE fixes between security patch releases."
+title: "Adobe Commerce security patching policy"
+description: "Learn about Adobe Commerce's security patching policy including security patch releases and isolated security patch files."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -34,115 +34,80 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 ---
-# Monthly isolated security patching policy
+# Adobe Commerce security patching policy
 
-To help Adobe Commerce customers apply critical security fixes sooner, Adobe Commerce now delivers monthly isolated security patches on Patch Tuesday (the second Tuesday of the month). See the [Adobe Commerce release schedule](schedule.md) for dates. These patches are available for Adobe Commerce on Cloud, Adobe Commerce on-premises, and Magento Open Source installations.
+Adobe Commerce delivers security fixes according to each release line’s lifecycle stage:
 
-An isolated security patch file contains only the code needed to resolve one or more specific security vulnerabilities, delivered as a narrowly scoped code-diff file rather than a full Composer package. Because the changes are specific to security vulnerabilities, they can be reviewed, tested, and applied faster than a security patch release, without triggering the broader dependency resolution and regression testing that a security patch version upgrade requires. Every monthly isolated security patch file is folded into the next full security patch release, so customers can get all the released isolated patch files through the next security patch (`-pN`) release.
+- **Standard or extended support:** Monthly cumulative security patch releases (`-pN`), delivered through Composer.
+- **Security-only transitional period:** Limited, non-cumulative isolated security patch files for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6, available only during each release line’s [security-only transitional period](lifecycle-policy.md#security-only-transitional-period).
 
-## How isolated patches fit with other patch types
+Isolated security patch files are no longer released for release lines in standard or extended support. See the [patch release schedule](schedule.md) for release dates and the [lifecycle policy](lifecycle-policy.md) for support periods and eligibility.
 
-Isolated security patches are one of several types of patches Adobe Commerce provides to keep customers secure and up-to-date.
+# Monthly security patch releases
 
-| **Patch type** | **Purpose** | **Cumulative behavior** | **Typical delivery** | **Role** |
-| --- | --- | --- | --- | --- |
-| Security patch release (-pN) | Security and compliance update for a supported release line | Cumulative—establishes the current security baseline | Composer package | Primary supported security baseline |
-| Isolated security patch file | Targeted fix for one or more CVEs | Not cumulative—apply in sequence | Standalone patch file, commonly a ZIP. Some fixes may also be included in Cloud Patches for Commerce | Faster interim remediation between security patch releases |
-| Cloud Patches for Commerce | Required, critical fixes (including security fixes) and Cloud-specific changes | Package-version dependent | Cloud Patches for Commerce package managed through ECE-Tools | Applied automatically during Cloud deployment |
-| Quality Patches Tool (QPT) patch | Optional, targeted quality or compatibility fix for a specific issue | Patch-chain dependent | QPT package | Delivers targeted quality fixes |
-| Hotfix | Urgent, narrowly scoped fix (for example, a zero-day) | Case-specific | ZIP/diff or Standalone package via QPT | Urgent, high-impact issues |
+For release lines in standard or extended support, Adobe releases security patches monthly as versioned Composer packages, identified by the `-pN` suffix.
+These cumulative releases include all previously released security, compliance, and quality hotfixes for the applicable release line. Customers should upgrade to the latest security patch release to maintain the current security baseline.
+Extended support security patches are available to Adobe Commerce customers only, not to Magento Open Source installations.
 
-The two types of security patches play different roles:
+# Isolated security patches during the security-only transitional period
 
-* **Isolated patches** contain only vulnerability fixes and are not cumulative. They don't bundle previously released isolated patch files. Merchants must apply patches in order, as each new patch assumes earlier ones are in place. To apply an isolated security patch, the installation must be on the latest security-only patch release for its supported line, because isolated fixes are tested exclusively against that version.
+Isolated security patch files are available only for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their respective [security-only transitional period](lifecycle-policy.md#security-only-transitional-period), after extended support ends.
+An isolated security patch file contains only the code needed to resolve one or more specific security vulnerabilities, delivered as a narrowly scoped code-diff file rather than a full Composer package.
+During this period, isolated security patch files replace monthly `-pN` releases for the eligible release line. They are non-cumulative: each file contains only its specified fixes, and customers must apply all applicable files in the required sequence.
 
-* **Security patches (`-pN`)** are released annually for all supported release lines and deployed through Composer. They include all previously released security, compliance, and quality hotfixes. Adobe may release additional security patches if necessary.
+| Adobe Commerce release line | End of security-only transitional period |
+|---|---|
+| 2.4.4 | May 31, 2027 |
+| 2.4.5 | May 31, 2027 |
+| 2.4.6 | May 31, 2028 |
+Version 2.4.6 continues to receive monthly `-pN` releases while in extended support. It becomes eligible for isolated security patch files only when it enters its security-only transitional period in August 31, 2027.
 
-## Monthly isolated patch benefits
+The security-only transitional period is a one-time, limited exception—not an extension of standard or extended support. Isolated security patch releases end when the transitional period ends. Customers must upgrade to a supported release or migrate before that date. See the [lifecycle policy](lifecycle-policy.md#end-of-support-dates) for the complete timeline.
 
-Vulnerability discovery has accelerated across the industry. AI-assisted analysis tools can now scan large codebases and surface flaws far faster than manual review, shrinking the window between disclosure and exploitation. A monthly isolated patch cadence closes this gap by providing fixes as soon as they are ready instead of waiting for the next scheduled security patch release.
+## Apply security updates
 
-The goal is speed without unnecessary overhead. A ready fix does not sit in queue until the next security patch release, and merchants do not patch more often than necessary. Isolated security patch files resolve that tension: each is a narrow, security-only diff — far simpler to review and apply than a security patch release, because its scope is deliberately limited.
+### Release lines in standard or extended support
 
-This approach works because single-purpose patches skip the dependency resolution and full regression testing required for Composer releases, allowing them to be built, validated against a known baseline, and shipped quickly. On Cloud infrastructure, these fixes are bundled into Cloud Patches for Commerce — a package merchants update as part of their Composer and deployment workflow. Once updated, the fix applies automatically during deployment with no separate patch file to locate or apply. The manual patch-file workflow described in security bulletins is for on-premises and Magento Open Source installations that do not run the Cloud pipeline.
+Review the [release schedule](schedule.md), security bulletin, and release notes for your release line. Upgrade to the latest monthly `-pN` release through Composer, following the [security patch upgrade instructions](https://experienceleague.adobe.com/en/docs/commerce-operations/upgrade-guide/implementation/perform-upgrade#example---security-patch).
+Validate the upgrade in staging before deploying to production.
 
-## Apply monthly isolated patches
+### Release lines in the security-only transitional period
 
-To apply the monthly isolated security patch file and stay current on the latest fixes, follow the process below:
+1. **Confirm eligibility.** Verify that your release line is within its security-only transitional period.
+2. **Review the security bulletin and installation instructions.** Identify affected vulnerabilities, components, and any patch prerequisites.
+3. **Confirm your baseline version.** Isolated security patch files are tested exclusively against the latest security patch release—the latest `-p` version—for the applicable release line. Upgrade to that baseline before applying isolated files.
+4. **Check installed fixes.** Use the [Commerce Version Tool](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/commerce-version-tool/intro) to identify installed and missing patches. Cloud customers should also review their installed [Cloud Patches for Commerce version](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest) before manually applying a fix that may already be included.
+5. **Apply all applicable missing patches in sequence.** Follow the installation instructions and use the files matching your installed component versions. Applying only the newest isolated file does not include earlier fixes.
+6. **Validate and deploy.** Test in staging, deploy through your normal change process, and verify the resulting patch status.
 
-1. **Check the [release schedule](schedule.md).**
+## Frequently asked questions
 
-   New monthly isolated patch files ship according to the release schedule. Review the corresponding security bulletin for affected components and CVEs. Each bulletin links to release notes with step-by-step instructions for installing that month's isolated patch file.
+### Will supported release lines continue to receive monthly isolated patch files?
 
-1. **Check the security status of your Commerce installation using the [Commerce Version Tool](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/commerce-version-tool/intro).**
+No. Release lines in standard or extended support receive monthly cumulative `-pN` security patch releases instead.
 
-   The tool reports which monthly patches are currently installed, which are missing, and which CVEs the installation remains exposed to. This provides a definitive assessment of what action is required, rather than relying on the version number alone.
+### Will every older release line receive isolated security patches?
 
-1. **Confirm your baseline version.**
+No. Eligibility is limited to Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their published security-only transitional periods.
 
-   Isolated patches are only tested against the latest security-only `-p` release for your line. If you're behind on that baseline, apply it first. See the [security patch upgrade example](../upgrade/implementation/perform-upgrade.md#example---security-patch) for instructions on specifying a security patch release during an upgrade.
+### Can I wait for a cumulative release instead of applying isolated files?
 
-1. **Apply all missing patches in order.**
+During the security-only transitional period, fixes are delivered through isolated files rather than monthly cumulative `-pN` releases. Do not assume that a later cumulative release will include these fixes for your release line. Apply all applicable isolated patches or upgrade to a supported release.
 
-   Because they are not cumulative, you cannot skip to the newest file.
+### Does applying isolated patches extend my release line’s lifecycle?
 
-   >[!NOTE]
-   >
-   >**Cloud customers:** Check your installed Cloud Patches for Commerce [version](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest) first. The fix may already be included and applying it manually can create a conflict, or duplicate the fix.
+No. Applying patches does not change the published end date. Isolated security patch releases stop at the end of the security-only transitional period.
 
-1. **Match files to your installed components.**
+### Does this change eliminate emergency hotfixes?
 
-   Apply only the file that corresponds to your CE, EE, B2B, or other component version.
+No. Emergency hotfixes are a separate patch type governed by the [Adobe Commerce release policy](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/versioning-policy#hotfix). This change concerns the delivery of scheduled security updates.
 
-1. **Re-run the Commerce Version Tool to confirm.**
+## Related resources
 
-   Verify the new patch shows as installed and the relevant CVEs now report as protected.
+- [Adobe Commerce lifecycle policy](lifecycle-policy.md)
+- [Adobe Commerce release policy](versioning-policy.md)
+- [Patch release schedule](schedule.md)
+- [Commerce Version Tool](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/commerce-version-tool/intro)
+- [Adobe Security Bulletins and Advisories](https://helpx.adobe.com/security/security-bulletin.html)
 
-1. **Test, then deploy.**
-
-   Validate in staging before promoting to production, per your normal change process.
-
-Cloud customers can also use [Adobe Commerce Patching Automation](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/caps-tool/intro) to apply or revert patches through the Admin panel instead of the manual git and Composer steps above.
-
-## Patch actions by deployment type
-
-| **You run…** | **What changes for you** |
-| --- | --- |
-| Adobe Commerce on Cloud | Cloud Patches for Commerce, delivered through ECE-Tools, applies the required fixes automatically during your next deployment. You still control the branch, merge, and validation steps, and should check the Cloud Patches for Commerce release notes before manually applying the same fix. |
-| Adobe Commerce on-premises | Confirm your baseline `-p` version, download the file matching each installed component, apply in sequence, and verify with the Commerce Version Tool. |
-
-## FAQ
-
-Monthly isolated security patching is a new release policy. The following questions address common concerns.
-
-### Do I need every previous isolated patch applied, or just the latest security patch release?
-
-You need both. Before applying an isolated patch, update to the latest security-only `-p` release baseline. Each patch is tested only against that baseline. Isolated patches are not cumulative, so apply any missed patches in sequence.
-
-For example, if you're on the current `-p` release baseline but missed July and August's isolated patches, apply July, then August, then September. The next full `-p` release resets the sequence because it includes all previously issued isolated fixes.
-
-### Why not just ship one Composer package instead of separate patch files?
-
- In an installation with multiple components—CE, EE, B2B, and Page Builder—a monthly release might require separate patch files because each file targets a specific installed component version. Combining all fixes into one Composer package would reintroduce dependency-resolution issues and require full-surface regression testing—the risks isolated patches are designed to avoid. Cloud customers do not need to apply patches manually. Cloud Patches for Commerce delivers the same fixes through the existing deployment pipeline.
-
-### With patches layered on patches, how do I know what security state my installation is in?
-
- With the release of monthly security patches, Adobe Commerce introduced the [Commerce Version Tool](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/commerce-version-tool/intro), a standalone utility that reports which patches are installed or missing and which CVEs your installation is protected against. Rather than relying on version numbers, the tool reads patch metadata and provides machine-readable output for reporting and continuous integration (CI).
-
-### Does this mean Adobe has stepped back from cumulative, versioned security releases?
-
-No. The annual `-p` release remains the primary, cumulative security checkpoint. Isolated patches supplement that cadence for CVEs that cannot safely wait for it. They do not replace `-p` releases. If you apply the scheduled security patch release for your line each year, you remain on a fully supported path and receive every fix that was ever issued as an isolated file in between.
-
-### Doesn't shipping fixes outside of Composer make a default install less secure?
-
-No. The delivery mechanism does not affect the fix's security outcome. An isolated patch applies the same code change later included in a full patch (`-p`) release. Whether the fix is delivered as a Composer package or a standalone file has no bearing on its effectiveness. Merchants who do not apply the patch remain at their existing security baseline until the next scheduled security release. Applying isolated patches can reduce exposure by delivering fixes sooner, rather than waiting for a full release cycle.
-
-## More help on this topic
-
->[!MORELIKETHIS]
->
->* [Software lifecycle policy](lifecycle-policy.md)
->* [Release policy](versioning-policy.md)
->* [Patch release schedule](schedule.md)
->* [Commerce Version Tool](../tools/commerce-version-tool/intro.md)
->* [Adobe Security Bulletins and Advisories](https://helpx.adobe.com/security/security-bulletin.html)
+security/security-bulletin.html)
