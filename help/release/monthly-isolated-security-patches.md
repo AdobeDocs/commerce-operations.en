@@ -35,6 +35,7 @@ level_v2:
     internal-label: Experienced
 ---
 # Adobe Commerce security patching policy
+
 Adobe Commerce delivers security fixes according to each release line’s lifecycle stage:
 
 - **Standard or extended support:** Monthly cumulative security patch releases (`-pN`), delivered through Composer.
