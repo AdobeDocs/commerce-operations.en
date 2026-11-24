@@ -28,7 +28,7 @@ The table below provides release notes and important information for Adobe Comme
 
 **Documentation updates**
 
-For a consolidated index of recent updates to the Adobe Commerce documentation on Experience League and the Adobe Developer site, see [Documentation updates](../documentation-updates.md).
+For a consolidated index of recent updates to the Adobe Commerce documentation on Experience League and the Adobe Developer site, see [Documentation updates](../../documentation-updates.md).
 
 >[!ENDSHADEBOX]
 
