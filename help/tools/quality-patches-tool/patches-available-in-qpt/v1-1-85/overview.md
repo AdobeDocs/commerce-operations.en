@@ -56,6 +56,6 @@ QPT v1.1.85 includes the following patches:
 1. **ACP2E-5212**: Fixes the issue where **[!UICONTROL Quick Order]** accepts non-CSV files renamed with a `.csv` extension.
 1. **ACP2E-5300**: Fixes the issue where keyword searches for multiple space-separated or comma-separated order numbers in the Admin Panel **[!UICONTROL Orders]** grid return no matching orders.
 1. **ACP2E-5354**: Fixes the issue where updating a customer through the REST API causes a customer associated with a company account to appear multiple times in the Admin **[!UICONTROL Customers]** grid.
-1. **ACP2E-5208**: Fixes the issue where the **[!UICONTROL Requisition List]** section reloads on every Storefront page navigation, even when no changes have been made.
+1. **[ACP2E-5208](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)**: Fixes the issue where Requisition List section reloads on every Storefront page navigation, even when no changes have been made.
 
 Use the menu on the left to navigate to a specific patch page.
