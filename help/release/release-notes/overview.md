@@ -19,6 +19,8 @@ level_v2:
 
 The table below provides release notes and important information for Adobe Commerce on Premises and Adobe Commerce on Cloud products, services, and tools.
 
+[Documentation updates](../documentation-updates.md)
+
 >[!BEGINSHADEBOX]
 
 **Release notes for other products:**

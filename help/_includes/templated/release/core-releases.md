@@ -24,6 +24,7 @@ The date when support of the 2.4.10 release line ends has not been set yet.
 ## 2.4.9
 
 Regular support for the 2.4.9 release line ends on May&nbsp;31, 2029.
+Extended support for the 2.4.9 release line ends on December&nbsp;31, 2029.
 
 <table>
   <thead>
@@ -45,6 +46,7 @@ Regular support for the 2.4.9 release line ends on May&nbsp;31, 2029.
 ## 2.4.8
 
 Regular support for the 2.4.8 release line ends on May&nbsp;31, 2028.
+Extended support for the 2.4.8 release line ends on December&nbsp;31, 2028.
 
 <table>
   <thead>

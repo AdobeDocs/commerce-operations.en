@@ -1,6 +1,6 @@
 ---
-title: "Adobe Commerce security patching policy"
-description: "Learn about Adobe Commerce's security patching policy including security patch releases and isolated security patch files."
+title: "Adobe Commerce Security Patching Policy"
+description: "Learn about the Adobe Commerce security patching policy, including monthly security patch releases, isolated security patch files, and how to apply updates."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -36,49 +36,59 @@ level_v2:
 ---
 # Adobe Commerce security patching policy
 
-Adobe Commerce delivers security fixes according to each release line’s lifecycle stage:
+Adobe Commerce delivers security fixes according to each release line's lifecycle stage:
 
 - **Standard or extended support:** Monthly cumulative security patch releases (`-pN`), delivered through Composer.
-- **Security-only transitional period:** Limited, non-cumulative isolated security patch files for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6, available only during each release line’s [security-only transitional period](lifecycle-policy.md#security-only-transitional-period).
+- **Security-only transitional period:** Limited, non-cumulative isolated security patch files for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6, available only during each release line's [security-only transitional period](lifecycle-policy.md#security-only-transitional-period).
 
 Isolated security patch files are no longer released for release lines in standard or extended support. See the [patch release schedule](schedule.md) for release dates and the [lifecycle policy](lifecycle-policy.md) for support periods and eligibility.
 
-# Monthly security patch releases
+## Monthly security patch releases
 
 For release lines in standard or extended support, Adobe releases security patches monthly as versioned Composer packages, identified by the `-pN` suffix.
+
 These cumulative releases include all previously released security, compliance, and quality hotfixes for the applicable release line. Customers should upgrade to the latest security patch release to maintain the current security baseline.
+
 Extended support security patches are available to Adobe Commerce customers only, not to Magento Open Source installations.
 
-# Isolated security patches during the security-only transitional period
+## Isolated security patches during the security-only transitional period
 
 Isolated security patch files are available only for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their respective [security-only transitional period](lifecycle-policy.md#security-only-transitional-period), after extended support ends.
+
 An isolated security patch file contains only the code needed to resolve one or more specific security vulnerabilities, delivered as a narrowly scoped code-diff file rather than a full Composer package.
+
 During this period, isolated security patch files replace monthly `-pN` releases for the eligible release line. They are non-cumulative: each file contains only its specified fixes, and customers must apply all applicable files in the required sequence.
 
 | Adobe Commerce release line | End of security-only transitional period |
-|---|---|
+| --- | --- |
 | 2.4.4 | May 31, 2027 |
 | 2.4.5 | May 31, 2027 |
 | 2.4.6 | May 31, 2028 |
-Version 2.4.6 continues to receive monthly `-pN` releases while in extended support. It becomes eligible for isolated security patch files only when it enters its security-only transitional period in August 31, 2027.
+
+Version 2.4.6 continues to receive monthly `-pN` releases while in extended support. It becomes eligible for isolated security patch files only after extended support ends on August 31, 2027, when it enters its security-only transitional period.
 
 The security-only transitional period is a one-time, limited exception—not an extension of standard or extended support. Isolated security patch releases end when the transitional period ends. Customers must upgrade to a supported release or migrate before that date. See the [lifecycle policy](lifecycle-policy.md#end-of-support-dates) for the complete timeline.
 
 ## Apply security updates
 
+How you apply security updates depends on whether your release line is in standard or extended support, or in the security-only transitional period.
+
 ### Release lines in standard or extended support
 
-Review the [release schedule](schedule.md), security bulletin, and release notes for your release line. Upgrade to the latest monthly `-pN` release through Composer, following the [security patch upgrade instructions](https://experienceleague.adobe.com/en/docs/commerce-operations/upgrade-guide/implementation/perform-upgrade#example---security-patch).
-Validate the upgrade in staging before deploying to production.
+1. Review the [release schedule](schedule.md), security bulletin, and release notes for your release line.
+
+1. Upgrade to the latest monthly `-pN` release through Composer, following the [security patch upgrade instructions](../upgrade/implementation/perform-upgrade.md#example---security-patch).
+
+1. Validate the upgrade in staging before deploying to production.
 
 ### Release lines in the security-only transitional period
 
 1. **Confirm eligibility.** Verify that your release line is within its security-only transitional period.
-2. **Review the security bulletin and installation instructions.** Identify affected vulnerabilities, components, and any patch prerequisites.
-3. **Confirm your baseline version.** Isolated security patch files are tested exclusively against the latest security patch release—the latest `-p` version—for the applicable release line. Upgrade to that baseline before applying isolated files.
-4. **Check installed fixes.** Use the [Commerce Version Tool](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/commerce-version-tool/intro) to identify installed and missing patches. Cloud customers should also review their installed [Cloud Patches for Commerce version](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest) before manually applying a fix that may already be included.
-5. **Apply all applicable missing patches in sequence.** Follow the installation instructions and use the files matching your installed component versions. Applying only the newest isolated file does not include earlier fixes.
-6. **Validate and deploy.** Test in staging, deploy through your normal change process, and verify the resulting patch status.
+1. **Review the security bulletin and installation instructions.** Identify affected vulnerabilities, components, and any patch prerequisites.
+1. **Confirm your baseline version.** Isolated security patch files are tested exclusively against the latest security patch release—the latest `-p` version—for the applicable release line. Upgrade to that baseline before applying isolated files.
+1. **Check installed fixes.** Use the [Commerce Version Tool](../tools/commerce-version-tool/intro.md) to identify installed and missing patches. Cloud customers should also review their installed [Cloud Patches for Commerce version](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/release-notes/cloud-patches#latest) before manually applying a fix that may already be included.
+1. **Apply all applicable missing patches in sequence.** Follow the installation instructions and use the files matching your installed component versions. Applying only the newest isolated file does not include earlier fixes.
+1. **Validate and deploy.** Test in staging, deploy through your normal change process, and verify the resulting patch status.
 
 ## Frequently asked questions
 
@@ -94,20 +104,19 @@ No. Eligibility is limited to Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during thei
 
 During the security-only transitional period, fixes are delivered through isolated files rather than monthly cumulative `-pN` releases. Do not assume that a later cumulative release will include these fixes for your release line. Apply all applicable isolated patches or upgrade to a supported release.
 
-### Does applying isolated patches extend my release line’s lifecycle?
+### Does applying isolated patches extend my release line's lifecycle?
 
 No. Applying patches does not change the published end date. Isolated security patch releases stop at the end of the security-only transitional period.
 
 ### Does this change eliminate emergency hotfixes?
 
-No. Emergency hotfixes are a separate patch type governed by the [Adobe Commerce release policy](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/versioning-policy#hotfix). This change concerns the delivery of scheduled security updates.
+No. Emergency hotfixes are a separate patch type governed by the [Adobe Commerce release policy](versioning-policy.md#hotfix). This change concerns the delivery of scheduled security updates.
 
 ## Related resources
 
 - [Adobe Commerce lifecycle policy](lifecycle-policy.md)
 - [Adobe Commerce release policy](versioning-policy.md)
 - [Patch release schedule](schedule.md)
-- [Commerce Version Tool](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/commerce-version-tool/intro)
-- [Adobe Security Bulletins and Advisories](https://helpx.adobe.com/security/security-bulletin.html)
+- [Commerce Version Tool](../tools/commerce-version-tool/intro.md)
+- [Adobe Security Bulletins and Advisories](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
 
-security/security-bulletin.html)

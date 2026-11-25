@@ -39,18 +39,33 @@ Adobe Commerce patch releases are released based on the following guidelines:
 
 - **Beta patches**—One [beta patches](versioning-policy.md#beta-patch-release) for the Adobe Commerce 2.4.x LTS release line is released annually.
 
-See the following image for details:
+See the following calendars for details:
 
-<!-- The SVG source for the following image is located here: /help/assets/release/release-calendar.drawio.svg -->
+>[!BEGINTABS]
+
+>[!TAB 2026]
+
+<!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar.drawio -->
 
 ![2026 Adobe Commerce release calendar](../assets/release/release-calendar.png)
 
+>[!TAB 2027]
+
+<!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar-2027.drawio -->
+
+![2027 Adobe Commerce release calendar](../assets/release/release-calendar-2027.png)
+
+>[!ENDTABS]
+
+>[!NOTE]
+>
+>Extended support patches are available only to Adobe Commerce customers on release lines in extended support. Isolated security patch files are available only to Adobe Commerce customers on release lines in the [security-only transitional period](lifecycle-policy.md#security-only-transitional-period).
 
 ## Release notification channels
 
 Adobe notifies customers about new patch releases through the following channels:
 
-- [Adobe Security Bulletins and Advisories](https://helpx.adobe.com/security/security-bulletin.html#magento)
+- [Adobe Security Bulletins and Advisories](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
 - Email
 - In-product alerts
 
