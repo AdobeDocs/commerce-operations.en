@@ -1096,6 +1096,7 @@ color: red
            - [ACP2E-4741: Saving a linked product hides another product from the storefront with custom stock](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
         - v1.1.85 {#v1-1-85}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+           - [ACP2E-5124: Import button available in validation results after failed validation when Validation Strategy is Stop on Error](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
            - [AC-17456: HTTP 500 error when editing Global scope on Design Configuration page in PHP 8.4 and 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
            - [ACP2E-5212: Quick Order accepts non-CSV files renamed with .csv extension](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
            - [ACP2E-5300: Admin Panel Orders grid keyword search returns no results for multiple order numbers](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
