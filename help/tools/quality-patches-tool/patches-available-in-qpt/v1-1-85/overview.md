@@ -62,11 +62,11 @@ QPT v1.1.85 includes the following patches:
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: Fixes the issue where concurrent `customerCart` GraphQL queries or `POST /V1/carts/mine` REST requests create duplicate active carts for customers who do not already have an active cart.
 1. **ACP2E-5088**: Fixes the issue where a customer's persistent shopping cart is cleared when their session expires.
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: Fixes the issue where the client IP address is not determined correctly.
-1. **ACP2E-5092**: Fixes the issue where the **[!UICONTROL Company Profile]** page and the Admin Customer Edit page display an error when a company address saved without a region later has a region added to its country.
+1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: Fixes the issue where the Company Profile page and the Admin Customer Edit page display an error when a company address saved without a region later has a region added to its country.
 1. **ACP2E-5124**: Fixes the issue where the **[!UICONTROL Import]** button remains available in the validation results after validation fails when the **[!UICONTROL Validation Strategy]** is set to **[!UICONTROL Stop on Error]**.
 1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**: Fixes the issue where editing the Global scope on the Design Configuration page in the Admin Panel returns an HTTP 500 error on PHP 8.4 and 8.5.
-1. **ACP2E-5212**: Fixes the issue where **[!UICONTROL Quick Order]** accepts non-CSV files renamed with a `.csv` extension.
-1. **ACP2E-5300**: Fixes the issue where keyword searches for multiple space-separated or comma-separated order numbers in the Admin Panel **[!UICONTROL Orders]** grid return no matching orders.
+1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**: Fixes the issue where **[!UICONTROL Quick Order]** accepts non-CSV files renamed with a `.csv` extension.
+1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: Fixes the issue where keyword searches for multiple space-separated or comma-separated order numbers in the Admin Panel Orders grid return no matching orders.
 1. **ACP2E-5354**: Fixes the issue where updating a customer through the REST API causes a customer associated with a company account to appear multiple times in the Admin **[!UICONTROL Customers]** grid.
 1. **ACP2E-5208**: Fixes the issue where the **[!UICONTROL Requisition List]** section reloads on every Storefront page navigation, even when no changes have been made.
 
