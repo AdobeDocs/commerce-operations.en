@@ -1097,6 +1097,7 @@ color: red
         - v1.1.85 {#v1-1-85}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
            - [ACP2E-5300: Admin Panel Orders grid keyword search returns no results for multiple order numbers](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
+           - [ACP2E-5092: Company address without a region causes error after country region is added](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
            - [ACP2E-5075: Category-based cart price rule over-discounts dynamic-price bundle children](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
            - [ACP2E-5077: Concurrent customerCart GraphQL queries or POST /V1/carts/mine REST requests create duplicate active carts](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
            - [ACP2E-3991: Client IP address is not determined correctly](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
