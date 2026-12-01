@@ -28,6 +28,10 @@ The table below provides release notes and important information for Adobe Comme
 - [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/release-notes)
 - [Adobe Commerce Optimizer](https://experienceleague.adobe.com/en/docs/commerce/optimizer/release-notes)
 
+**Documentation updates**
+
+For a consolidated index of recent updates to the Adobe Commerce documentation on Experience League and the Adobe Developer site, see [Documentation updates](../documentation-updates.md).
+
 >[!ENDSHADEBOX]
 
 >[!TIP]
@@ -69,7 +73,7 @@ The table below provides release notes and important information for Adobe Comme
             <li><a href="https://experienceleague.adobe.com/docs/commerce/catalog-service/release-notes">Catalog Service</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/live-search/release-notes">Live Search</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/payment-services/release-notes">Payment Services</a></li>
-            <li><a href="https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/release-notes">AEM Assets Integration for Commerce/a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/release-notes">AEM Assets Integration for Commerce</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/product-recommendations/release-notes">Product Recommendations</a></li>
             <li><a href="https://experienceleague.adobe.com/en/docs/commerce/saas-data-export/release-notes">SaaS Data Export Service</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce/user-guides/integration-services/saas">Commerce Services Connector</a></li>
@@ -94,7 +98,7 @@ The table below provides release notes and important information for Adobe Comme
        <td><strong>Storefront Experience</strong>
         <p>Learn about the latest improvements to storefront technology that you can use to build unique experiences for your customers.</p>
           <ul>
-            <li><a href=https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/">Adobe Commerce Storefront</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/tools/commerce-storefront/releases/">Adobe Commerce Storefront</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce-admin/page-builder/release-notes.html">Page Builder</a></li>
             <li><a href="https://github.com/magento/pwa-studio/releases/latest">PWA Studio</a></li>
           </ul>
