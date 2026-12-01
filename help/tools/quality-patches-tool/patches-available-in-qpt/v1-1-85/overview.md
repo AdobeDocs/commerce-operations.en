@@ -24,28 +24,23 @@ feature_v2:
     internal-label: Shopping Cart
   - id: a507b1ed-4937-53da-97ae-57d36bd5b9e0
     internal-label: Price Rules
-  - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
-    internal-label: Accounts
   - id: c4f010fa-1478-4300-a88d-706fbc036a7a
     internal-label: APIs and SDKs
   - id: 601e4abe-d9bf-58de-a779-32ed6794dcbe
     internal-label: Data Import/Export
-  - id: c18ed297-2187-4aec-affb-9d9654eca6fc
-    internal-label: Catalog management
-  - id: 125c1f49-aefd-5f34-a252-288937f95f6b
-    internal-label: Marketing Tools
+  - id: e9004f3c-09ae-5d24-acd2-fa0987fdb66e
+    internal-label: Companies
 subfeature_v2:
-  - id: f56d26ed-050b-4fb7-b29b-8e6e994e80a2
-    internal-label: B2B
   - id: e0ca0e7a-9738-48d1-b98b-615468ab4aaf
     internal-label: REST API
-  - id: 618ab558-d6ad-5352-99d6-d5702c6fdf80
-    internal-label: Tools and External Services
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
