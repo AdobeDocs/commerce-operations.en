@@ -1,5 +1,5 @@
 ---
-title: Install and set up the Commerce Upgrade Toolkit
+title: Install and Set Up the Commerce Upgrade Toolkit
 description: Install the Commerce Upgrade Toolkit from your host terminal or inside a Linux development container and configure an existing Commerce project for GitHub Copilot or Claude Code.
 feature: Upgrade
 product_v2:
