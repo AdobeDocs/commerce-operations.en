@@ -29,13 +29,17 @@ The standard three-year support period from the General Availability (GA) date. 
 
 - **Quality fixes** – Customers can access quality fixes by contacting [Adobe Commerce Support](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) or through the self-serve [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html).
 
-- **Security fixes** – Adobe provides security fixes through cumulative [security patches](versioning-policy.md#security-patch-release) for the three-year support period.
+- **Security fixes** – Adobe provides security fixes through cumulative [security patches](versioning-policy.md#security-patch-release) for the three-year support period. Beginning in January 2027, Adobe also provides monthly, non-cumulative [isolated critical security fixes](security-patching-policy.md#monthly-isolated-critical-security-fixes) for Critical vulnerabilities with CVSS scores from 9.0 to 10.0, inclusive. These fixes are also included in the corresponding cumulative Composer `-p` release and apply only to the immediately preceding `-p` release for the same release line.
 
 - **Hotfixes** – For critical security issues, such as zero-day vulnerabilities, Adobe provides [hotfixes](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-) for all customers on a supported version, even if they are not on the latest patch or security patch release. Note that a hotfix is not comprehensive and does not address all security issues that would be resolved by upgrading to the latest release.
 
 ## Extended support
 
 Adobe encourages customers to upgrade as soon as possible. However, to provide greater flexibility to align with upgrade plans and business needs, Adobe offers up to one year of additional support at no additional cost for Adobe Commerce customers on versions 2.4.6 through 2.4.9. The support extension includes quality and security patches for the core application. Extended support for Adobe Commerce 2.4.4 and 2.4.5 versions ends in April and August 2026 as planned.
+
+Beginning in January 2027, extended support includes monthly cumulative Composer `-p` releases and monthly, non-cumulative [isolated critical security fixes](security-patching-policy.md#monthly-isolated-critical-security-fixes) for vulnerabilities with CVSS scores from 9.0 to 10.0, inclusive. The same critical fixes are included in the corresponding cumulative release; the isolated critical fixes apply only to the immediately preceding `-p` release for the same release line.
+
+The existing isolated security patch file category is discontinued for standard and extended support beginning in January 2027. The new isolated critical security fixes are a separate category, not a continuation of that program. Existing isolated security patch files remain available only during the security-only transitional period described below.
 
 >[!NOTE]
 >

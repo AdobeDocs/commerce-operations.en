@@ -28,6 +28,7 @@ Adobe Commerce uses [semantic versioning](https://semver.org/) on the individual
 - **ALPHA patch release**—2.4.8-alpha1
 - **BETA patch release**—2.4.8-beta1
 - **Extensibility, Infrastructure, and Services release**
+- **[Isolated critical security fixes](#isolated-critical-security-fixes)**
 - **Hotfix**
 - **Individual patch**
 - **Custom patch**

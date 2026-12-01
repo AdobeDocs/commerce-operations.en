@@ -488,9 +488,11 @@ entries:
   labels:
   - new-topic
   - qpt
-- description: Added [Monthly security patching policy](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/security-patching-policy),
-    explaining how Adobe Commerce delivers targeted, isolated CVE fixes on Patch Tuesday
-    between full security patch releases, and how to apply and verify them.
+- description: Added [Security patching policy](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/security-patching-policy),
+    covering monthly cumulative Composer security releases and targeted, non-cumulative
+    isolated critical fixes (CVSS 9.0 to 10.0, inclusive) for standard and extended
+    support on the immediately preceding -p release, plus the separate transitional
+    isolated patch policy.
   versions: ''
   type: new-topic
   date: '2026-09-18'
