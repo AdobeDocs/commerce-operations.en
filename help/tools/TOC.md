@@ -1096,6 +1096,14 @@ color: red
            - [ACP2E-4741: Saving a linked product hides another product from the storefront with custom stock](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
         - v1.1.85 {#v1-1-85}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+           - [ACP2E-5208: Requisition List section reloads on every Storefront page navigation without changes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
+           - [ACP2E-5354: Company account customer appears multiple times in Admin Customers grid after REST API update](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
+           - [ACP2E-5088: Persistent shopping cart is cleared when the customer session expires](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
+           - [ACP2E-5124: Import button available in validation results after failed validation when Validation Strategy is Stop on Error](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
+           - [AC-17456: HTTP 500 error when editing Global scope on Design Configuration page in PHP 8.4 and 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
+           - [ACP2E-5212: Quick Order accepts non-CSV files renamed with .csv extension](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
+           - [ACP2E-5300: Admin Panel Orders grid keyword search returns no results for multiple order numbers](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
+           - [ACP2E-5092: Company address without a region causes error after country region is added](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
            - [ACP2E-5075: Category-based cart price rule over-discounts dynamic-price bundle children](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
            - [ACP2E-5077: Concurrent customerCart GraphQL queries or POST /V1/carts/mine REST requests create duplicate active carts](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
            - [ACP2E-3991: Client IP address is not determined correctly](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
@@ -1103,6 +1111,7 @@ color: red
         - v1.1.86 {#v1-1-86}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
            - [ACP2E-5185: Moving category in category tree displays error or takes several minutes when store has many URL rewrites](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
+           - [ACP2E-5146: Admin user restricted to specific websites can't delete customers when customer has same ID](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
            - [ACP2E-5280: Customers encounter error when signing in while Category Permissions enabled](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
            - [ACP2E-5248: Admin users without **[!UICONTROL Edit Product Status]** permission see deprecation error on **[!UICONTROL Add Product]** page on PHP 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
            - [ACP2E-5425: Customers receive duplicate order confirmation emails for same order](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)
