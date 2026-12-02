@@ -1096,6 +1096,7 @@ color: red
            - [ACP2E-4741: Saving a linked product hides another product from the storefront with custom stock](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
         - v1.1.85 {#v1-1-85}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+           - [ACP2E-5208: Requisition List section reloads on every Storefront page navigation without changes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
            - [ACP2E-5354: Company account customer appears multiple times in Admin Customers grid after REST API update](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
            - [ACP2E-5088: Persistent shopping cart is cleared when the customer session expires](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
            - [ACP2E-5124: Import button available in validation results after failed validation when Validation Strategy is Stop on Error](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
