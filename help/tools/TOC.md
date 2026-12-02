@@ -1111,6 +1111,8 @@ color: red
         - v1.1.86 {#v1-1-86}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
            - [ACP2E-5254: Products added to requisition list don't appear when customer opens list until cache cleared](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
+           - [ACP2E-5094: Page loads are slower when MAGENTO_DC_* environment variable set](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+           - [ACP2E-5221: Catalog Product Permissions indexer takes longer when Quick Order enabled in installations with many stores and customer groups](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
            - [ACP2E-5185: Moving category in category tree displays error or takes several minutes when store has many URL rewrites](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
            - [ACP2E-5146: Admin user restricted to specific websites can't delete customers when customer has same ID](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
            - [ACP2E-5280: Customers encounter error when signing in while Category Permissions enabled](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
