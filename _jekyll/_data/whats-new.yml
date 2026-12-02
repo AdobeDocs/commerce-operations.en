@@ -2,8 +2,252 @@
 title: What's new
 description: This page contains the changes made in the last 60 days. Minor updates,
   such as copy editing, are excluded from this list.
-updated: Fri Nov 13 15:07:52 2026
+updated: Fri Nov 27 15:07:47 2026
 entries:
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5071:
+    Stock unavailability message isn’t always displayed on product page when shopper’s
+    cart contains full available quantity](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-27'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2337
+  merge_commit: 69f9a683cf2165c0f8340724ef58f21d0acbc36d
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5176:
+    Ecommerce events sent to Google Analytics 4 through Google Tag Manager use Universal
+    Analytics format and omit checkout events](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5176).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-27'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2344
+  merge_commit: 25b3304d232ec6f457a7db1d22a91f23883490a2
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-4191:
+    REST API requests enter infinite loop when EAV types and attributes cache disabled](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4191).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-27'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2346
+  merge_commit: c6b395b8f6a970cd61776fc961302afa3a45bd3c
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5248:
+    Admin users without Edit Product Status permission see deprecation error on Add
+    Product page on PHP 8.5](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-27'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2350
+  merge_commit: c62cc7db2ac74d3c9a99c2cda7d1b803796f8098
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5425:
+    Customers receive duplicate order confirmation emails for same order](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-27'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2357
+  merge_commit: 7d027e933fd89783d747606acf60bc1b64fd3309
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-4929:
+    Attribute labels on the Compare Products page display translations from a different
+    store view instead of the current one](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-26'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2325
+  merge_commit: 618ae4430259838c35f73e9e5ce07d1fadbeb7f7
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-3991:
+    Client IP address is not determined correctly](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-26'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2328
+  merge_commit: e7f1de36a9870275c76c3f63538b3d68f238a2c5
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-4973:
+    Switching from In-Store Delivery to another delivery method doesn''t clear store
+    address from cart](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-4973).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-26'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2347
+  merge_commit: 29f0d2304b6d0c4831b1a0ac2778e2c85fecf598
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5245:
+    New customer uses same address for shipping and billing on first order sees address
+    listed twice at checkout](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-26'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2349
+  merge_commit: 754a00c9edbf9be55ee62e9566550c9b204643ad
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-3752:
+    Product import throws an undefined array key error when many import operations
+    run](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-26'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2353
+  merge_commit: 5331e76ecb02e76aaa70e849389e25ea98e76c34
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5118:
+    Page Builder preview doesn''t render when Translations cache disabled](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5118).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-25'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2339
+  merge_commit: e5f0847e0fcf6e93f3f7f19abdde0dce6cf67373
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5134:
+    Removing bundled product from Shared Catalog leaves bundle in cart and causes
+    errors at checkout](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5134).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-25'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2342
+  merge_commit: 460a7fa81be23c814f0f3d7995a7549bb0959dd4
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-3094:
+    Viewing or editing Category Permissions for category with many permissions causes
+    unresponsive browser](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-24'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2333
+  merge_commit: 62cd2bdd77b1250547b9775d7eff75429783368d
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5046:
+    Refreshing page while creating order in Admin adds same SKU multiple times](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-24'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2334
+  merge_commit: 11312996ac0bba5805048c55d9fea45664c4ea79
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5050:
+    Viewing or saving RMA in Admin doesn''t display RMA number in Action Logs report](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-24'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2335
+  merge_commit: 9eb85b03ecb1b6e28099d351cf79e6be5a1ad466
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5061:
+    Category merchandising rule can''t combine AND conditions with condition that
+    matches several values](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-24'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2336
+  merge_commit: ec9412564f9f45aac130abd817d34ca37e0c4577
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: Updated the [documentation feedback guidance](https://experienceleague.adobe.com/en/docs/commerce-operations/release/documentation-updates#provide-feedback)
+    to explain where to find Experience League feedback controls on wider and narrow
+    screens, how to leave a comment, and where to find contribution instructions for
+    Experience League and Adobe Developer.
+  versions: ''
+  type: feedback, technical
+  date: '2026-11-20'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2363
+  merge_commit: def568dccb1ef329d82f8e7ea82c2611fbcc36f1
+  contributor: shevtsov_adobe
+  labels:
+  - feedback
+  - technical
+  - ai-reviewed
+- description: Added [Documentation updates](https://experienceleague.adobe.com/en/docs/commerce-operations/release/documentation-updates)
+    to bring together updates from Experience League and Adobe Developer, with a feedback-only
+    view and guidance on submitting documentation feedback.
+  versions: ''
+  type: new-topic
+  date: '2026-11-18'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2315
+  merge_commit: bf4c4051a3aafc67c71c8fc6d87f7862d1905204
+  contributor: shevtsov_adobe
+  labels:
+  - new-topic
+  - ai-reviewed
+- description: 'Added [Overview: Quality Patches Tool (QPT) v1.1.86](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-18'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2330
+  merge_commit: f9f1054293854bd3423eed5166527640360afc0f
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added [Overview: Quality Patches Tool (QPT) v1.1.85](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-17'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2317
+  merge_commit: 01b82c10845afcd16db6c22563d65df24f48d340
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
 - description: Published [release notes](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/release-notes.html)
     for the 1.1.86 Quality Patches Tool (QPT) package release.
   versions: ''
