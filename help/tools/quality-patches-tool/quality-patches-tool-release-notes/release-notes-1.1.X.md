@@ -1,5 +1,5 @@
 ---
-title: Release notes
+title: Quality Patches Tool v1.1.0-1.1.X release notes
 description: Learn about the patches available for Adobe Commerce and the issues they resolve.
 exl-id: 22262555-f5ea-49ad-98ad-ea8428ef66d5
 type: Troubleshooting
@@ -30,6 +30,38 @@ The [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) de
 >[!INFO]
 >
 >For information about [!DNL quality patches] created by the Community for Magento Open Source, see the [release notes](https://github.com/magento/quality-patches/blob/master/community-release-notes.md).
+
+## v1.1.87 {#v1-1-87}
+
+* **AC-17867** (for Adobe Commerce and Magento Open Source >=2.4.9 <2.4.10) - Fixes the issue where legacy Redis, Valkey, file and L1/L2 cache configurations stop working after upgrading to Adobe Commerce 2.4.9.
+* **ACP2E-5167** (for Adobe Commerce and Magento Open Source >=2.4.4 <2.4.10) - Fixes the issue where the Customer Grid indexer is invalidated during deployment even when its configuration hasn't changed, triggering an unnecessary full reindex.
+* **ACP2E-5252** (for Adobe Commerce >=2.4.4 <2.4.10) - Fixes the issue where saving a product for a specific store view as an Admin user with limited permissions can disable the product, even though its status is configured at the Global scope and wasn't changed.
+* **ACP2E-5257** (for Adobe Commerce, B2B >=1.3.3 <1.5.4) - Fixes the issue where adding a product to the cart is slow for customers using Shared Catalogs, particularly in stores with large product catalogs or many Shared Catalog assignments.
+* **ACP2E-5278** (for Adobe Commerce and Magento Open Source >=2.4.6 <2.4.10) - Fixes the issue where exporting large datasets for Advanced Reporting fails.
+* **ACP2E-5305** (for Adobe Commerce and Magento Open Source >=2.4.9 <2.4.10) - Fixes the issue where a PHP 8.5 deprecation error appears when creating or editing a tax rate.
+* **ACP2E-5320** (for Adobe Commerce and Magento Open Source >=2.4.4 <2.4.10) - Fixes the issue where a partial customer account update through the API resets customer attributes with default values, even when those attributes aren't included in the request.
+* **ACP2E-5346** (for Adobe Commerce and Magento Open Source >=2.4.4 <2.4.10) - Fixes the issue where the updateCustomerV2 GraphQL mutation takes longer to respond as a customer's saved address count increases, even when the update changes only an account field.
+* **ACP2E-5367** (for Adobe Commerce >=2.4.9 <2.4.10) - Fixes an issue where guest visitors matching a Customer Segment caused unnecessary Full Page Cache fragmentation.
+* **ACP2E-5375** (for Adobe Commerce >=2.4.7 <2.4.10) - Fixes the issue where concurrent updates to subscriptions for the same database table can fail with a database deadlock or a "trigger already exists" error.
+* **ACP2E-5379** (for Adobe Commerce and Magento Open Source >=2.4.5-p17 <2.4.6 || >=2.4.6-p15 <2.4.7 || >=2.4.7-p10 <2.4.8 || >=2.4.8-p5 <2.4.10) - Fixes the issue where previewing an email template with variables generates an error.
+* **ACP2E-5390** (for Adobe Commerce and Magento Open Source >=2.4.7 <2.4.8) - Fixes issues with category URL management, including outdated store-view URL paths after URL Key changes, incorrect URL path updates when resetting URL Keys to Use Default Value, failures when moving categories in stores with a large number of URL rewrites, and missing URL path recalculations for moved categories and their subcategories.
+* **ACP2E-5326** (for Adobe Commerce and Magento Open Source >=2.4.8 <2.4.10) - Fixes the issue where reverting a parent category's URL Key to its default value for a store view leaves subcategory URL paths overridden, even when they match the values used for all store views, unless a subcategory has its own URL Key override.
+* **ACP2E-5411** (for Adobe Commerce, B2B >=1.5.2 <1.5.4) - Fixes the issue where a company user's active access tokens are unexpectedly revoked when they save their account information.
+* **ACP2E-5441** (for Adobe Commerce and Magento Open Source >=2.4.8 <2.4.9) - Fixes the issue where GraphQL product prices are returned without tax when Display Product Prices in Catalog and Display Shipping Amount are both set to Including Tax.
+* **ACP2E-5457** (for Adobe Commerce and Magento Open Source >=2.4.9 <2.4.10) - Fixes the issue where customers can't complete checkout for products when Manage Stock is disabled during concurrent order processing.
+* **ACP2E-5477** (for Adobe Commerce, B2B >=1.3.3 <1.5.4) - Fixes the issue where updating a Shared Catalog can result in a lock wait timeout while category permissions are processed concurrently.
+* **ACP2E-5496** (for Adobe Commerce, B2B >=1.3.3 <1.5.4) - Fixes the issue where checkout displays the original shipping rate instead of the negotiated $0.00 shipping amount in the order summary for a negotiable quote.
+* **ACP2E-5498** (for Adobe Commerce and Magento Open Source >=2.4.9 <2.4.10) - Fixes the issue where GraphQL requests to set billing or shipping addresses on a cart are rejected when the telephone number is omitted, even when Show Telephone is set to Optional.
+* **ACP2E-5510** (for Adobe Commerce >=2.4.8 <2.4.10) - Fixes the issue where switching an indexer from Update on Save to Update by Schedule fails with an error that a required change log table is missing.
+* **ACP2E-5522** (for Adobe Commerce, B2B 1.5.3) - Fixes the issue where the updateCustomerV2 GraphQL mutation doesn't save customer custom attribute values for customers on non-default websites when the X-Adobe-Company header is included in the request.
+* **ACP2E-5532** (for Adobe Commerce >=2.4.9 <2.4.10) - Fixes the issue where GraphQL cart operations respond slowly in stores that have many customer segments and cart price rule discounts based on customer segments, and they don't update when qualifying products are added to or removed from the cart.
+* **ACP2E-3493** (for Adobe Commerce and Magento Open Source >=2.4.5-p17 <2.4.6 || >=2.4.6-p15 <2.4.7 || >=2.4.7-p10 <2.4.8 || >=2.4.8-p5 <2.4.9) - Fixes the issue where expired persistent quotes aren't cleared when the persistent_clear_expired cron job runs.
+* **ACP2E-5547** (for Adobe Commerce and Magento Open Source >=2.4.9 <2.4.10) - Fixes the issue where a catalog price rule reduces a product's price to zero when a product attribute is explicitly empty for a Store View.
+* **ACP2E-5550** (for Adobe Commerce and Magento Open Source >=2.4.7 <2.4.8) - Fixes the issue where configurable product variants don't receive all matching catalog price rule discounts when the rules have equal priorities.
+* **ACP2E-5240** (for Adobe Commerce and Magento Open Source >=2.4.4 <2.4.10) - Fixes the issue where some inventory reservations aren't cleared when an error occurs during order placement.
+* **AC-15054** (for Adobe Commerce and Magento Open Source >=2.4.8 <2.4.9) - Fixes the issue where products not assigned to the current website can still be added to the cart and purchased.
+* Versions updated: **ACSD-61845**, **ACP2E-5354**
+* Replaced patches: **ACSD-63406**, **ACSD-66120**, **ACP2E-4695**, **ACP2E-5185**
 
 ## v1.1.86 {#v1-1-86}
 
@@ -1340,275 +1372,3 @@ The [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) de
 * **MDVA-38799** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue where downloadable products weren't saved after creating a staging update.
 * **MDVA-37592** (*for Adobe Commerce >=2.3.6 <=2.4.2-p1*) - Fixes the issue when sorting by price doesn't work correctly for products with a zero price assigned to the shared catalog.
 * **MDVA-38827** (*for Adobe Commerce >=2.3.3-p1 <2.4.4*) - Fixes the issue where customers receive an order shipment email containing an error message.
-
-## v1.0.26 {#v1-0-26}
-
-* **MDVA-38468** (*for Adobe Commerce >=2.3.2 <=2.3.5-p2*) - Fixes the error when saving CMS pages: *Item with the same ID PAGE_ID already exists*.
-* **MDVA-34680** (*for Adobe Commerce >=2.3.6 <=2.3.7 || >=2.4.1 <2.4.3*) - Fixes the issue where Customer Account created time is not filtered correctly in customers grid.
-* **MDVA-37068** (*for Adobe Commerce >=2.3.1 <2.4.4*) - Fixes the issue where the incorrect tax rate displays when the shopping cart has only virtual products.
-* **MDVA-38608** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue where temporary tables are not deleted when the reindex is not finished successfully.
-* **MDVA-38308** (*for Adobe Commerce >=2.3.5 <=2.3.6-p1 || >=2.4.0 <=2.4.1-p1 || >=2.4.2 <2.4.4*) - Fixes the issues related to adding [!DNL Vimeo] videos to products.
-
-## v1.0.25 {#v1-0-25}
-
-* **MDVA-37916** (*for Adobe Commerce >=2.3.6 <2.4.3*) - Fixes the issue where the customer is not taken to the Payment Confirmation page when using the [!DNL Paypal Payment Advanced] method.
-* **MDVA-37082** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue when saving the custom stock of grouped products causes the product to show out of stock in the frontend.
-* **MDVA-36572** (*for Adobe Commerce >=2.3.5 <2.4.3*) - Fixes the issue when Credit Memo updates no longer cause duplicate product reservation updates in the database.
-* **MDVA-38132** (*for Adobe Commerce >=2.3.3 <2.4.3*) - Fixes the issue when the Admin panel is unreachable due to a *too many redirects* error.
-* **MDVA-38270** (*for Adobe Commerce >=2.4.1 <2.4.3*) - Fixes the issue with missing Gift card information in the order total in GraphQL.
-
-## v1.0.24 {#v1-0-24}
-
-* **MDVA-37779** (*for Adobe Commerce >=2.4.2 <=2.4.4*) - Fixes the issue with adding a configurable product to the cart via GraphQL when the website ID does not coincide with the store ID.
-* **MDVA-36832** (*for Adobe Commerce >=2.3.4 <=2.4.2-p1*) - Fixes the issue where images duplicate on pages when view width is 768px.
-* **MDVA-37874** (*for Adobe Commerce >=2.3.6 <=2.3.7 || >=2.4.1 <=2.4.2-p1*) - Fixes the issue where *Fixed discount amount for whole cart* is incorrectly applied to a bundle product containing more than one option.
-* **MDVA-37913** (*for Adobe Commerce >=2.3.0 <=2.4.0-p1*) - Fixes the issue where downloadable links disappear if the downloadable product gets updated via API.
-* **MDVA-34330** (*for Adobe Commerce >=2.3.1 <=2.4.2-p1*) - Fixes the issue where orders in the Orders grid are not filtered according to the Admin timezone.
-
-## v1.0.23 {#v1-0-23}
-
-* **MDVA-37478** (*for Adobe Commerce >=2.3.0 <=2.3.7*) - Fixes the issue where Adobe Commerce throws an error when creating a partial invoice for orders placed with the *Payment on Account* payment method through REST API.
-* **MDVA-37362** (*for Adobe Commerce >=2.3.4 <=2.4.2-p1*) - Fixes the issue where configurable product option values and variant attribute values were empty in GraphQL response.
-* **MDVA-37288** (*for Adobe Commerce 2.4.2*) - Fixes the issue where wrong tier prices were returned after GraphQL request.
-* **MDVA-37225** (*for Adobe Commerce >=2.4.1 <=2.4.2-p1*) - Fixes the issue where the upload process is stuck during quick order creation when there is an integer value in imported SKUs.
-* **MDVA-37224** (*for Adobe Commerce >=2.3.3 <=2.4.2-p1*) - Fixes the issue where customers cannot pay for negotiable quote with [!DNL PayFlow Pro] with another product in the cart.
-* **MDVA-36286** (*for Adobe Commerce >=2.3.6 <=2.4.2-p1*) - Fixes the issue where Page Builder products widget preview breaks if the same SKU has a different position in subcategories.
-* **MDVA-30186** (*for Adobe Commerce >=2.3.4 <=2.3.5-p2, >=2.4.0 <=2.4.0-p1, >=2.4.2 <=2.4.2-p1*) - Fixes the issue where attribute options are sorted by option value instead of attribute item count in GraphQL response.
-
-## v1.0.22 {#v1-0-22}
-
-* **MDVA-36718** (*for Adobe Commerce >=2.3.0 <=2.4.2*) - Fixes the issue where the old custom options remain after being changed via API.
-* **MDVA-35773** (*for Adobe Commerce >=2.3.6 <=2.3.6-p1 || >=2.4.1 <=2.4.2*) - Fixes the issue with the Grand Total not being shown as zero on the Invoice for orders with 100% discount.
-* **MDVA-36833** (*for Adobe Commerce 2.4.2*) - Fixes the issue with search results showing random numbers of products per page after excluding some products from shared catalog.
-* **MDVA-37182** (*for Adobe Commerce >=2.4.1 <=2.4.2*) - Fixes the issue with getting incorrect search results in both [!DNL Elasticsearch] version 6 and version 7.
-* **MDVA-36253** (*for Adobe Commerce >=2.4.0 <=2.4.1-p1*) - Fixes the issue where the wrong subtotal shows in the mini cart after item deletion.
-* **MDVA-36853** (*for Adobe Commerce 2.4.2*) - Fixes the issue with no images appear when loading large media galleries.
-
-## v1.0.21 {#v1-0-21}
-
-* **MDVA-34665** (*for Adobe Commerce >=2.3.4 <=2.3.4-p2*) - Fixes the issue with missing bundled products on category pages.
-* **MDVA-36615** (*for Adobe Commerce 2.4.2*) - Fixes the issue with incorrect product count in the Admin product grid.
-* **MDVA-36464** (*for Adobe Commerce >=2.4.0 <=2.4.2*) - Fixes the issue where the email notification configuration is not working at store-view level.
-* **MDVA-36138** (*for Adobe Commerce ^2.3.2*) - Fixes the issue where the shipping price is not adjusted and full shipping price is shown to customers if not all items in the cart qualify for the free shipping cart rule.
-* **MDVA-36424** (*for Adobe Commerce >=2.3.0 <=2.3.3-p1 || >=2.0.0 <2.2.0*) - Fixes the issue where media images attached to page builder elements disappear when the content is being edited repeatedly if the backend base URL is different from the storefront base URL.
-* **MDVA-35984** (*for Adobe Commerce ^2.4.0*) - Fixes the issue with incorrect product quantity and sellable quantity after creating multiple concurrent shipments for the same product.
-
-## v1.0.20 {#v1-0-20}
-
-* **MDVA-36170** (*for Adobe Commerce >=2.3.4 <2.4.2*) - This fixes the issue where the GraphQL query is not caching by using the category cache tag.
-* **MDVA-33168** (*for Adobe Commerce >=2.3.3 <2.4.2*) - Fixes the issue when updating a product attribute via API all other attributes change to an empty value.
-* **MDVA-19640** (*for Adobe Commerce >=2.3.0*) - Fixes the issue where [!DNL Advanced Reporting] is not showing any data.
-* **MDVA-11189** (*for Adobe Commerce >=2.3.0 <2.3.5*) - Fixes the issue when after importing a CSV file to update product stock, rows from the `cataloginventory_stock` table are deleted.
-* **MDVA-26639** (*for Adobe Commerce >=2.3.3-p1 <2.3.6*) - Fixes the issue where if a new order confirmation email template is created, the order items are missing in the order mail.
-* **MDVA-15546** (*for Adobe Commerce >=2.3.0*) - Fixes the issue where after creating an order a *Column entity_id where clause is ambiguous* error displays in the exception log.
-* **MDVA-21095** (*for Adobe Commerce >=2.3.0 <2.3.5*) - Fixes the issue when a query `INSERT INTO search_tmp` will not end after mass attribute value update.
-* **MDVA-23845** (*for Adobe Commerce >=2.3.2-p2 <2.3.5*) - Fixes the issue where email templates cannot be previewed after JavaScript minification is enabled.
-* **MDVA-22026** (*for Adobe Commerce >=2.3.2 <2.3.4*) - Fixes the issue where importing products from CSV file including images from external URLs fails.
-* **MDVA-22383** (*for Adobe Commerce >=2.3.0 <2.3.4*) - Fixes the issue where saving a product takes a long time and the page breaks.
-* **MC-41359** (*for Adobe Commerce >=2.3.6-p1 <2.3.7, >=2.4.2 <2.4.3*) - Fixes the issue of the incorrect SameSite cookie parameters settings.
-
-## v1.0.19 {#v1-0-19}
-
-* **MDVA-33614** (*for Adobe Commerce 2.4.1*) - Fixes the issue where Page Builder throws the following error: *An error has occurred while initiating Page Builder. Please consult with your technical support contact.*
-* **MDVA-35356** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue with incorrect store credit return after partially invoiced order cancellation.
-* **MDVA-33289** (*for Adobe Commerce >=2.4.0 <2.4.3*) - Fixes the issue where raw JavaScript code is displayed in the billing address UI during checkout if [!DNL Google Tag Manager] is enabled.
-* **MDVA-35982** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue where admin users restricted to a specific website cannot create a shipment for the order placed on same website.
-* **MDVA-35155** (*for Adobe Commerce >=2.3.0 <2.3.6*) - Fixes the issue where it is impossible to buy a bundle product if the option title was changed.
-* **MDVA-35910** (*for Adobe Commerce >=2.4.1 <2.4.3*) - Fixes the issue where it is impossible to create a new customer account after disabling the Login as Customer functionality.
-* **MDVA-34474** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue with adding a product to the requisition list using the API.
-* **MDVA-34591** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue with an incorrect cart rule discount calculation for *Maximum Qty Discount is Applied To* and *Discount Qty Step (Buy X)*.
-* **MDVA-33704** (*for Adobe Commerce >=2.4.0 <2.4.3*) - Fixes the issue where the *In store pickup* shipping option doesn't show up, though being configured to be available.
-* **MDVA-34928** (*for Adobe Commerce >=2.3.5 <2.3.5-p2*) - Fixes the issue where the page loader is displayed indefinitely after the store credit is removed from the payment.
-* **MDVA-35254** (*for Adobe Commerce >=2.3.1 <2.4.3*) - Fixes the issues with CAPTCHA during checkout.
-* **MDVA-35569** (*for Adobe Commerce >=2.3.4 <2.4.2*) - Fixes the issue where the *fixed product taxes* field is not being populated in GraphQL response when state is specified.
-* **MDVA-35847** (*for Adobe Commerce >=2.4.1 <2.4.3*) - Fixes the B2B issue where the Company Users form breaks if a custom customer attribute is used.
-* **MDVA-31307** (*for Adobe Commerce >=2.4.0 <2.4.2*) - Fixes the issue where there are *Out of memory* errors on certain categories due to problems with dynamic CSP whitelisting for cached blocks.
-
-## v1.0.18 {#v1-0-18}
-
-* **MDVA-32655** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the incorrect *in progress* message status to the correct *complete* message for consumer `quoteItemCleaner` after deleting several products.
-* **MDVA-34102** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the quantity of Default Stock is zero for disabled products on the Product Grid and Edit Product pages in the Admin area.
-* **MDVA-35286** (*for Adobe Commerce >=2.4.0 <2.4.2*) - Fixes the issue where there is an error if a customer has bundled products in the cart and switches from Multiple Addresses checkout to Onepage checkout.
-* **MDVA-35312** (*for Adobe Commerce >=2.4.1-p1 <2.4.2*) - Fixes response code 500 when an empty GraphQL request.
-* **MDVA-34189** (*for Adobe Commerce >=2.3.4 <2.4.3*) - Fixes 503 first byte timeout on [!DNL Visual Merchandiser] queries when loading the Admin Category page.
-* **MDVA-34695** (*for Adobe Commerce >=2.3.0 <2.4.1*) - Fixes negative `children_count` after deleting categories.
-
-## v1.0.17 {#v1-0-17}
-
-* **MDVA-34012** (*for Adobe Commerce >=2.3.1 <2.4.3*) - Fixes the issue where the *Use default value* checkbox gets cleared after the scheduled changes are applied. The issue appears once the scheduled changes are no longer in effect.
-* **MDVA-35064** (*for Adobe Commerce >=2.3.3 <2.4.3*) - Fixes the issue where URL rewrites are not generated for configurable products created via API.
-* **MDVA-34943** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where quick order caches the previously entered SKUs.
-* **MDVA-35197** (*for Adobe Commerce >=2.3.5 <2.4.0*) - Fixes the issue where there's an error when adding to cart using GraphQL if previously added products become out of stock.
-* **MDVA-34850** (*for Adobe Commerce >=2.3.1 <2.4.0*) - Fixes the issue where the out-of-stock options of a configurable product are not displayed instead of being displayed as struck-through.
-* **MDVA-34867** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue where values for a condition field set for a scheduled update are not being saved.
-* **MDVA-35092** (*for Adobe Commerce >=2.3.5 <2.4.3*) - Fixes the issue where users are not able to add [!DNL Vimeo] videos due to deprecated [!DNL Vimeo] API.
-
-## v1.0.16 {#v1-0-16}
-
-* **MDVA-33453** (*for Adobe Commerce >=2.3.6 <2.4.3*) - Fixes the issue where Page Builder Products content type preview breaks if matching products have different prices for each website.
-* **MDVA-32634** (*for Adobe Commerce ^2.3.1*) - Fixes the issue where the `url_path` of the category assigned to all store remains unchanged after moving the category in the hierarchy.
-* **MDVA-33344** (*for Adobe Commerce ^2.3.0*) - Fixes the issue where hard coded `rma_item` entity default attribute set ID is used instead of the value from the database.
-* **MDVA-34192** (*for Adobe Commerce >=2.3.4 <2.4.3*) - Fixes the issue where it is impossible to modify/specify customer date of birth using dd/mm/yyyy format.
-* **MDVA-34847** (*for Adobe Commerce ^2.3.0*) - Fixes store IDs type conversion to integer for SQL condition in Admin collections for Admin User with custom permissions.
-* **MDVA-34886** (*for Adobe Commerce ^2.3.2*) - Fixes the issue where search does not return results if *weight* product attribute is configured as searchable.
-
-## v1.0.15 {#v1-0-15}
-
-* **MDVA-33559** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue of [!DNL PayPal Payflow Pro] payment failing with redirect parameter list format error.
-* **MDVA-34023** (*for Adobe Commerce >=2.3.0 <2.4.3*) - Fixes the issue where the error *No such entity with addressId* displays randomly on visitors' browsers.
-* **MDVA-32759** (*for Adobe Commerce >=2.3.1 <2.4.3 with B2B extension*) - Fixes the issue where Shared Catalogs are deleting existing tier pricing.
-* **MDVA-33482** (*for Adobe Commerce ^2.3.5*) - Fixes the issue where generating a Credit Memo against a partial invoice results in tax for the total order instead of tax for that partial invoice.
-* **MDVA-33393** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the error *Provided countryId does not exist*.
-* **MDVA-33632** (*for Adobe Commerce >=2.3.0 <2.3.7*) - Provides a fix where the exception message *This product is out of stock* is now displayed to an admin user when trying to re-order an out of stock product.
-* **MDVA-34469** (*for Adobe Commerce >=2.4.1 <2.4.2*) - Fixes the issue where GraphQL mutations on a customer's cart fail when using multiple store views.
-* **MDVA-33976** (*for Adobe Commerce >=2.3.0 <2.3.7*) - Fixes the issue where the bundle product is shown Out Of Stock on the storefront after removing the second option from the bundle product.
-* **MDVA-33894** (*for Adobe Commerce >=2.4.0 <2.4.1 with B2B extension*) - Fixes multiple issues for Quick Order functionality including adding and removing multiple products and SKU case sensitivity.
-* **MDVA-27664** (*for Adobe Commerce >=2.3.4 <2.3.6*) - Fixes the issue in the customer registration form causing an error to display: *ERROR - The Date of Birth should not be greater than today.*
-* **MDVA-33970** (*for Adobe Commerce >=2.3.4 <2.4.2*) - Fixes the issue where there is the wrong currency sign in the Credit Memo when the price attribute's scope is set to website.
-* **MDVA-33992** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue of B2B special pricing displaying incorrectly during checkout.
-* **MDVA-34100** (*for Adobe Commerce >=2.3.4 <2.4.2 with B2B extension*) - Fixes the issue where a company account cannot be created from the company structure page.
-
-## v1.0.14 {#v1-0-14}
-
-* **MDVA-31969** (*for Adobe Commerce >=2.3.3 <2.3.5, >=2.4.0 <2.4.2*) - Fixes the issue with duplicated images after product import from a CSV file.
-* **MDVA-33382** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issues with indexers invalidation after products removal from a category.
-* **MDVA-28511** (*for Adobe Commerce >=2.3.5 <2.3.6*) - Fixes the issue where it is not possible to complete [!DNL PayPal] checkout if the Name field contains certain characters (like accented capital letters).
-* **MDVA-31519** (*for Adobe Commerce >=2.3.5 <2.3.6*) - Fixes the issue with wait timeouts in guest checkout when a site-wide sales rule is in use.
-* **MDVA-33281** (*for Adobe Commerce >=2.3.4 <2.3.6*) - Fixes the issue where there is a fatal error in `inventory:reservation:list-inconsistencies` because of wrong SKU parameter type.
-* **MDVA-24201** (*for Adobe Commerce >=2.3.0 <2.3.5*) - Fixes the issue where prices do not reflect the scheduled cart price rule until manually re-indexed.
-* **MDVA-32694** (*for Adobe Commerce >=2.3.0 <2.3.6 || >= 2.4.0 <2.4.2*) - Fixes the issue where an admin user cannot add a product to a negotiable quote if it is related to a not default store.
-* **MDVA-33516** (*for Adobe Commerce >=2.3.0 <2.3.6*) - Fixes the issue where editing a bundle product in a requisition list leads to an error.
-* **MDVA-33975** (*for Adobe Commerce >=2.3.4 <2.4.2*) - Fixes multiple issues related to price calculation in GraphQL requests.
-
-## v1.0.13 {#v1-0-13}
-
-* **MDVA-30858** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue with [!DNL PayPal] Settlement reports not being available under **Reports** > **Sales** > **[!DNL PayPal]** Settlement as expected.
-* **MCP-87** (*for Adobe Commerce >=2.3.1 <2.4.2*) - Improved indexation time for category product and stock indexers for large profiles.
-* **MDVA-33106** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where the rescheduled product changes are erased after the cron `run` command is executed.
-* **MDVA-19391** (*for Adobe Commerce >=2.3.0 <2.3.5*) - Fixes the issue where `analytics_collect_data` is throwing an error due to NULL description records in the `catalog_category_entity_text` table.
-* **MDVA-20376** (*for Adobe Commerce >=2.3.2 <2.3.4*) - Fixes the issue with the *No such entity with customerId = 1* error in the `exception.log` for logged in customers after order placement.
-* **MDVA-23764** (*for Adobe Commerce >=2.3.2 <2.3.5*) - Fixes the bug in `JsFooterPlugin.php` that affects the display of dynamic blocks.
-* **MDVA-13203** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where the *Integrity constrain violation search_tmp_ table* error appears after a full reindex.
-* **MDVA-23426** (*for Adobe Commerce >=2.3.3 <2.3.5*) - Fixes the issue where notification emails sent by Adobe Commerce contain a blank body with content being added as attachment.
-* **MDVA-22150** (*for Adobe Commerce >=2.3.1 <2.3.4*) - Fixes the issue where customers with a configurable product in cart and a coupon applied cannot login if that configurable product is disabled in the Admin.
-* **MDVA-32545** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where invoices are not sent out automatically when creating orders from the Admin.
-* **MDVA-32714** (*for Adobe Commerce >=2.3.4 <2.4.1*) - Fixes the issue where customer group price is not working in GraphQL product query.
-
-## v1.0.12 {#v1-0-12}
-
-* **MDVA-31399** (*for Adobe Commerce >=2.3.2 <2.4.2*) - Adds the *Subtotal (Incl. Tax)* option to price rule conditions.
-* **MDVA-31236** (*for Adobe Commerce >=2.4.0 <2.4.2*) - Fixes the issue where the Admins with custom resource access are not able to set up 2FA or log in.
-* **MDVA-30845** (*for Adobe Commerce >=2.3.5 <2.3.7*) - Fixes the issue where the *Sorry, no quotes are available for this order at this time* error is displayed when failing to connect to UPS XML/USPS/DHL, and no other shipping method is available.
-* **MDVA-32133** (*for Adobe Commerce >=2.4.0 <2.4.1*) - Fixes the issue where media gallery is not loading from Page Builder in certain cases.
-* **MDVA-12304** (*for Adobe Commerce >=2.3.0*) - Increases the maximum number of cookies from 50 to 200.
-* **MDVA-32632** (*for Adobe Commerce >=2.3.2 <2.3.5*) - Fixes the issue where orders appear in the payment system, but not in Adobe Commerce.
-* **MDVA-32449** (*for Adobe Commerce >=2.3.0 <2.3.6 || 2.4.0 || >=2.4.1 <2.4.2 with B2B extension*) - Fixes the issue where the order history loads very slowly or does not load at all.
-* **MDVA-32739** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where enabling Asynchronous Email Notifications sends out old sales emails.
-
-## v1.0.11 {#v1-0-11}
-
-* **MC-38509** (*for Adobe Commerce 2.3.6, 2.4.1*) - Fixes the issue where the *Create an Account* button stays disabled after correcting invalid data in the *Create New Customer Account* form.
-* **MDVA-31006** (*for Adobe Commerce 2.3.0, 2.3.1*) - Fixes the issue where duplicated orders appear after placing an order using [!DNL Paypal Express] payment.
-* **MDVA-25602** (*for Adobe Commerce 2.3.0*) - Fixes issue with [!DNL PayPal Payflow Pro] payment method and treating cookies as `SameSite=Lax` by default in the Chrome 80 browser and API response redirect to customer login page.
-
-## v1.0.10 {#v1-0-10}
-
-Minor fixes for patch versions
-
-## v1.0.9 {#v1-0-9}
-
-* **MDVA-31363** (*for Adobe Commerce >=2.3.2 <2.4.2*) - Fixes the issue where the Cart Price Rule with coupon does not apply via GraphQL when *Fixed amount discount for whole cart* action is used.
-* **MDVA-30889** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where an error occurs after invoicing a bundle with virtual and simple products as options.
-* **MDVA-31791** (*for Adobe Commerce >=2.3.4 <2.3.5*) - Improves the performance of the product page in cases when target rules or linked products are used.
-* **MDVA-31168** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where the product export CSV file does not appear, and there is a memory allocation error.
-* **MDVA-32313** (*for Adobe Commerce >=2.3.0 <2.3.4*) - Fixes the issue where configurable products could be added to the wishlist with the wrong configuration options.
-* **MDVA-31759** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where products are not updated with *dropdown* and *textarea* attribute values during CSV import.
-* **MDVA-32012** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where zip codes in Korea and Argentina cannot be validated.
-* **MDVA-31640** (*for Adobe Commerce >=2.3.1 <2.3.6 || >=2.4.0 <2.4.1*) - Fixes the issue where a special price cannot be updated via REST API.
-* **MDVA-28651** (*for Adobe Commerce >=2.3.0 <2.3.6 || >2.4.0 with B2B extension*) - Fixes the issue where there are performance problems with loading negotiable quotes via REST API.
-
-## v1.0.8 {#v1-0-8}
-
-* **MDVA-31242** (*for Adobe Commerce >=2.3.0 <2.4.1 with B2B extension*) - Fixes the issue where a wrong currency sign is displayed in Credit Memo grid.
-* **MDVA-31295** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where reward points are not calculated when a partial order is completed and items are taxed.
-* **MDVA-30112** (*for Adobe Commerce >=2.3.4 <2.4.2*) - Fixes the issue where if the number of orders exceeds the *bunch-size* value, Adobe Commerce considers the orders with *pending* status as inconsistencies.
-* **MDVA-31150** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where the store credit and gift card balances are not returned by the GET Invoice Rest API call, when the invoice was posted by Rest API call and the order was partially paid by store credit and gift card accounts.
-* **MDVA-30963** (*for Adobe Commerce >=2.3.2 <2.4.2*) - Fixes the issue where products filtering results set to only contain values specified for *All store views* scope in the Admin, include products with values overridden on the store view level.
-* **MDVA-29954** (*for Adobe Commerce >=2.3.0 <2.3.6 || 2.4.0 || 2.4.2 with B2B extension*) - Fixes the issue where the *New Company Registration Request* and *You've been linked to a company* emails are sent from the wrong address.
-* **MDVA-28357** (*for Adobe Commerce >=2.3.2 <2.3.6 || >=2.4.0 <2.4.1*) - Replaces the standard analyzer with a custom analyzer with keyword tokenizer for the SKU field in the [!DNL ElasticSearch] index to make wildcard search queries work with SKUs containing a hyphen ("-").
-
-## v1.0.7 {#v1-0-7}
-
-* **MDVA-30972** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where custom order status was changed to *Processing* after partial shipment creation using WebApi.
-* **MDVA-30428** (*for Adobe Commerce >=2.3.4 <2.3.5*) - Fixes the issue where customers cannot add a product to wishlist if this product is assigned to a custom inventory source.
-* **MDVA-30594** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where an order with multiple addresses could not be saved during checkout when FPT is configured.
-* **MDVA-29148** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue when creating a product via an API call, the product custom attribute of `\Magento\Eav\Model\Entity\Attribute\Backend\ArrayBackend` (like Multiselect) type does not use its default value if no value was provided in the payload.
-* **MDVA-30837** (*for Adobe Commerce >=2.3.1 <2.3.5*) - Added a configuration setting *Include Tax to Amount: Yes/No* in Free Shipping method configuration. When *Include Tax to Amount* is set to *Yes*, Minimum Order Amount is calculated as Subtotal + Tax. When *Include Tax to Amount* is set to *No*, Minimum Order Amount is calculated as Subtotal
-* **MDVA-25028** (*for Adobe Commerce >=2.3.2 <2.3.3 || >=2.3.5 <2.3.6*) - Fixes the issue when orders that are placed using [!DNL PayPal Payflow Pro] are not set to Suspected Fraud status when fraud filters are triggered.
-* **MDVA-31224** (*for Adobe Commerce >=2.3.3 <2.3.5*) - Improves the performance of the `catalog_product_price` re-index operation for bundle products.
-* **MDVA-31321** (*for Adobe Commerce >=2.3.2 <2.3.5*) - Fixes a blank page (error) when *Show All* is selected. [!DNL Elasticsearch] returns large list of product ids. In this scenario the order by clause gets converted to an incorrect SQL format.
-* **MDVA-30815** (*for Adobe Commerce >=2.3.2 <2.3.4*) - Fixes the issue where when you change how many search results should be displayed on the search results page, Adobe Commerce displays a blank page. [!DNL Elasticsearch] now correctly displays results from category pages when you change the number of search results viewed per page.
-* **MDVA-30782** (*for Adobe Commerce >=2.3.5 <2.4.2*) - Fixes the issue where Dynamic Block is displayed regardless of cart rule.
-* **MDVA-31021** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where performance issues exists in `module-catalog-import-export/Model/Import/Product/Option.php`. If there are more than ~100k records in `catalog_product_option` table, a new CSV with single product takes less than 10 sec to validate.
-* **MDVA-31007** (*for Adobe Commerce >=2.4.0 <2.4.1*) - Fixes the issue where custom address attributes are not correctly displayed in the order details page in the my account area and in the backend.
-* **MDVA-29389** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue with Advanced Reporting where the `analytics_collect_data` cronjob says: *Port must be configured within host parameter (like localhost:3306)*.
-* **MDVA-31343** (*for Adobe Commerce >=2.3.4 <2.3.6*) - Fixes the issue with the removed body class `page-layout-category-full-width` when a category is scheduled.
-* **MDVA-30945** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where you receive a fatal error message when updating carts `Call to a member function getValue() on null in module-configurable-product CartItemProcessor.php`.
-
-## v1.0.6 {#v1-0-6}
-
-* **MDVA-28993** (*for Adobe Commerce >=2.3.4 <2.4.0*) - Implements the *Minimum should match* functionality and partial search for [!DNL Elasticsearch] engine. Solves issues with hyphens in search queries.
-* **MDVA-30102** (*for Adobe Commerce >=2.3.2 <=2.4.0*) - Fixes the issue where Redis cache grows up quickly since layout caches don't have TTL.
-* **MDVA-30599** (*for Adobe Commerce >=2.3.4 <=2.4.0*) - Fixes the issue where guest quotes created using API are incorrectly marked as quotes for logged in customers.
-* **MDVA-29446** (*for Adobe Commerce >=2.3.3 <=2.4.0*) - Fixes the issue where the price of not applicable shipping method is shown as zero during checkout.
-* **MDVA-30357** (*for Adobe Commerce >=2.3.2 <=2.4.0*) - Fixes the issue with wrong image URLs are created when generating a sitemap by cron.
-* **MDVA-30565** (*for Adobe Commerce >=2.3.2 <=2.3.3-p1*) - Fixes the issue where *No such entity with cartid = 0* error is displayed for guest customer on storefront checkout if persistent shopping cart is enabled.
-* **MDVA-29787** (*for Adobe Commerce >=2.3.0 <=2.4.0*) - Fixes the issue where target rule for related products does not work when *is one of* condition is used to define products to be displayed.
-* **MDVA-30977** (*for Adobe Commerce >=2.3.4 <=2.3.5-p2*) - Fixes the issue with random products missing from categories after reindex.
-* **MDVA-28202** (*for Adobe Commerce >=2.3.4 <=2.4.2*) - Fixes the issue where Layered Navigation doesn't filter configurable products correctly when MSI is used.
-* **MDVA-28300** (*for Adobe Commerce >=2.3.0 <2.3.6*) - Fixes the issue where GQL request doesn't reflect the price changes from catalog price rules.
-* **MDVA-31006** (*for Adobe Commerce >=2.3.2 <=2.4.2*) - Fixes the issue where duplicated orders appear after placing an order using [!DNL Paypal Express] payment.
-
-## v1.0.5 {#v1-0-5}
-
-* **MDVA-30841** (*for Adobe Commerce >=2.3.4 <2.3.6 || 2.4.0*) - Fixes the issue with layered navigation, where the *No* value for boolean type product attributes was not included in layered navigation if [!DNL Elasticsearch] was used as a search engine.
-* **MDVA-28191** (*for Adobe Commerce >=2.3.3 <2.4.2*) - Fixes the issue where no payment methods are loaded during order creation via the Admin.
-* **MDVA-29959** (*for Adobe Commerce >=2.3.0 <=2.3.3-p1 with B2B extension*) - Fixes the issue where restricted admin user with *Companies* permissions is not allowed to delete company account.
-* **MDVA-30265** (*for Adobe Commerce >=2.3.3 <2.4.2*) - Fixes the issue where shipment tracking link stops working after Invoice creation.
-* **MDVA-28409** (*for Adobe Commerce >=2.3.4 <2.3.6 || 2.4.0*) - Fixes the issue where the `sales_clean_quotes` cron job fails with *out-of-memory* error when the number of expired quotes in the database is huge.
-* **MDVA-30593** (*for Adobe Commerce >=2.3.0 <2.3.4*) - Fixes the issue where quotes that expired according to the Quote Lifetime setting are not cleaned up.
-* **MDVA-30107** (*for Adobe Commerce >=2.3.0 <2.3.6*) - Fixes the issue where store switcher doesn't work as expected if different base URLs are used for store views.
-* **MDVA-28763** (*for Adobe Commerce >=2.3.2 <2.3.4*) - Fixes the issue where product image is getting duplicated after updating product information using REST API more than once.
-* **MDVA-30284** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the issue where Catalog Search indexer fails due to the following *[!DNL Elasticsearch] error: limit of total fields in index has been exceeded.*
-* **MDVA-29042** (*for Adobe Commerce >=2.3.3 <=2.3.4-p2 with B2B extension*) - Fixes the issue where Catalog permissions were changed to *Allow* automatically after new product was added to the shared catalog.
-* **MDVA-30428** (*for Adobe Commerce >=2.3.3 <2.4.2*) - Fixes the issue where customers cannot add a product to wishlist if this product is assigned to a custom inventory source.
-* **MDVA-28661** (*for Adobe Commerce >=2.3.0 <2.4.2 with B2B extension*) - Fixes the issue where an error is thrown in the Company Users company account section after company admin is changed.
-
-## v1.0.4 {#v1-0-4}
-
-* **MDVA-30195** (*for Adobe Commerce 2.3.1 - 2.3.4-p2*) - Fixes the issue where cron jobs fail if database name is too long, resulting in categories not being updated on the frontend.
-* **MDVA-30106** (*for Adobe Commerce ^2.3.0*) - Fixes an issue where during checkout payments are not loaded with *Cannot read property 'length' of null* error in JS console.
-* **MDVA-28656** (*for Adobe Commerce >=2.3.1 <2.3.6 || >=2.4.0 <2.4.2*) - Fixes the issue where if an order was placed with no payment information required (for example, with 100% discount) and an invoice was created for the order, the order status changes to *Closed* instead of Complete.
-* **MDVA-30209** (*for Adobe Commerce 2.3.0 - 2.3.3-p1*) - Fixes the issue where the customer group was changed to default if customer updated their account information.
-* **MDVA-30123** (*for Adobe Commerce >=2.3.4 <2.4.2*) - Fixes the issue where attribute option labels are not translated correctly for GraphQL queries.
-* **MDVA-29996** (*for Adobe Commerce >=2.3.3 <2.4.2*) - Fixes the issue where after enabling category permission, the category page is not getting cached by Full Page Cache.
-* **MDVA-30164** (*for Adobe Commerce >=2.3.1 <2.4.2*) - Fixes the issue where customers records cannot be exported from the Customers grid if custom customer attributes exist.
-* **MDVA-30444** (*for Adobe Commerce >=2.3.0 <2.4.1*) - Fixes the issue where no confirmation email is sent for orders placed using GraphQL.
-* **MDVA-30490** (*for Adobe Commerce 2.3.4 - 2.3.5-p2*) - Fixes the issue where products comparison throws the 500 error page if one of the products has an empty short description.
-* **MDVA-30232** (*for Adobe Commerce >=2.3.1 <2.4.1*) - Fixes the issue where it is not possible to re-order if the original order contains a gift card.
-* **MDVA-29965** (*for Adobe Commerce >=2.3.3 <2.4.0*) - Fixes the issue where customers get Invalid Form Key error when adding a product to the cart.
-* **MDVA-30008** (*for Adobe Commerce >=2.3.0 <2.4.2*) - Fixes the B2B issue where it is not possible to place orders through Admin API for a product which is in a public catalog.
-* **MDVA-22469** (*for Adobe Commerce 2.3.2-p2 - 2.3.3-p1*) - Fixes the issue where after upgrading to Adobe Commerce 2.3.3, Page Builder is not working in the Admin panel and some JS and CSS files are not loading.
-* **MC-35984** (*for Adobe Commerce >=2.4.0 <2.4.1*) - Fixes the issue where merchants could not interact with any page elements on the Returns page after creating a shipping label for a Return Merchandise Authorization (RMA).
-
-## v1.0.3 {#v1-0-3}
-
-* **MDVA-25602** (*for Adobe Commerce 2.3.0 - 2.3.4*) - Fixes the issue with [!DNL PayPal Payflow Pro] payment method and treating cookies as `SameSite=Lax` by default in the Chrome 80 browser and API response redirect to customer login page.
-* **MDVA-26694** (*for Adobe Commerce >=2.3.0 <2.3.6 || 2.4.0*) - Fixes the issue with product and catalog caches expiring daily, though being scheduled to expire differently.
-* **MDVA-27825** (*for Adobe Commerce >=2.3.0 <2.4.1*) - Fixes the issue where exporting of big amounts of data failed because of memory leak.
-* **MDVA-29085** (*for Adobe Commerce >=2.3.0 <=2.3.5-p1*) - Fixes the B2B issue where no required new company emails are sent out if a company is created by API.
-* **MDVA-29344** (*for Adobe Commerce >=2.3.5 <=2.4.0-p1*) - Fixes the issue where Page Builder gets stuck after copying text from a header element to a text element.
-* **MDVA-29835** (*for Adobe Commerce >2.3.1 <2.4.2*) - Fixes the issue where gift card orders contained two codes instead one.
-* **MDVA-30052** (*for Adobe Commerce >=2.3.2-p2 <2.3.5*) - Fixes the issue with private content (local storage) not being populated correctly, which resulted in performance problems.
-* **MDVA-30131** (*for Adobe Commerce >=2.3.4 <2.3.6 || 2.4.0*) - Fixes the issue with layered navigation, where the *No* value for boolean type product attributes was not included in layered navigation if [!DNL Elasticsearch] was used as a search engine.
-* **MDVA-35514** (*for Adobe Commerce >=2.4.0 <2.4.1*) - Fixes the issue with creating a shipping label and adding ordered products to a package in the Create Packages modal window.
