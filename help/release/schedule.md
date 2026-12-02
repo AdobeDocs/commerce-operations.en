@@ -29,9 +29,9 @@ In addition to the scheduled quality, security, and beta patches listed on this 
 
 Adobe Commerce patch releases are released based on the following guidelines:
 
-- **Isolated critical security fixes**—Targeted, non-cumulative fixes for Critical vulnerabilities with a CVSS score from 9.0 to 10.0, inclusive, are released monthly for release lines in standard or extended support. These fixes are also included in the corresponding cumulative Composer `-p` release. The isolated fixes apply only to the immediately preceding `-p` release for the same release line, enabling customers to remediate quickly when they cannot immediately apply the new full Composer security patch release.
+- **Isolated critical security fixes**—If there are vulnerabilities with a Common Vulnerability Scoring System (CVSS) score of 9.0 or higher, Adobe releases monthly [isolated critical security fixes](versioning-policy.md#isolated-critical-security-fix) for release lines in standard or extended support. Applying them is optional. They are separate from the isolated security patches described in the next guideline.
 
-- **Isolated security patch file**—Individual, non-cumulative [security patch files](versioning-policy.md#isolated-security-patch-file) are released only for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their respective [security-only transitional periods](lifecycle-policy.md#security-only-transitional-period). These files provide limited security fixes and do not include quality fixes. Customers must be on the latest security patch release (the latest `-p` version) for their release line, as isolated security fixes are tested exclusively against that version. Isolated security patch files are not released for release lines in standard or extended support beginning in January 2027.
+- **Isolated security patch**—Individual, non-cumulative [security patches](versioning-policy.md#isolated-security-patch) are released only for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their respective [security-only transitional periods](lifecycle-policy.md#security-only-transitional-period). These patches provide limited security fixes and do not include quality fixes. Customers must be on the latest security patch release (the latest `-p` version) for their release line, as isolated security patches are tested exclusively against that version. Isolated security patches are not released for release lines in standard or extended support beginning in January 2027.
 
 - **Security patches**—Beginning in January 2027, [security patches](versioning-policy.md#security-patch-release) (`-p` releases) are released monthly for all Adobe Commerce release lines in [standard or extended support](lifecycle-policy.md). These cumulative patches include all previously released security, compliance, and quality hotfixes for the applicable release line.
 
@@ -41,7 +41,7 @@ Adobe Commerce patch releases are released based on the following guidelines:
 
 - **Beta patches**—One [beta patches](versioning-policy.md#beta-patch-release) for the Adobe Commerce 2.4.x LTS release line is released annually.
 
-See the following calendars for details. The 2027 calendar shows the monthly cadence that begins in January 2027. The 2026 calendar is historical: it shows the schedule that applied during 2026, including isolated security patch files for release lines that now receive monthly `-pN` releases.
+See the following calendars for details. The 2027 calendar shows the monthly cadence that begins in January 2027. The 2026 calendar is historical: it shows the schedule that applied during 2026, including isolated security patches for release lines that now receive monthly `-pN` releases.
 
 >[!BEGINTABS]
 
@@ -61,7 +61,7 @@ See the following calendars for details. The 2027 calendar shows the monthly cad
 
 >[!NOTE]
 >
->Extended support patches are available only to Adobe Commerce customers on release lines in extended support. Isolated security patch files are available only to Adobe Commerce customers on release lines in the [security-only transitional period](lifecycle-policy.md#security-only-transitional-period).
+>Extended support patches are available only to Adobe Commerce customers on release lines in extended support. Isolated security patches are available only to Adobe Commerce customers on release lines in the [security-only transitional period](lifecycle-policy.md#security-only-transitional-period).
 
 ## Release notification channels
 

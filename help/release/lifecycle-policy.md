@@ -29,7 +29,7 @@ The standard three-year support period from the General Availability (GA) date. 
 
 - **Quality fixes** – Customers can access quality fixes by contacting [Adobe Commerce Support](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) or through the self-serve [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html).
 
-- **Security fixes** – Adobe provides security fixes through cumulative [security patches](versioning-policy.md#security-patch-release) for the three-year support period.
+- **Security fixes** – Adobe provides security fixes through cumulative [security patches](versioning-policy.md#security-patch-release) for the three-year support period. For vulnerabilities with a Common Vulnerability Scoring System (CVSS) score of 9.0 or higher, Adobe also releases optional [isolated critical security fixes](versioning-policy.md#isolated-critical-security-fix).
 
 - **Hotfixes** – For critical security issues, such as zero-day vulnerabilities, Adobe provides [hotfixes](https://support.magento.com/hc/en-us/sections/360003869892-Known-issues-patches-attached-) for all customers on a supported version, even if they are not on the latest patch or security patch release. Note that a hotfix is not comprehensive and does not address all security issues that would be resolved by upgrading to the latest release.
 
@@ -43,14 +43,14 @@ Adobe encourages customers to upgrade as soon as possible. However, to provide g
 
 ## Security-only transitional period
 
-A one-time, time-limited transitional period available only for versions 2.4.4, 2.4.5, and 2.4.6 after their extended support ends. The security-only transitional period provides limited isolated security fixes only (no quality fixes).
+A one-time, time-limited transitional period available only for versions 2.4.4, 2.4.5, and 2.4.6 after their extended support ends. The security-only transitional period provides limited isolated security patches only (no quality fixes).
 
 During this period:
 
-- Adobe releases isolated security patch files only. It does not release new `-pN` versions.
+- Adobe releases isolated security patches only. It does not release new `-pN` versions.
 - Adobe does not provide quality fixes, [!DNL Quality Patches Tool] patches, or engineering assistance through Adobe Commerce Support.
 - PCI compliance is not guaranteed. See [PHP end of life and PCI compliance](#php-end-of-life-and-pci-compliance).
-- Isolated security patch files are available to Adobe Commerce customers only, not Magento Open Source.
+- Isolated security patches are available to Adobe Commerce customers only, not Magento Open Source.
 
 >[!IMPORTANT]
 >
