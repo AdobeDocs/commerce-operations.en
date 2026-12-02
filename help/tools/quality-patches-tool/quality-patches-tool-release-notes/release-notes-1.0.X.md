@@ -1,7 +1,6 @@
 ---
 title: Quality Patches Tool v1.0.3-1.0.26 release notes
 description: Learn about the patches available for Adobe Commerce and the issues they resolve.
-exl-id: 22262555-f5ea-49ad-98ad-ea8428ef66d5
 type: Troubleshooting
 autotag-review: '2026-05-29T17:40:45.034Z'
 TQID: 'https://experienceleague.adobe.com/HHiR-UPHRK-dZCKE9L6H1bfm4hykrOgYsBm-XJv8zyE'
