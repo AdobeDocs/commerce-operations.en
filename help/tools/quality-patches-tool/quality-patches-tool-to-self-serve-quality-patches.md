@@ -39,4 +39,6 @@ Having installed the tool, you can check for available patches and apply or reve
 ## Related reading
 
 * [Patches available in Quality Patches Tool](/help/tools/quality-patches-tool/usage.md)
-* [Quality Patches Tool release notes](/help/tools/quality-patches-tool/release-notes.md)
+* Quality Patches Tool release notes {#quality-patches-tool-release-notes}
+  * [Quality Patches Tool v1.0.3-1.0.26 release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
+  * [Quality Patches Tool v1.1.0-1.1.X release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
