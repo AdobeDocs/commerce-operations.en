@@ -52,8 +52,8 @@ color: red
     - [[!DNL Quality Patches Tool]: Search for patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}
     - [Usage](quality-patches-tool/usage.md)
     - Quality Patches Tool release notes {#quality-patches-tool-release-notes}
-        - [Quality Patches Tool v1.0.3-1.0.26 release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
         - [Quality Patches Tool v1.1.0-1.1.X release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+        - [Quality Patches Tool v1.0.3-1.0.26 release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)   
     - Patches available in Quality Patches Tool {#patches-available-in-qpt}
         - [Overview](quality-patches-tool/patches-available-in-qpt/patches-available-in-qpt-tool-overview.md)
         - v1.1.0 {#v1-1-0}
