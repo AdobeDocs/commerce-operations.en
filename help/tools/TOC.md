@@ -1112,6 +1112,7 @@ color: red
            - [ACP2E-4929: Attribute labels on the Compare Products page display translations from a different store view instead of the current one](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
         - v1.1.86 {#v1-1-86}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+           - [ACP2E-5057: GraphQL returns global bundle option prices instead of website prices when Catalog Price Scope set to Website](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
            - [ACP2E-5333: Refreshing customer segment with Total Number of Orders condition and is not operator fails with Unknown operator error](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
            - [ACP2E-5254: Products added to requisition list don't appear when customer opens list until cache cleared](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
            - [ACP2E-5094: Page loads are slower when MAGENTO_DC_* environment variable set](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
