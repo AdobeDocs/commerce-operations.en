@@ -51,7 +51,9 @@ color: red
     - [[!DNL Quality Patches Tool]: A self-service tool for quality patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
     - [[!DNL Quality Patches Tool]: Search for patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}
     - [Usage](quality-patches-tool/usage.md)
-    - [Release notes](quality-patches-tool/release-notes.md)
+    - Quality Patches Tool release notes {#quality-patches-tool-release-notes}
+        - [Quality Patches Tool v1.1.0-1.1.X release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+        - [Quality Patches Tool v1.0.3-1.0.26 release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)   
     - Patches available in Quality Patches Tool {#patches-available-in-qpt}
         - [Overview](quality-patches-tool/patches-available-in-qpt/patches-available-in-qpt-tool-overview.md)
         - v1.1.0 {#v1-1-0}
@@ -1096,6 +1098,8 @@ color: red
            - [ACP2E-4741: Saving a linked product hides another product from the storefront with custom stock](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
         - v1.1.85 {#v1-1-85}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+           - [ACP2E-5208: Requisition List section reloads on every Storefront page navigation without changes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
+           - [ACP2E-5354: Company account customer appears multiple times in Admin Customers grid after REST API update](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
            - [ACP2E-5088: Persistent shopping cart is cleared when the customer session expires](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
            - [ACP2E-5124: Import button available in validation results after failed validation when Validation Strategy is Stop on Error](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
            - [AC-17456: HTTP 500 error when editing Global scope on Design Configuration page in PHP 8.4 and 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
@@ -1109,6 +1113,13 @@ color: red
         - v1.1.86 {#v1-1-86}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
            - [ACP2E-5295: Parallel product price reindexing fails with child process error when run after Inventory indexer](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+           - [ACP2E-5057: GraphQL returns global bundle option prices instead of website prices when Catalog Price Scope set to Website](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
+           - [ACP2E-5333: Refreshing customer segment with Total Number of Orders condition and is not operator fails with Unknown operator error](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
+           - [ACP2E-5254: Products added to requisition list don't appear when customer opens list until cache cleared](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
+           - [ACP2E-5094: Page loads are slower when MAGENTO_DC_* environment variable set](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+           - [ACP2E-5221: Catalog Product Permissions indexer takes longer when Quick Order enabled in installations with many stores and customer groups](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
+           - [ACP2E-5185: Moving category in category tree displays error or takes several minutes when store has many URL rewrites](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
+           - [ACP2E-5146: Admin user restricted to specific websites can't delete customers when customer has same ID](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
            - [ACP2E-5280: Customers encounter error when signing in while Category Permissions enabled](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
            - [ACP2E-5248: Admin users without **[!UICONTROL Edit Product Status]** permission see deprecation error on **[!UICONTROL Add Product]** page on PHP 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
            - [ACP2E-5425: Customers receive duplicate order confirmation emails for same order](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)
