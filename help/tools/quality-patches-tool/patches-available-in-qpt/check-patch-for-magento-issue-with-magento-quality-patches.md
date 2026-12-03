@@ -69,6 +69,6 @@ Please refer to [Cloud for Adobe Commerce > Apply patches](https://experiencelea
 ## Related reading
 
 * Quality Patches Tool release notes {#quality-patches-tool-release-notes}
-  * [Quality Patches Tool v1.0.3-1.0.26 release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
-  * [Quality Patches Tool v1.1.0-1.1.X release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+  * [Quality Patches Tool v1.0.3-1.0.26 release notes](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
+  * [Quality Patches Tool v1.1.0-1.1.X release notes](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
 * [How to apply composer patches provided by Adobe](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento) in the _Adobe Support and Tools Guide_.
