@@ -18,8 +18,6 @@ feature_v2:
     internal-label: Orders
   - id: 58c984c2-e237-5c50-9718-500e40d1e82c
     internal-label: Merchandising
-  - id: 6388cf7b-8a81-5248-a1e4-7bb57bbe250f
-    internal-label: Install
   - id: 76cfaac4-e563-56dd-8938-708bf8b84956
     internal-label: Attributes
   - id: 8cd50456-5eb0-5364-922a-f14161feb828
@@ -57,7 +55,7 @@ QPT v1.1.86 includes the following patches:
 1. **[ACP2E-5046](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046.md)**: Fixes the issue where refreshing the page while creating an order in the Admin adds the same SKU multiple times.
 1. **[ACP2E-3094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)**: Fixes the issue where viewing or editing **[!UICONTROL Category Permissions]** for a category with many permissions can cause the browser to become unresponsive.
 1. **[ACP2E-5050](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)**: Fixes the issue where viewing or saving an RMA in the Admin doesn't display the RMA number in the **[!UICONTROL Action Logs]** report.
-1. **ACP2E-5057**: Fixes the issue where [!DNL GraphQL] queries for bundle products return global bundle option prices instead of website-specific prices when **[!UICONTROL Catalog Price Scope]** is set to **[!UICONTROL Website]**.
+1. **[ACP2E-5057](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)**: Fixes the issue where [!DNL GraphQL] queries for bundle products return global bundle option prices instead of website-specific prices when **[!UICONTROL Catalog Price Scope]** is set to **[!UICONTROL Website]**.
 1. **[ACP2E-5094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)**: Fixes the issue where page loads are significantly slower when a `MAGENTO_DC_*` environment variable is set.
 1. **[ACP2E-5071](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)**: Fixes the issue where the stock unavailability message isn't always displayed on the product page when the shopper's cart already contains the full available quantity.
 1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)**: Fixes the issue where a category merchandising rule can't combine AND conditions with a condition that matches any of several values.
@@ -75,9 +73,9 @@ QPT v1.1.86 includes the following patches:
 1. **ACP2E-5268**: Fixes the issue where creating a configurable product fails when **[!UICONTROL Enable Frontend Resize]** is set to **[!UICONTROL No]**.
 1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)**: Fixes the issue where customers encounter an error when signing in while Category Permissions is enabled.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: Fixes the issue where product import processing throws the error *Warning: Undefined array key "apply_to"* when many product import operations are created.
-1. **ACP2E-5295**: Fixes the issue where parallel product price reindexing fails with the error `Fail in child process` when run after the **[!UICONTROL Inventory]** indexer in the same process.
+1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)**: Fixes the issue where parallel product price reindexing fails with the error `Fail in child process` when run after the **[!UICONTROL Inventory]** indexer in the same process.
 1. **[ACP2E-5298](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)**: Fixes the issue where Admin users with view-only access to cart price rules can generate or delete coupon codes.
-1. **ACP2E-5333**: Fixes the issue where refreshing a customer segment with a **[!UICONTROL Total Number of Orders]** condition that uses the **[!UICONTROL is not]** operator and a value of one or more fails with the error `Unknown operator specified`.
+1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)**: Fixes the issue where refreshing a customer segment with a **[!UICONTROL Total Number of Orders]** condition that uses the **[!UICONTROL is not]** operator and a value of one or more fails with the error *Unknown operator specified*.
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)**: Fixes the issue where customers receive duplicate order confirmation emails for the same order.
 
 Use the menu on the left to navigate to a specific patch page.
