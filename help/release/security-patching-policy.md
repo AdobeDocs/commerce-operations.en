@@ -36,16 +36,32 @@ level_v2:
 ---
 # Adobe Commerce security patching policy
 
-Adobe Commerce delivers security fixes according to each release line's lifecycle stage:
+Until January 2027, the existing isolated security patch policy remains in effect. See [Security updates through 2026](#security-updates-through-2026) for the applicable release schedule and application instructions.
+
+Beginning in January 2027, Adobe Commerce will deliver security fixes according to each release line's lifecycle stage:
 
 - **Standard or extended support:** Monthly cumulative security patch releases (`-pN`), delivered through Composer. When a vulnerability has a Common Vulnerability Scoring System (CVSS) score of 9.0 or higher, Adobe also releases optional isolated critical security fixes.
 - **Security-only transitional period:** Limited, non-cumulative isolated security patches for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6, available only during each release line's [security-only transitional period](lifecycle-policy.md#security-only-transitional-period).
 
-Isolated critical security fixes and isolated security patches are separate categories. Isolated security patches are no longer released for release lines in standard or extended support. See the [patch release schedule](schedule.md) for release dates and the [lifecycle policy](lifecycle-policy.md) for support periods and eligibility.
+Isolated critical security fixes and isolated security patches are separate categories. Beginning in January 2027, isolated security patches will no longer be released for release lines in standard or extended support. See the [patch release schedule](schedule.md) for release dates and the [lifecycle policy](lifecycle-policy.md) for support periods and eligibility.
+
+## Security updates through 2026
+
+Until January 2027, the existing isolated security patch policy remains in effect. Releases follow the [2026 calendar](schedule.md); December is an optional release window because of the holiday code freeze.
+
+For release lines in standard or extended support, isolated security patches are non-cumulative, and their fixes are included in the next cumulative security patch release. Extended support patches are available only to Adobe Commerce customers, not Magento Open Source installations.
+
+To apply isolated security patches during this period:
+
+1. Confirm that your installation is on the latest security patch release (the latest `-p` version) for your release line.
+1. Review the security bulletin and installation instructions, then apply all applicable missing isolated patches in the required sequence.
+1. Test in staging before deploying to production, then verify the resulting patch status.
+
+Release lines already in the security-only transitional period receive limited isolated security patches only, with no new `-pN` releases. See [Release lines in the security-only transitional period](#release-lines-in-the-security-only-transitional-period) for application instructions.
 
 ## Monthly security patch releases
 
-For release lines in standard or extended support, Adobe releases security patches monthly as versioned Composer packages, identified by the `-pN` suffix.
+Beginning in January 2027, Adobe will release security patches monthly for release lines in standard or extended support as versioned Composer packages, identified by the `-pN` suffix.
 
 These cumulative releases include all previously released security, compliance, and quality hotfixes for the applicable release line. Customers should upgrade to the latest security patch release to maintain the current security baseline.
 
@@ -53,11 +69,11 @@ Extended support security patches are available to Adobe Commerce customers only
 
 ## Isolated critical security fixes
 
-For release lines in standard or extended support, Adobe releases [isolated critical security fixes](versioning-policy.md#isolated-critical-security-fix) monthly when a vulnerability has a CVSS score of 9.0 or higher. Applying them is optional, and the corresponding `-pN` release includes each fix. They do not replace upgrading to the latest `-pN` release. Release lines in the security-only transitional period receive isolated security patches instead.
+Beginning in January 2027, Adobe will release [isolated critical security fixes](versioning-policy.md#isolated-critical-security-fix) monthly for release lines in standard or extended support when a vulnerability has a CVSS score of 9.0 or higher. Applying them is optional, and the corresponding `-pN` release includes each fix. They do not replace upgrading to the latest `-pN` release. Release lines in the security-only transitional period receive isolated security patches instead.
 
 ## Isolated security patches during the security-only transitional period
 
-Isolated security patches are available only for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their respective [security-only transitional period](lifecycle-policy.md#security-only-transitional-period), after extended support ends.
+Beginning in January 2027, isolated security patches will be available only for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their respective [security-only transitional period](lifecycle-policy.md#security-only-transitional-period), after extended support ends.
 
 An isolated security patch contains only the code needed to resolve one or more specific security vulnerabilities, delivered as a specific code-diff file rather than a full Composer package.
 
@@ -69,13 +85,13 @@ During this period, isolated security patches replace monthly `-pN` releases for
 | 2.4.5 | May 31, 2027 |
 | 2.4.6 | May 31, 2028 |
 
-Version 2.4.6 continues to receive monthly `-pN` releases while in extended support. It becomes eligible for isolated security patches only after extended support ends on August 31, 2027, when it enters its security-only transitional period.
+From January through August 2027, version 2.4.6 will receive monthly `-pN` releases while in extended support. Under the January 2027 policy, it becomes eligible for isolated security patches only after extended support ends on August 31, 2027, when it enters its security-only transitional period.
 
 The security-only transitional period is a one-time, limited exception—not an extension of standard or extended support. Isolated security patch releases end when the transitional period ends. Customers must upgrade to a supported release or migrate before that date. See the [lifecycle policy](lifecycle-policy.md#end-of-support-dates) for the complete timeline.
 
 ## Apply security updates
 
-How you apply security updates depends on your release line's support status: standard, extended, or the security-only transitional period.
+The following procedures apply beginning in January 2027, according to your release line's support status. For updates through December 2026, see [Security updates through 2026](#security-updates-through-2026).
 
 ### Release lines in standard or extended support
 
@@ -87,7 +103,7 @@ How you apply security updates depends on your release line's support status: st
 
 >[!NOTE]
 >
->If you cannot immediately deploy the cumulative -pN release, you can optionally apply the corresponding isolated critical security fix. The same fix is included in that -pN release.
+>Beginning in January 2027, if you cannot immediately deploy the cumulative `-pN` release, you can optionally apply the corresponding isolated critical security fix. The same fix is included in that `-pN` release.
 
 ### Release lines in the security-only transitional period
 
@@ -100,17 +116,17 @@ How you apply security updates depends on your release line's support status: st
 
 ## Frequently asked questions
 
-### Do supported release lines continue to receive monthly isolated security patches?
+### Will supported release lines receive isolated security patches in 2027?
 
-No. Release lines in standard or extended support receive monthly cumulative `-pN` security patch releases instead, plus optional isolated critical security fixes.
+No. Beginning in January 2027, release lines in standard or extended support will receive monthly cumulative `-pN` security patch releases instead, plus optional isolated critical security fixes. Until then, the existing isolated security patch policy remains in effect, with releases following the [2026 calendar](schedule.md).
 
 ### How do isolated critical security fixes differ from isolated security patches?
 
-Isolated critical security fixes are optional, single-update fixes for release lines in standard or extended support, and the corresponding `-pN` release includes them. They are released only for vulnerabilities with a CVSS score of 9.0 or higher. Isolated security patches are for release lines in the security-only transitional period only, which receive no new `-pN` releases.
+Beginning in January 2027, isolated critical security fixes will provide optional, single-update fixes for release lines in standard or extended support, and the corresponding `-pN` release will include them. They will be released only for vulnerabilities with a CVSS score of 9.0 or higher. Under this policy, isolated security patches are for release lines in the security-only transitional period only, which receive no new `-pN` releases.
 
 ### Does every older release line receive isolated security patches?
 
-No. Eligibility is limited to Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their published security-only transitional periods.
+No. Beginning in January 2027, eligibility will be limited to Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their published security-only transitional periods.
 
 ### Can I wait for a cumulative release instead of applying isolated security patches?
 
@@ -131,4 +147,3 @@ No. Emergency hotfixes are a separate patch type governed by the [Adobe Commerce
 - [Patch release schedule](schedule.md)
 - [Commerce Version Tool](../tools/commerce-version-tool/intro.md)
 - [Adobe Security Bulletins and Advisories](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
-
