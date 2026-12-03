@@ -147,7 +147,7 @@ The [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) de
 * **AC-16530** (for Adobe Commerce and Magento Open Source >=2.4.4 <2.4.9) - Fixes the issue where the shopping cart didn't consistently reflect scheduled updates to catalog price rules.
 * **AC-11389** (for Adobe Commerce and Magento Open Source >=2.4.6 <2.4.9) - Fixes the issue where discounts, taxes, and order totals are calculated incorrectly in some rounding scenarios.
 * **ACP2E-4998** (for Adobe Commerce and Magento Open Source >=2.4.7 <2.4.8) - Fixes the issue where the `POST /V1/products/tier-prices` REST API request failed for the entire request when one SKU in the payload didn't exist, preventing valid SKUs from being updated.
-* **ACP2E-5015** (for Adobe Commerce, B2B >=1.3.4 <1.5.4) - Fixes the issue where saving a shared catalog in the Admin unintentionally remove assigned products and pricing when the required catalog data is unavailable.
+* **ACP2E-5015** (for Adobe Commerce, B2B >=1.3.4 <1.5.4) - Fixes the issue where saving a shared catalog in the Admin unintentionally removes assigned products and pricing when the required catalog data is unavailable.
 * **AC-14940** (for Adobe Commerce and Magento Open Source >=2.4.4 <2.4.9) - Fixes the issue where clicking **[!UICONTROL Reset Password]** for a customer account in the Admin didn't send the password reset email in some store-related cases.
 * **ACP2E-5101** (for Adobe Commerce and Magento Open Source >=2.4.4 <2.4.7) - Fixes the issue where installing B2B module failed when indexers were set to *[!UICONTROL Update on Schedule]*.
 * **ACP2E-5205** (for Adobe Commerce and Magento Open Source >=2.4.8 <2.4.9) - Fixes the issue when category loading takes a considerable amount of time or causes a timeout when a large number of categories and products are involved. Also, the product count is now properly displayed for each category leaf.
@@ -582,7 +582,6 @@ The [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) de
 * **ACSD-60811** (for Adobe Commerce and Magento Open Source >=2.4.7 <2.4.8) - Fixes the issue where updating order status with a custom value or comment is only possible if the current status is either *processing* or *fraud*.
 * **ACSD-62952** (for Adobe Commerce >=2.4.4 <2.4.8) - Fixes the issue where the [!UICONTROL Gift Registry] date is displayed inaccurately on the storefront.
 * **ACSD-55339** (for Adobe Commerce >=2.4.4 <2.4.8) - Fixes the issue where a product [!DNL SKU] starting with "0" (zero) removes the "0", preventing the quote from being updated.
-**
 * Updated patches: **ACSD-59514**
 * Versions updated: **ACSD-60816**
 * Replaced patches: **ACSD-59967**
@@ -598,7 +597,7 @@ The [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) de
 * **ACSD-60344** (for Adobe Commerce >=2.4.4 <2.4.8) - Fixes the issue where duplicate order confirmation emails are sent when using a **[!UICONTROL Purchase Order]** with auto-approval.
 * **ACSD-61348** (for Adobe Commerce and Magento Open Source >=2.4.4 <2.4.8) - Fixes the issue where wishlist items are visible via [!DNL GraphQL], but not on the storefront when in a multi-website environment.
 * **ACSD-61534** (for Adobe Commerce and Magento Open Source >=2.4.7 <2.4.8) - Fixes the issue where design configuration couldn't be set using the `bin/magento config:set` command, and locked values could be altered through form manipulation. Now locked values set from the [!DNL CLI] with `--lock-env` or `--lock-conf` can't be updated.
-* **ACSD-61785** (for Adobe Commerce >=2.4.4 <2.4.8) - FFixes the issue where updating the `reward_warning_notification` attribute wasn't possible via [!DNL GraphQL] mutation and [!DNL REST API] calls, aligning its behavior with `reward_update_notification`.
+* **ACSD-61785** (for Adobe Commerce >=2.4.4 <2.4.8) - Fixes the issue where updating the `reward_warning_notification` attribute wasn't possible via [!DNL GraphQL] mutation and [!DNL REST API] calls, aligning its behavior with `reward_update_notification`.
 * **ACSD-62591** (for Adobe Commerce and Magento Open Source >=2.4.7 <2.4.8) - Fixing the issue where the theme doesn't switch properly when the **[!UICONTROL User Agent Rules]** are configured.
 * **ACSD-62793** (for Adobe Commerce and Magento Open Source >=2.4.7 <2.4.8) - Fixes the issue where `datetime` attributes in exported data don't include the time component. Additionally if **[!UICONTROL Fields Enclosure]** is *enabled*, attribute values in the `additional_attributes` column will be enclosed within double-quotes.
 * **ACSD-62332** (for Adobe Commerce >=2.4.6 <2.4.7) - Fixes the issue where the product listing [!DNL GraphQL] query was limited to a `total_count` of 10,000 products. Fixes the issue where [!DNL Live Search] sets the current page to *1* instead of page *2* in the search criteria when queried via [!DNL GraphQL].
