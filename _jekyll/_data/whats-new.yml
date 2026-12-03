@@ -488,7 +488,7 @@ entries:
   labels:
   - new-topic
   - qpt
-- description: Added [Monthly security patching policy](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/security-patching-policy),
+- description: Added [Monthly isolated security patching policy](https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/monthly-isolated-security-patches),
     explaining how Adobe Commerce delivers targeted, isolated CVE fixes on Patch Tuesday
     between full security patch releases, and how to apply and verify them.
   versions: ''

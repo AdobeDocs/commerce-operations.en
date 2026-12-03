@@ -1,6 +1,6 @@
 ---
 title: Patch release schedule
-description: Learn when Adobe plans to announce the release of new patches and security fixes for Adobe Commerce.
+description: Learn when Adobe plans to release monthly security patches, isolated security fixes, and other patches for each supported Adobe Commerce release line.
 exl-id: ae1e09cd-966f-44a3-9e4d-b90bb838429d
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -41,7 +41,7 @@ Adobe Commerce patch releases are released based on the following guidelines:
 
 - **Beta patches**—One [beta patches](versioning-policy.md#beta-patch-release) for the Adobe Commerce 2.4.x LTS release line is released annually.
 
-See the following calendars for details. Releases under the existing policy follow the 2026 calendar; December is an optional release window because of the holiday code freeze. The 2027 calendar shows the monthly `-pN` cadence that begins in January 2027.
+See the following calendars for details. Releases under the existing policy follow the 2026 calendar. December is an optional release window because of the holiday code freeze. The 2027 calendar shows the monthly `-pN` cadence that begins in January 2027.
 
 >[!BEGINTABS]
 
@@ -49,13 +49,53 @@ See the following calendars for details. Releases under the existing policy foll
 
 <!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar.drawio -->
 
-![2026 Adobe Commerce release calendar](../assets/release/release-calendar.png)
+![2026 Adobe Commerce release calendar showing security patches, isolated security patches, and optional holiday releases by month. A table with the same information follows.](../assets/release/release-calendar.png)
+
++++View the 2026 calendar as a table
+
+| Release date | Release | Security patches | Isolated security patches |
+| --- | --- | --- | --- |
+| January | None | None | None released |
+| February | None | None | None released |
+| March 10 | 2.4.9-beta1 | 2.4.8-p4, 2.4.7-p9, 2.4.6-p14, 2.4.5-p16, 2.4.4-p17 | None |
+| April 14 | None | None | None released |
+| May 12 | 2.4.9 | 2.4.8-p5, 2.4.7-p10, 2.4.6-p15, 2.4.5-p17, 2.4.4-p18 | None |
+| June 9 | None | None | None scheduled |
+| July 14 | None | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| August 11 | None | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| September 8 | None | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| October 13 | 2.4.10-alpha | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| November 10 | Optional release due to holiday code freeze | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| December 8 | Optional release due to holiday code freeze | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+
++++
 
 >[!TAB 2027]
 
 <!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar-2027.drawio -->
 
-![2027 Adobe Commerce release calendar](../assets/release/release-calendar-2027.png)
+![2027 Adobe Commerce release calendar showing monthly security patches, optional isolated critical security fixes, and isolated security patches for 2.4.4 through 2.4.6. A table with the same information follows.](../assets/release/release-calendar-2027.png)
+
++++View the 2027 calendar as a table
+
+Optional isolated critical security fixes are available each month from January through October for release lines in standard or extended support.
+
+| Release date | Release | Security patches | Isolated security patches |
+| --- | --- | --- | --- |
+| January 12 | None | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 |
+| February 8 | None | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 |
+| March 9 | None | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 |
+| April 13 | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 |
+| May 11 | None | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 |
+| June 8 | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | None |
+| July 13 | None | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | None |
+| August 10 | None | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | None |
+| September 14 | None | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19 | 2.4.6 |
+| October 12 | None | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20 | 2.4.6 |
+| November 9 | Optional release due to holiday code freeze | None | None |
+| December 14 | Optional release due to holiday code freeze | None | None |
+
++++
 
 >[!ENDTABS]
 

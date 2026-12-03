@@ -1,5 +1,5 @@
 ---
-title: "Adobe Commerce Security Patching Policy"
+title: "Security Patching Policy"
 description: "Learn about monthly Adobe Commerce security patches, isolated critical security fixes, and isolated security patches, and how to apply each update."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -34,7 +34,7 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 ---
-# Adobe Commerce security patching policy
+# Security patching policy
 
 Until January 2027, the existing isolated security patch policy remains in effect. See [Security updates through 2026](#security-updates-through-2026) for the applicable release schedule and application instructions.
 
@@ -47,7 +47,7 @@ Isolated critical security fixes and isolated security patches are separate cate
 
 ## Security updates through 2026
 
-Until January 2027, the existing isolated security patch policy remains in effect. Releases follow the [2026 calendar](schedule.md); December is an optional release window because of the holiday code freeze.
+Until January 2027, the existing isolated security patch policy remains in effect. Releases follow the [2026 calendar](schedule.md). December is an optional release window because of the holiday code freeze.
 
 For release lines in standard or extended support, isolated security patches are non-cumulative, and their fixes are included in the next cumulative security patch release. Extended support patches are available only to Adobe Commerce customers, not Magento Open Source installations.
 
@@ -87,7 +87,7 @@ During this period, isolated security patches replace monthly `-pN` releases for
 
 From January through August 2027, version 2.4.6 will receive monthly `-pN` releases while in extended support. Under the January 2027 policy, it becomes eligible for isolated security patches only after extended support ends on August 31, 2027, when it enters its security-only transitional period.
 
-The security-only transitional period is a one-time, limited exception—not an extension of standard or extended support. Isolated security patch releases end when the transitional period ends. Customers must upgrade to a supported release or migrate before that date. See the [lifecycle policy](lifecycle-policy.md#end-of-support-dates) for the complete timeline.
+The security-only transitional period is a one-time, limited exception–not an extension of standard or extended support. Isolated security patch releases end when the transitional period ends. Customers must upgrade to a supported release or migrate before that date. See the [lifecycle policy](lifecycle-policy.md#end-of-support-dates) for the complete timeline.
 
 ## Apply security updates
 
@@ -115,6 +115,8 @@ The following procedures apply beginning in January 2027, according to your rele
 1. **Validate and deploy.** Test in staging, deploy through your normal change process, and verify the resulting patch status.
 
 ## Frequently asked questions
+
+The following answers explain how monthly security patch releases, isolated critical security fixes, and isolated security patches differ.
 
 ### Will supported release lines receive isolated security patches in 2027?
 
