@@ -51,7 +51,9 @@ color: red
     - [[!DNL Quality Patches Tool]: A self-service tool for quality patches](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
     - [[!DNL Quality Patches Tool]: Search for patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"}
     - [Usage](quality-patches-tool/usage.md)
-    - [Release notes](quality-patches-tool/release-notes.md)
+    - Quality Patches Tool release notes {#quality-patches-tool-release-notes}
+        - [Quality Patches Tool v1.1.0-1.1.X release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+        - [Quality Patches Tool v1.0.3-1.0.26 release notes](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)   
     - Patches available in Quality Patches Tool {#patches-available-in-qpt}
         - [Overview](quality-patches-tool/patches-available-in-qpt/patches-available-in-qpt-tool-overview.md)
         - v1.1.0 {#v1-1-0}
@@ -1110,6 +1112,11 @@ color: red
            - [ACP2E-4929: Attribute labels on the Compare Products page display translations from a different store view instead of the current one](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
         - v1.1.86 {#v1-1-86}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+           - [ACP2E-5268: Creating configurable product fails when Enable Frontend Resize is set to No](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)
+           - [ACP2E-5298: Admin users with view-only access to cart price rules generate or delete coupon codes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
+           - [ACP2E-5295: Parallel product price reindexing fails with child process error when run after Inventory indexer](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+           - [ACP2E-5057: GraphQL returns global bundle option prices instead of website prices when Catalog Price Scope set to Website](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
+           - [ACP2E-5333: Refreshing customer segment with Total Number of Orders condition and is not operator fails with Unknown operator error](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
            - [ACP2E-5254: Products added to requisition list don't appear when customer opens list until cache cleared](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
            - [ACP2E-5094: Page loads are slower when MAGENTO_DC_* environment variable set](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
            - [ACP2E-5221: Catalog Product Permissions indexer takes longer when Quick Order enabled in installations with many stores and customer groups](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
