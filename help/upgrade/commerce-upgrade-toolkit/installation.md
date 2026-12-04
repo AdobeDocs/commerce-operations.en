@@ -1,6 +1,6 @@
 ---
 title: Install and Set Up the Commerce Upgrade Toolkit
-description: Install the Commerce Upgrade Toolkit from your host terminal or inside a Linux development container and configure an existing Commerce project for GitHub Copilot or Claude Code.
+description: Learn how to install the Commerce Upgrade Toolkit and configure your Adobe Commerce project for AI-assisted upgrades with GitHub Copilot or Claude Code.
 feature: Upgrade
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -14,7 +14,7 @@ level_v2:
 ---
 # Installation and setup
 
-Install the Commerce Upgrade Toolkit from your host terminal or inside your existing Linux development container, then configure the Commerce checkout that your coding agent uses.
+Set up the Commerce Upgrade Toolkit to plan, assess, and perform Adobe Commerce upgrades with GitHub Copilot or Claude Code. Choose your host terminal or an existing Linux development container to install the toolkit and configure the Commerce project your coding agent uses.
 
 ## Prerequisites
 
