@@ -12,7 +12,6 @@ The ACSD-64111 patch fixes the issue where *InvalidArgumentException: Class does
 
 ## Affected products and versions
 
-**The patch is created for Adobe Commerce version:**
 
 * Adobe Commerce (all deployment methods)  2.4.6-p8
 
