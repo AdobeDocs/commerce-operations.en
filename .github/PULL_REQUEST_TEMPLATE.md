@@ -2,6 +2,8 @@
 
 This pull request (PR) ...
 
+Associated JIRA ticket: 
+
 ## Affected pages
 
 <!-- REQUIRED List the affected pages on experienceleague.adobe.com (URLs). Not necessary for large numbers of files. -->
