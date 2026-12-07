@@ -32,6 +32,36 @@ Community contributors can use the GitHub UI for basic editing or fork the repo 
 
 See the [Adobe Docs Contributor Guide](https://experienceleague.adobe.com/docs/contributor/contributor-guide/introduction.html) for details.
 
+## On-demand COMDOX support agent
+
+Select **COMDOX support** in a Copilot runtime that supports repository custom
+agents to run the [support-ticket workflow](.github/agents/comdox-support.agent.md).
+Supply a COMDOX ticket URL or key and an explicitly selected writer's GitHub
+login. For example:
+
+```text
+Address COMDOX-2070 and create a draft PR assigned to meker_adobe.
+```
+
+Before running, install the applicable skills from
+[comdox-toolbox](https://github.com/Adobe-AIFoundations/comdox-toolbox#installation)
+using its documented per-item setup, and make authenticated Jira and GitHub
+tools available in the runtime. The agent must load those skills before
+drafting; it stops if required skills or access are unavailable.
+
+The agent is scoped to Adobe Commerce Experience League content. It routes
+tickets to the verified source in `Adobe-Enterprise-Docs/commerce.en`,
+`commerce-admin.en`, `commerce-operations.en`, `commerce-on-cloud.en`, or
+`commerce-business-intelligence.en`. Changes require an isolated workspace
+for the destination, not a primary checkout. This profile is installed only
+in this repository; routing does not make it discoverable in other repositories.
+
+Each run checks for existing work, makes a focused update, and creates a draft
+PR assigned to the confirmed writer. SME review remains a separate handoff
+requirement. The agent does not merge, complete tickets, change Jira fields,
+or post Jira comments unless separately requested. No recurring automation
+is configured.
+
 ## How to use Markdown to format your topic
 
 All the articles in this repository use GitHub flavored Markdown. If you are not familiar with Markdown, see:

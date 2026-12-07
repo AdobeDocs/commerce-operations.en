@@ -213,6 +213,24 @@ If you encounter a "No patches found" warning, refer to [no patches apply to the
 - Confirm that the inspected codebase matches the deployed environment you intend to report on.
 - Contact Adobe Commerce support if the unknown status blocks remediation planning.
 
+### Unknown CVE status {#unknown-cve-status}
+
+If a Common Vulnerabilities and Exposures (CVE) entry in `vulnerability_status` has the status `UNKNOWN`, [!DNL CVT] cannot determine whether the installation is protected against that CVE. This status does not confirm that the patch is missing or that the installation is protected.
+
+An `UNKNOWN` CVE status can result from a related patch that the tool cannot classify, listed under `unknown_patches`. Customized code can prevent the patch detection checks from matching the expected code.
+
+To investigate:
+
+1. Review `unknown_patches` and identify the patch associated with the CVE using the patch registry.
+1. Check `warnings` for registry or patch-diff access issues before investigating code differences.
+1. Review the forward and reverse dry-run results in `var/log/patch_status.log` for the unknown patch.
+1. Compare the files and hunks that failed to match with any customizations in the inspected codebase.
+1. Run the report again after resolving the detection issue and review the CVE status.
+
+For patch-detection warnings and remediation, see the preceding sections on missing or unknown patches and patch-diff access. If the status remains `UNKNOWN`, contact Adobe Commerce support with the details listed in [Getting help](#getting-help).
+
+Do not assume that an unknown CVE status relates to every patch in the report. A patch with no CVEs mapped to it cannot produce an `UNKNOWN` CVE status, even if it appears under `missing_patches`.
+
 ### Output is not generated
 
 If the [!DNL CVT] tool completes but the expected JSON or CSV output is missing, check the command syntax and terminal output:
