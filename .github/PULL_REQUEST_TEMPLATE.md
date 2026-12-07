@@ -2,7 +2,7 @@
 
 This pull request (PR) ...
 
-Associated JIRA ticket: 
+**Associated JIRA ticket:**
 
 ## Affected pages
 
