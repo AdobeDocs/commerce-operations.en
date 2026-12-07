@@ -224,7 +224,7 @@ To investigate:
 1. Review `unknown_patches` and identify the patch associated with the CVE using the patch registry.
 1. Check `warnings` for registry or patch-diff access issues before investigating code differences.
 1. Review the forward and reverse dry-run results in `var/log/patch_status.log` for the unknown patch.
-1. Compare the files and hunks that failed to match with any customizations in the inspected codebase.
+1. Compare the files and code sections that failed to match with any customizations in the inspected codebase.
 1. Run the report again after resolving the detection issue and review the CVE status.
 
 For patch-detection warnings and remediation, see the preceding sections on missing or unknown patches and patch-diff access. If the status remains `UNKNOWN`, contact Adobe Commerce support with the details listed in [Getting help](#getting-help).
