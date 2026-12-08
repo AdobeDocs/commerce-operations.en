@@ -76,7 +76,9 @@ See the following calendars for details. Releases under the existing policy foll
 
 ![2027 Adobe Commerce release calendar showing monthly security patches, optional isolated critical security fixes, and isolated security patches for 2.4.4 and 2.4.5. A table with the same information follows.](../assets/release/release-calendar-2027.png)
 
-Adobe Commerce `2.4.6-p24` in September and `2.4.6-p25` in October are security-only releases and do not provide new quality fixes. The 2.4.6 security-only transitional period runs from September 1, 2027, through May 31, 2028.
+>[!NOTE]
+>
+>Adobe Commerce `2.4.6-p24` in September and `2.4.6-p25` in October are security-only releases and do not provide new quality fixes. The 2.4.6 security-only transitional period runs from September 1, 2027, through May 31, 2028.
 
 +++View the 2027 calendar as a table
 
