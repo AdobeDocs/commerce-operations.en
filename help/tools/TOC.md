@@ -1112,6 +1112,7 @@ color: red
            - [ACP2E-4929: Attribute labels on the Compare Products page display translations from a different store view instead of the current one](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
         - v1.1.86 {#v1-1-86}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+           - [ACP2E-5268: Creating configurable product fails when Enable Frontend Resize is set to No](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)
            - [ACP2E-5298: Admin users with view-only access to cart price rules generate or delete coupon codes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
            - [ACP2E-5295: Parallel product price reindexing fails with child process error when run after Inventory indexer](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
            - [ACP2E-5057: GraphQL returns global bundle option prices instead of website prices when Catalog Price Scope set to Website](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
