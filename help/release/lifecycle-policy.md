@@ -35,7 +35,7 @@ The standard three-year support period from the General Availability (GA) date. 
 
 ## Extended support
 
-Adobe encourages customers to upgrade as soon as possible. However, to provide greater flexibility to align with upgrade plans and business needs, Adobe offers up to one year of additional support at no additional cost for Adobe Commerce customers on versions 2.4.6 through 2.4.9. The support extension includes quality and security patches for the core application. Extended support for Adobe Commerce 2.4.4 and 2.4.5 versions ends in April and August 2026 as planned.
+- Adobe encourages customers to upgrade as soon as possible. However, to provide greater flexibility to align with upgrade plans and business needs, Adobe offers one year of additional support at no additional cost for Adobe Commerce customers on versions 2.4.6 and 2.4.7. The support extension includes quality and security patches for the core application. Extended support for Adobe Commerce 2.4.4 and 2.4.5 versions ends in April and August 2026 as planned.
 
 >[!NOTE]
 >
@@ -43,7 +43,7 @@ Adobe encourages customers to upgrade as soon as possible. However, to provide g
 
 ## Security-only transitional period
 
-A one-time, time-limited transitional period available only for versions 2.4.4, 2.4.5, and 2.4.6 after their extended support ends. The security-only transitional period provides limited isolated security patches only (no quality fixes).
+A one-time, time-limited transitional period available only for versions 2.4.4, 2.4.5, and 2.4.6 whose extended support ended in 2025 or 2026. The security-only transitional period provides limited isolated security fixes only (no quality fixes).
 
 During this period:
 

@@ -29,9 +29,9 @@ In addition to the scheduled quality, security, and beta patches listed on this 
 
 Adobe Commerce patch releases are released based on the following guidelines:
 
-- **Isolated critical security fixes**—Beginning in January 2027, Adobe will release monthly [isolated critical security fixes](versioning-policy.md#isolated-critical-security-fix) for release lines in standard or extended support. These fixes address vulnerabilities with a Common Vulnerability Scoring System (CVSS) score of 9.0 or higher. Applying them is optional. They are separate from the isolated security patches described in the next guideline.
+- **Isolated critical security fixes**— Beginning in January 2027, Adobe will release [isolated critical security fixes](versioning-policy.md#isolated-critical-security-fix) on a monthly cadence for release lines in standard or extended support **only when critical vulnerabilities with high Common Vulnerability Scoring System (CVSS) score are addressed**. No isolated critical security fixes will be released in months without such vulnerabilities. These fixes provide interim protection while customers prepare to apply the full cumulative security '-p' release. The same fixes are included in the corresponding cumulative monthly '-p' release.
 
-- **Isolated security patch**—Until January 2027, the existing policy for individual, non-cumulative [isolated security patches](versioning-policy.md#isolated-security-patch) remains in effect. Releases follow the 2026 calendar. Beginning in January 2027, these patches will be released only for Adobe Commerce 2.4.4, 2.4.5, and 2.4.6 during their respective [security-only transitional periods](lifecycle-policy.md#security-only-transitional-period). These patches provide limited security fixes and do not include quality fixes. Customers must be on the latest security patch release (the latest `-p` version) for their release line, as isolated security patches are tested exclusively against that version.
+- **Isolated security patch**— Individual, non-cumulative [security patches](versioning-policy.md#isolated-security-patch) are released only for Adobe Commerce 2.4.4, 2.4.5 during their respective [security-only transitional periods](lifecycle-policy.md#security-only-transitional-period). These patches provide limited security fixes and do not include quality fixes. Customers must be on the latest security patch release (the latest `-p` version) for their release line, as isolated security patches are tested exclusively against that version.
 
 - **Security patches**—Beginning in January 2027, [security patches](versioning-policy.md#security-patch-release) (`-p` releases) are released monthly for all Adobe Commerce release lines in [standard or extended support](lifecycle-policy.md). These cumulative patches include all previously released security, compliance, and quality hotfixes for the applicable release line.
 
@@ -74,11 +74,11 @@ See the following calendars for details. Releases under the existing policy foll
 
 <!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar-2027.drawio -->
 
-![2027 Adobe Commerce release calendar showing monthly security patches, optional isolated critical security fixes, and isolated security patches for 2.4.4 through 2.4.6. A table with the same information follows.](../assets/release/release-calendar-2027.png)
+![2027 Adobe Commerce release calendar showing monthly security patches, optional isolated critical security fixes, and isolated security patches for 2.4.4 and 2.4.5. A table with the same information follows.](../assets/release/release-calendar-2027.png)
 
 +++View the 2027 calendar as a table
 
-Optional isolated critical security fixes are available each month from January through October for release lines in standard or extended support.
+Isolated critical security fixes may be released each month from January through October for release lines in standard or extended support.
 
 | Release date | Release | Security patches | Isolated security patches |
 | --- | --- | --- | --- |
@@ -90,8 +90,8 @@ Optional isolated critical security fixes are available each month from January 
 | June 8 | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | None |
 | July 13 | None | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | None |
 | August 10 | None | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | None |
-| September 14 | None | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19 | 2.4.6 |
-| October 12 | None | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20 | 2.4.6 |
+| September 14 | None | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24  | None |
+| October 12 | None | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | None |
 | November 9 | Optional release due to holiday code freeze | None | None |
 | December 14 | Optional release due to holiday code freeze | None | None |
 
