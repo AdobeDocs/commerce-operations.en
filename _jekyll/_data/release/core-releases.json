@@ -17,8 +17,7 @@
                 "releaseNotes": "https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/adobe-commerce/2-4-9"
             }
         ],
-        "end-of-support": "2029-05-31",
-        "end-of-extended-support": "2029-12-31"
+        "end-of-support": "2029-05-31"
     },
     "2.4.8": {
         "releases": [
@@ -53,8 +52,7 @@
                 "releaseNotes": "https://experienceleague.adobe.com/en/docs/commerce-operations/release/notes/adobe-commerce/2-4-8"
             }
         ],
-        "end-of-support": "2028-05-31",
-        "end-of-extended-support": "2028-12-31"
+        "end-of-support": "2028-05-31"
     },
     "2.4.7": {
         "releases": [

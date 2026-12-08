@@ -77,16 +77,11 @@ The support timeline maps support periods quarter by quarter for each Adobe Comm
     <th colspan="4">2026</th>
     <th colspan="4">2027</th>
     <th colspan="4">2028</th>
-    <th colspan="4">2029</th>
   </tr>
 </thead>
 <tbody>
   <tr>
     <td>Commerce</td>
-    <td>Q1</td>
-    <td>Q2</td>
-    <td>Q3</td>
-    <td>Q4</td>
     <td>Q1</td>
     <td>Q2</td>
     <td>Q3</td>
@@ -121,7 +116,7 @@ The support timeline maps support periods quarter by quarter for each Adobe Comm
     <td></td>
     <td colspan="13" style="background-color:#67ac68;"></td>
     <td colspan="4" style="background-color:#ffd700;"></td>
-    <td colspan="4" style="background-color:#FFBF00"></td>
+    <td colspan="5" style="background-color:#FFBF00"></td>
     <td colspan="10"></td>
   </tr>
   <tr>
@@ -129,36 +124,28 @@ The support timeline maps support periods quarter by quarter for each Adobe Comm
     <td colspan="2"></td>
     <td colspan="13" style="background-color:#67ac68;"></td>
     <td colspan="4" style="background-color:#ffd700;"></td>
-    <td colspan="3" style="background-color:#FFBF00"></td>
-    <td colspan="10"></td>
+    <td colspan="4" style="background-color:#FFBF00"></td>
+    <td colspan="9"></td>
   </tr>
   <tr>
     <td>2.4.6</td>
     <td colspan="4"></td>
     <td colspan="15" style="background-color:#67ac68;"></td>
     <td colspan="4" style="background-color:#ffd700;"></td>
-    <td colspan="3" style="background-color:#FFBF00"></td>
-    <td colspan="6"></td>
+    <td colspan="10"></td>
   </tr>
   <tr>
     <td>2.4.7</td>
     <td colspan="9"></td>
     <td colspan="13" style="background-color:#67ac68;"></td>
     <td colspan="4" style="background-color:#ffd700;"></td>
-    <td colspan="6"></td>
+    <td colspan="2"></td>
   </tr>
   <tr>
     <td>2.4.8</td>
     <td colspan="13"></td>
     <td colspan="13" style="background-color:#67ac68;"></td>
-    <td colspan="2" style="background-color:#ffd700;"></td>
-    <td colspan="4"></td>
-  </tr>
-  <tr>
-    <td>2.4.9</td>
-    <td colspan="17"></td>
-    <td colspan="13" style="background-color:#67ac68;"></td>
-    <td colspan="2" style="background-color:#ffd700;"></td>
+    <td colspan="2"></td>
   </tr>
 </tbody>
 </table>

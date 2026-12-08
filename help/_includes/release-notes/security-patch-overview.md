@@ -21,7 +21,7 @@ An isolated critical security fix is a targeted, non-cumulative fix that contain
 Isolated security patches are non-cumulative, standalone patch files that include fixes for one or more security vulnerabilities only, without any additional feature updates or non-security changes.
 
 
-Beginning in January 2027, Adobe will release isolated security patches only for Adobe Commerce 2.4.4, 2.4.5 during their [security-only transitional period](/help/release/lifecycle-policy.md#security-only-transitional-period). Release lines in standard or extended support will receive monthly cumulative security patch releases instead. Details about the vulnerabilities are provided in the associated security bulletin, which links to a Knowledge Base (KB) article with instructions for applying the patch and additional information.
+Beginning in January 2027, Adobe will release isolated security patches only for Adobe Commerce 2.4.4 and 2.4.5, after each release line enters its [security-only transitional period](/help/release/lifecycle-policy.md#security-only-transitional-period). Release lines in standard or extended support will receive monthly cumulative security patch releases instead. Details about the vulnerabilities are provided in the associated security bulletin, which links to a Knowledge Base (KB) article with instructions for applying the patch and additional information.
 
 To apply an isolated security patch, customers must be on the latest security patch release (the latest `-p` version) for their release line, as isolated security patches are tested exclusively against that version.
 

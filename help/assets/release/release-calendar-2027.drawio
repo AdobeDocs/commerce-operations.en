@@ -100,26 +100,20 @@
         <mxCell id="cal27-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=2;fillColor=none;strokeColor=#9E9E9E;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;connectable=1;fontFamily=Adobe Clean;fontSize=17;perimeter=rectanglePerimeter;shadow=0;align=left;verticalAlign=top;spacingTop=8;spacing=2;spacingLeft=8;fontColor=light-dark(default, #915050);" value="&lt;div&gt;&lt;font&gt;&lt;b&gt;September 14, 2027&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="236" width="228.57" x="80" y="562" as="geometry" />
         </mxCell>
-        <mxCell id="cal27-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Adobe Clean;fontSize=14;spacingLeft=5;align=left;fontColor=light-dark(default, #915050);" value="&lt;div style=&quot;text-align: left;&quot;&gt;Security patches&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.10-p3, 2.4.9-p9,&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.8-p14, 2.4.7-p19&lt;/div&gt;" vertex="1">
-          <mxGeometry height="59" width="198.3" x="90" y="598" as="geometry" />
+        <mxCell id="cal27-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Adobe Clean;fontSize=14;spacingLeft=5;align=left;fontColor=light-dark(default, #915050);" value="&lt;div style=&quot;text-align: left;&quot;&gt;Security patches&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.10-p3, 2.4.9-p9,&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.8-p14, 2.4.7-p19,&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.6-p24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="198.3" x="90" y="598" as="geometry" />
         </mxCell>
         <mxCell id="cal27-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFFFF;strokeColor=#666666;fontFamily=Adobe Clean;fontSize=14;fontColor=light-dark(default, #915050);align=left;spacingLeft=6;spacingRight=6;shadow=0;" value="Isolated critical security fixes if applicable" vertex="1">
-          <mxGeometry height="42" width="198.3" x="90" y="711" as="geometry" />
-        </mxCell>
-        <mxCell id="cal27-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=Adobe Clean;fontSize=14;spacingLeft=5;align=left;fontColor=light-dark(default, #915050);" value="&lt;div style=&quot;text-align: left;&quot;&gt;Isolated security patch&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.6&lt;/div&gt;" vertex="1">
-          <mxGeometry height="42" width="198.3" x="90" y="663" as="geometry" />
+          <mxGeometry height="42" width="198.3" x="90" y="680" as="geometry" />
         </mxCell>
         <mxCell id="cal27-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=2;fillColor=none;strokeColor=#9E9E9E;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;connectable=1;fontFamily=Adobe Clean;fontSize=17;perimeter=rectanglePerimeter;shadow=0;align=left;verticalAlign=top;spacingTop=8;spacing=2;spacingLeft=8;fontColor=light-dark(default, #915050);" value="&lt;div&gt;&lt;font&gt;&lt;b&gt;October 12, 2027&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="236" width="228.57" x="320" y="562" as="geometry" />
         </mxCell>
-        <mxCell id="cal27-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Adobe Clean;fontSize=14;spacingLeft=5;align=left;fontColor=light-dark(default, #915050);" value="&lt;div style=&quot;text-align: left;&quot;&gt;Security patches&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.10-p4, 2.4.9-p10,&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.8-p15, 2.4.7-p20&lt;/div&gt;" vertex="1">
-          <mxGeometry height="59" width="198.3" x="330" y="598" as="geometry" />
+        <mxCell id="cal27-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontFamily=Adobe Clean;fontSize=14;spacingLeft=5;align=left;fontColor=light-dark(default, #915050);" value="&lt;div style=&quot;text-align: left;&quot;&gt;Security patches&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.10-p4, 2.4.9-p10,&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.8-p15, 2.4.7-p20,&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.6-p25&lt;/div&gt;" vertex="1">
+          <mxGeometry height="76" width="198.3" x="330" y="598" as="geometry" />
         </mxCell>
         <mxCell id="cal27-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFFFF;strokeColor=#666666;fontFamily=Adobe Clean;fontSize=14;fontColor=light-dark(default, #915050);align=left;spacingLeft=6;spacingRight=6;shadow=0;" value="Isolated critical security fixes if applicable" vertex="1">
-          <mxGeometry height="42" width="198.3" x="330" y="711" as="geometry" />
-        </mxCell>
-        <mxCell id="cal27-42" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontFamily=Adobe Clean;fontSize=14;spacingLeft=5;align=left;fontColor=light-dark(default, #915050);" value="&lt;div style=&quot;text-align: left;&quot;&gt;Isolated security patch&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;2.4.6&lt;/div&gt;" vertex="1">
-          <mxGeometry height="42" width="198.3" x="330" y="663" as="geometry" />
+          <mxGeometry height="42" width="198.3" x="330" y="680" as="geometry" />
         </mxCell>
         <mxCell id="cal27-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=2;fillColor=none;strokeColor=#9E9E9E;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;connectable=1;fontFamily=Adobe Clean;fontSize=17;perimeter=rectanglePerimeter;shadow=0;align=left;verticalAlign=top;spacingTop=8;spacing=2;spacingLeft=8;fontColor=light-dark(default, #915050);" value="&lt;div&gt;&lt;font&gt;&lt;b&gt;November 9, 2027&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="236" width="228.57" x="560" y="562" as="geometry" />

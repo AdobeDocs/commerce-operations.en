@@ -16,7 +16,7 @@
       <td>Adobe Commerce 2.4.9</td>
       <td>May&nbsp;12, 2026</td>
       <td>May&nbsp;31, 2029</td>
-      <td>December&nbsp;31, 2029</td>
+      <td>TBD</td>
       <td>N/A</td>
       <td>TBD</td>
     </tr>
@@ -24,7 +24,7 @@
       <td>Adobe Commerce 2.4.8</td>
       <td>April&nbsp; 8, 2025</td>
       <td>May&nbsp;31, 2028</td>
-      <td>December&nbsp;31, 2028</td>
+      <td>TBD</td>
       <td>N/A</td>
       <td>TBD</td>
     </tr>
