@@ -43,11 +43,13 @@ The standard three-year support period from the General Availability (GA) date. 
 
 ## Security-only transitional period
 
-A one-time, time-limited transitional period available only for versions 2.4.4, 2.4.5, and 2.4.6 whose extended support ended in 2025 or 2026. The security-only transitional period provides limited isolated security fixes only (no quality fixes).
+A one-time, time-limited transitional period available only for versions 2.4.4, 2.4.5 whose extended support ended in 2025 or 2026, and 2.4.6 whose extended support ends on August 31, 2027. The security-only transitional period provides limited isolated security fixes only (no quality fixes) for 2.4.4 and 2.4.5, and security-only -p patches for 2.4.6.
+
+For Adobe Commerce 2.4.6, this period runs from September 1, 2027, through May 31, 2028. Adobe continues to release security-only `-p` patches, such as `2.4.6-p24`, `2.4.6-p25`, and `2.4.6-p26`, without new quality fixes. Adobe Commerce Support does not provide fixes for functional bugs escalated during this period.
 
 During this period:
 
-- Adobe releases isolated security patches only. It does not release new `-pN` versions.
+- Adobe releases isolated security patches for 2.4.4 and 2.4.5, and security-only `-p` patches for 2.4.6.
 - Adobe does not provide quality fixes, [!DNL Quality Patches Tool] patches, or engineering assistance through Adobe Commerce Support.
 - PCI compliance is not guaranteed. See [PHP end of life and PCI compliance](#php-end-of-life-and-pci-compliance).
 - Isolated security patches are available to Adobe Commerce customers only, not Magento Open Source.
@@ -65,6 +67,8 @@ The following table shows the full lifecycle for each Adobe Commerce version, in
 ## Support timeline
 
 The support timeline maps support periods quarter by quarter for each Adobe Commerce release line. Use the tables provided earlier in this topic for exact end dates.
+
+For Adobe Commerce 2.4.6, Q3 2027 includes extended support through August 31 and the start of the security-only transitional period on September 1. Security-only `-p` patches continue through May 31, 2028, without new quality fixes.
 
 <table style="table-layout:auto">
 <thead>
@@ -131,8 +135,10 @@ The support timeline maps support periods quarter by quarter for each Adobe Comm
     <td>2.4.6</td>
     <td colspan="4"></td>
     <td colspan="15" style="background-color:#67ac68;"></td>
-    <td colspan="4" style="background-color:#ffd700;"></td>
-    <td colspan="10"></td>
+    <td colspan="3" style="background-color:#ffd700;"></td>
+    <td style="background-color:#ffd700;">Extended support through August 31; security-only from September 1</td>
+    <td colspan="3" style="background-color:#FFBF00;">Security-only -p patches through May 31, 2028; no new quality fixes</td>
+    <td colspan="2"></td>
   </tr>
   <tr>
     <td>2.4.7</td>

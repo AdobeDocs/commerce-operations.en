@@ -14,7 +14,7 @@ Each security patch release is based on the prior full patch release. It
 
 ## Isolated critical security fix
 
-An isolated critical security fix is a targeted, non-cumulative fix that contains a single security update for a  critical vulnerability with a high Common Vulnerability Scoring System (CVSS) score. Beginning in January 2027, Adobe will release these fixes monthly for release lines in standard or extended support but only when such vulnerabilities exist. You can use them when you cannot immediately deploy the full `-pN` release. A fix addresses only the specified vulnerability and does not replace upgrading to the latest cumulative `-pN` release. It applies only to the immediately preceding `-p` release for the same release line. Release lines in the security-only transitional period receive isolated security patches instead.
+An isolated critical security fix is a targeted, non-cumulative fix that contains a single security update for a critical vulnerability with a high Common Vulnerability Scoring System (CVSS) score. Beginning in January 2027, Adobe will release these fixes monthly for release lines in standard or extended support but only when such vulnerabilities exist. You can use them when you cannot immediately deploy the full `-pN` release. A fix addresses only the specified vulnerability and does not replace upgrading to the latest cumulative `-pN` release. It applies only to the immediately preceding `-p` release for the same release line. During the security-only transitional period, Adobe Commerce 2.4.4 and 2.4.5 receive isolated security patches instead. Adobe Commerce 2.4.6 receives security-only `-pN` releases, without new quality fixes.
 
 ## Isolated security patch
 

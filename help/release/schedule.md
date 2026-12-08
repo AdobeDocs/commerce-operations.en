@@ -76,6 +76,8 @@ See the following calendars for details. Releases under the existing policy foll
 
 ![2027 Adobe Commerce release calendar showing monthly security patches, optional isolated critical security fixes, and isolated security patches for 2.4.4 and 2.4.5. A table with the same information follows.](../assets/release/release-calendar-2027.png)
 
+Adobe Commerce `2.4.6-p24` in September and `2.4.6-p25` in October are security-only releases and do not provide new quality fixes. The 2.4.6 security-only transitional period runs from September 1, 2027, through May 31, 2028.
+
 +++View the 2027 calendar as a table
 
 Isolated critical security fixes may be released each month from January through October for release lines in standard or extended support.
@@ -90,7 +92,7 @@ Isolated critical security fixes may be released each month from January through
 | June 8 | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | None |
 | July 13 | None | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | None |
 | August 10 | None | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | None |
-| September 14 | None | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24  | None |
+| September 14 | None | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | None |
 | October 12 | None | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | None |
 | November 9 | Optional release due to holiday code freeze | None | None |
 | December 14 | Optional release due to holiday code freeze | None | None |
