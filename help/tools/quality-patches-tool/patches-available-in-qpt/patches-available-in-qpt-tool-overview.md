@@ -5,24 +5,45 @@ feature: Support, Tools and External Services
 role: Admin
 exl-id: e67e5823-d878-4efc-90af-c7bb8c59d654
 type: Troubleshooting
+autotag-review: '2026-12-09T18:08:08.738Z'
 TQID: 'https://experienceleague.adobe.com/ARe2U5tdLT297Gtdkruj5tQYZ8APIq96d7c4d64GXrE'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
 feature_v2:
-  - id: 5a951749-fac9-5bc7-9a98-ebe4ff066437
-    internal-label: Cloud
-  - id: 6388cf7b-8a81-5248-a1e4-7bb57bbe250f
-    internal-label: Install
   - id: 87a7991b-da7e-5440-875b-2c60830b183a
     internal-label: Quality Patches Tool
-  - id: adedf70c-c1e1-5734-acdc-c5c43b114964
-    internal-label: Release Notes
+  - id: 8dc0e58b-adf0-51bb-8db5-bb36e3e656fb
+    internal-label: Inventory
+  - id: 42e094d8-211b-5acf-b52f-d8979151ab30
+    internal-label: Taxes
+  - id: 8cd50456-5eb0-5364-922a-f14161feb828
+    internal-label: Checkout
+  - id: c4f010fa-1478-4300-a88d-706fbc036a7a
+    internal-label: APIs and SDKs
+  - id: 22bad240-8308-569b-a9d5-578f1ff890ca
+    internal-label: Customers
+  - id: bd989d82-1e15-4534-88db-f1f51dd77ffa
+    internal-label: Accounts
+  - id: 4067ab89-2e97-5de1-8d98-de8318461a8d
+    internal-label: Products
+  - id: a507b1ed-4937-53da-97ae-57d36bd5b9e0
+    internal-label: Price Rules
+  - id: df8eaa0e-dd74-553a-8ad5-28129f8e8d3d
+    internal-label: Shopping Cart
+  - id: bcd8874c-7b93-5596-bdaa-22660e84df14
+    internal-label: Deploy
+  - id: c18ed297-2187-4aec-affb-9d9654eca6fc
+    internal-label: Catalog management
 subfeature_v2:
-  - id: a59f76dc-e003-5617-951e-dffa5bd3de81
-    internal-label: Support
-  - id: 618ab558-d6ad-5352-99d6-d5702c6fdf80
-    internal-label: Tools and External Services
+  - id: d67c483c-f169-4aa5-94a8-4f326c254e16
+    internal-label: Catalog rules
+  - id: e91a50b1-0b31-436e-9033-00e4776e94cb
+    internal-label: Categories
+  - id: d9ced453-36f4-4eb5-b2f3-1d593e32476b
+    internal-label: Account management
+  - id: f56d26ed-050b-4fb7-b29b-8e6e994e80a2
+    internal-label: B2B
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
