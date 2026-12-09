@@ -5,12 +5,19 @@ feature: Support, Tools and External Services
 role: Admin
 exl-id: e67e5823-d878-4efc-90af-c7bb8c59d654
 type: Troubleshooting
+TQID: 'https://experienceleague.adobe.com/ARe2U5tdLT297Gtdkruj5tQYZ8APIq96d7c4d64GXrE'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
 feature_v2:
-  - id: 125c1f49-aefd-5f34-a252-288937f95f6b
-    internal-label: Marketing Tools
+  - id: 5a951749-fac9-5bc7-9a98-ebe4ff066437
+    internal-label: Cloud
+  - id: 6388cf7b-8a81-5248-a1e4-7bb57bbe250f
+    internal-label: Install
+  - id: 87a7991b-da7e-5440-875b-2c60830b183a
+    internal-label: Quality Patches Tool
+  - id: adedf70c-c1e1-5734-acdc-c5c43b114964
+    internal-label: Release Notes
 subfeature_v2:
   - id: a59f76dc-e003-5617-951e-dffa5bd3de81
     internal-label: Support
@@ -19,9 +26,14 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+topic_v2:
+  - id: c1579802-ddd4-4214-8a91-97b2066abe11
+    internal-label: Troubleshooting
 ---
 # Patches available in QPT tool overview
 
