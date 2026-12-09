@@ -13,7 +13,7 @@ QPT v1.1.87 includes the following patches:
 
 1. **AC-17867**: Fixes the issue where legacy [!DNL Redis], [!DNL Valkey], file, and L1/L2 cache configurations stop working after upgrading to Adobe Commerce 2.4.9.
 1. **ACP2E-5167**: Fixes the issue where the Customer Grid indexer is invalidated during deployment even when its configuration hasn't changed, triggering an unnecessary full reindex.
-1. **ACP2E-5252**: Fixes the issue where saving a product for a specific store view as an Admin user with limited permissions can disable the product, even though its status is configured at the Global scope and wasn't changed.
+1. **ACP2E-5252**: Fixes the issue where saving a product for a specific store view as an Admin user with limited permissions can disable the product, even though its status is configured at the global scope and wasn't changed.
 1. **ACP2E-5257**: Fixes the issue where adding a product to the cart is slow for customers using Shared Catalogs, particularly in stores with large product catalogs or many Shared Catalog assignments.
 1. **ACP2E-5278**: Fixes the issue where exporting large datasets for Advanced Reporting fails.
 1. **ACP2E-5305**: Fixes the issue where a PHP 8.5 deprecation error appears when creating or editing a tax rate.
