@@ -83,7 +83,7 @@ QPT v1.1.87 includes the following patches:
 1. **ACP2E-5498**: Fixes the issue where GraphQL requests to set billing or shipping addresses on a cart are rejected when the telephone number is omitted, even when **[!UICONTROL Show Telephone]** is set to `Optional`.
 1. **ACP2E-5510**: Fixes the issue where switching an indexer from **[!UICONTROL Update on Save]** to **[!UICONTROL Update by Schedule]** fails with an error that a required change log table is missing.
 1. **ACP2E-5522**: Fixes the issue where the `updateCustomerV2` GraphQL mutation doesn't save customer custom attribute values for customers on non-default websites when the `X-Adobe-Company` header is included in the request.
-1. **ACP2E-5532**: Fixes the issue where GraphQL cart operations respond slowly in stores that have many customer segments and cart price rule discounts based on customer segments, and they don't update when qualifying products are added to or removed from the cart.
+1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)**: Fixes the issue where GraphQL cart operations respond slowly in stores that have many customer segments and cart price rule discounts based on customer segments, and they don't update when qualifying products are added to or removed from the cart.
 1. **ACP2E-3493**: Fixes the issue where expired persistent quotes aren't cleared when the `persistent_clear_expired` cron job runs.
 1. **ACP2E-5547**: Fixes the issue where a catalog price rule reduces a product's price to zero when a product attribute is explicitly empty for a store view.
 1. **ACP2E-5550**: Fixes the issue where configurable product variants don't receive all matching catalog price rule discounts when the rules have equal priorities.
