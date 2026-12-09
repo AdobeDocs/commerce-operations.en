@@ -2,8 +2,283 @@
 title: What's new
 description: This page contains the changes made in the last 60 days. Minor updates,
   such as copy editing, are excluded from this list.
-updated: Fri Nov 27 15:07:47 2026
+updated: Tue Dec 8 11:30:36 2026
 entries:
+- description: Updated the _Commerce Version Tool_ documentation to include [UNKNOWN
+    CVE status troubleshooting guidance](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/commerce-version-tool/troubleshooting#unknown-cve-status)
+    that explains inconclusive detection results and the next investigation steps.
+  versions: ''
+  type: feedback, technical
+  date: '2026-12-08'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2405
+  merge_commit: 44b4164e0f793d6631d24572e65130bbe7f88518
+  contributor: meker_adobe
+  labels:
+  - feedback
+  - technical
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5268:
+    Creating configurable product fails when Enable Frontend Resize is set to No](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-04'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2352
+  merge_commit: c11fbedf66417f9bf941b64ca903273ca7266119
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5333:
+    Refreshing customer segment with Total Number of Orders condition and is not operator
+    fails with Unknown operator error](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-03'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2340
+  merge_commit: 12b0703d233fdff9867d375674930281f698590d
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5057:
+    GraphQL returns global bundle option prices instead of website prices when Catalog
+    Price Scope set to Website](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-03'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2341
+  merge_commit: baeab9a3f5231d2a7158cd472e74283afe63f656
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5295:
+    Parallel product price reindexing fails with child process error when run after
+    Inventory indexer](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-03'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2355
+  merge_commit: 4326a6e3d91b080f0d509dd70685b6ec249fb5a0
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5298:
+    Admin users with view-only access to cart price rules generate or delete coupon
+    codes](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-03'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2356
+  merge_commit: 89778e2fc04b02a60da481be6aad9f8595025a78
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5094:
+    Page loads are slower when MAGENTO_DC_* environment variable set](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-02'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2338
+  merge_commit: 38a042effc9b39b2a5111dba325b3a61074e6d6b
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5146:
+    Admin user restricted to specific websites can''t delete customers when customer
+    has same ID](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-02'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2343
+  merge_commit: 368926fc919c4eb44f304420ab41a2538858b8c5
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5185:
+    Moving category in category tree displays error or takes several minutes when
+    store has many URL rewrites](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-02'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2345
+  merge_commit: 17633233124bf097d9e5033540103ff9ad0b5099
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5221:
+    Catalog Product Permissions indexer takes longer when Quick Order enabled in installations
+    with many stores and customer groups](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-02'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2348
+  merge_commit: 6c4f09c2607252305cabf56c1d8435c9919ce3f3
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5254:
+    Products added to requisition list don''t appear when customer opens list until
+    cache cleared](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-02'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2351
+  merge_commit: af93ad89ea6de59ce517626ec268d71fa18a4d5a
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-5354:
+    Company account customer appears multiple times in Admin Customers grid after
+    REST API update](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-02'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2377
+  merge_commit: 5177e1bf3c4f46d180adfa56faeb484b798fa2a1
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-5208:
+    Requisition List section reloads on every Storefront page navigation without changes](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-02'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2378
+  merge_commit: 73084d982308b303861dfd5d2bc09fe4b58f5b66
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-5075:
+    Fixed-amount cart price rule with a category condition discounts all children
+    of a dynamic-price bundle when only the parent matches](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-01'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2324
+  merge_commit: 47015df008e56dc0abb8ad15661d141cff438da8
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-5088:
+    Persistent shopping cart is cleared when the customer session expires](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-01'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2327
+  merge_commit: 36843eb44bc58cb384f923419287260f18e89d59
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-5092:
+    Company address without a region causes error after country region is added](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-01'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2372
+  merge_commit: bd460ddd262e068fabdc0722849d5d83bdbfbd5d
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-5124:
+    Import button available in validation results after failed validation when Validation
+    Strategy is Stop on Error](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-01'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2373
+  merge_commit: dc7f68a2860b19b9f78c366fd657acd416248bd6
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [AC-17456: HTTP
+    500 error when editing Global scope on Design Configuration page in PHP 8.4 and
+    8.5](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-01'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2374
+  merge_commit: d3678689fbdb5143febfe11d3f6a2338bfc9d8c9
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-5212:
+    Quick Order accepts non-CSV files renamed with .csv extension](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-01'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2375
+  merge_commit: 1053d9c5902a46f773ed9263250f07affb400278
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-5300:
+    Admin Panel Orders grid keyword search returns no results for multiple order numbers](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-01'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2376
+  merge_commit: 0bdcafb8dadb198e6c5d6c81d2ed54d36f025bb8
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.85 fix for [ACP2E-5077:
+    Concurrent customerCart GraphQL queries or POST /V1/carts/mine REST requests create
+    duplicate active carts](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-30'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2326
+  merge_commit: 76c2a567cf2282ad0cf070977e50c668dbf59a03
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5280:
+    Customers encounter error when signing in while Category Permissions enabled](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-11-30'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2354
+  merge_commit: f9ce0d20e14bc73185d670a6e8bf043dd6d83186
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
 - description: 'Added detailed description of the QPT 1.1.86 fix for [ACP2E-5071:
     Stock unavailability message isn’t always displayed on product page when shopper’s
     cart contains full available quantity](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071).'
