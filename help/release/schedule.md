@@ -41,7 +41,7 @@ Adobe Commerce patch releases are released based on the following guidelines:
 
 - **Beta patches**—One [beta patches](versioning-policy.md#beta-patch-release) for the Adobe Commerce 2.4.x LTS release line is released annually.
 
-See the following calendars for details. Releases under the existing policy follow the 2026 calendar. December is an optional release window because of the holiday code freeze. The 2027 calendar shows the monthly `-pN` cadence that begins in January 2027.
+See the following calendars for details. Releases under the existing policy follow the 2026 calendar. No isolated security patches were released in November or December 2026. The 2027 calendar shows the monthly `-pN` cadence that begins in January 2027.
 
 >[!BEGINTABS]
 
@@ -49,7 +49,7 @@ See the following calendars for details. Releases under the existing policy foll
 
 <!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar.drawio -->
 
-![2026 Adobe Commerce release calendar showing security patches, isolated security patches, and optional holiday releases by month. A table with the same information follows.](../assets/release/release-calendar.png)
+![2026 Adobe Commerce release calendar showing security patches and isolated security patches by month, with no isolated security patches released in November or December. A table with the same information follows.](../assets/release/release-calendar.png)
 
 +++View the 2026 calendar as a table
 
@@ -65,8 +65,8 @@ See the following calendars for details. Releases under the existing policy foll
 | August 11 | None | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
 | September 8 | None | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
 | October 13 | 2.4.10-alpha | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
-| November 10 | Optional release due to holiday code freeze | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
-| December 8 | Optional release due to holiday code freeze | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| November 10 | None | None | No isolated security patches released. |
+| December 8 | None | None | No isolated security patches released. |
 
 +++
 
@@ -96,8 +96,8 @@ Isolated critical security fixes may be released each month from January through
 | August 10 | None | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | None |
 | September 14 | None | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | None |
 | October 12 | None | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | None |
-| November 9 | Optional release due to holiday code freeze | None | None |
-| December 14 | Optional release due to holiday code freeze | None | None |
+| November 9 | | None | None |
+| December 14 | | None | None |
 
 +++
 

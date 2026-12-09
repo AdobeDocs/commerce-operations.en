@@ -118,14 +118,8 @@
         <mxCell id="cal27-43" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=2;fillColor=none;strokeColor=#9E9E9E;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;connectable=1;fontFamily=Adobe Clean;fontSize=17;perimeter=rectanglePerimeter;shadow=0;align=left;verticalAlign=top;spacingTop=8;spacing=2;spacingLeft=8;fontColor=light-dark(default, #915050);" value="&lt;div&gt;&lt;font&gt;&lt;b&gt;November 9, 2027&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="236" width="228.57" x="560" y="562" as="geometry" />
         </mxCell>
-        <mxCell id="cal27-44" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFFFF;strokeColor=#666666;fontFamily=Adobe Clean;fontSize=14;fontColor=light-dark(default, #915050);align=left;spacingLeft=6;spacingRight=6;shadow=0;" value="Optional release due to holiday code freeze." vertex="1">
-          <mxGeometry height="50" width="198.3" x="570" y="598" as="geometry" />
-        </mxCell>
         <mxCell id="cal27-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=2;fillColor=none;strokeColor=#9E9E9E;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;connectable=1;fontFamily=Adobe Clean;fontSize=17;perimeter=rectanglePerimeter;shadow=0;align=left;verticalAlign=top;spacingTop=8;spacing=2;spacingLeft=8;fontColor=light-dark(default, #915050);" value="&lt;div&gt;&lt;font&gt;&lt;b&gt;December 14, 2027&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="236" width="228.57" x="800" y="562" as="geometry" />
-        </mxCell>
-        <mxCell id="cal27-46" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#CCFFFF;strokeColor=#666666;fontFamily=Adobe Clean;fontSize=14;fontColor=light-dark(default, #915050);align=left;spacingLeft=6;spacingRight=6;shadow=0;" value="Optional release due to holiday code freeze." vertex="1">
-          <mxGeometry height="50" width="198.3" x="810" y="598" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
