@@ -72,7 +72,7 @@ QPT v1.1.87 includes the following patches:
 1. **ACP2E-5346**: Fixes the issue where the `updateCustomerV2` GraphQL mutation takes longer to respond as a customer's saved address count increases, even when the update changes only an account field.
 1. **ACP2E-5367**: Fixes the issue where guest visitors matching a customer segment cause unnecessary **[!UICONTROL Full Page Cache]** fragmentation.
 1. **ACP2E-5375**: Fixes the issue where concurrent updates to subscriptions for the same database table can fail with a database deadlock or a *trigger already exists* error.
-1. **ACP2E-5379**: Fixes the issue where previewing an email template with variables generates an error.
+1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: Fixes the issue where previewing an email template with variables generates an error.
 1. **ACP2E-5390**: Fixes issues with category URL management, including outdated store-view URL paths after URL key changes, incorrect URL path updates when resetting URL keys to **[!UICONTROL Use Default Value]**, failures when moving categories in stores with a large number of URL rewrites, and missing URL path recalculations for moved categories and their subcategories.
 1. **ACP2E-5326**: Fixes the issue where reverting a parent category's URL key to its default value for a store view leaves subcategory URL paths overridden, even when they match the values used for all store views, unless a subcategory has its own URL key override.
 1. **ACP2E-5411**: Fixes the issue where a company user's active access tokens are unexpectedly revoked when they save their account information.
