@@ -66,7 +66,7 @@ QPT v1.1.87 includes the following patches:
 1. **ACP2E-5167**: Fixes the issue where the Customer Grid indexer is invalidated during deployment even when its configuration hasn't changed, triggering an unnecessary full reindex.
 1. **ACP2E-5252**: Fixes the issue where saving a product for a specific store view as an Admin user with limited permissions can disable the product, even though its status is configured at the global scope and wasn't changed.
 1. **ACP2E-5257**: Fixes the issue where adding a product to the cart is slow for customers using shared catalogs, particularly in stores with large product catalogs or many shared catalog assignments.
-1. **ACP2E-5278**: Fixes the issue where exporting large datasets for Advanced Reporting fails.
+1. **ACP2E-5278**: Fixes the issue where exporting large datasets for [!DNL Advanced Reporting] fails.
 1. **ACP2E-5305**: Fixes the issue where a PHP 8.5 deprecation error appears when creating or editing a tax rate.
 1. **ACP2E-5320**: Fixes the issue where a partial customer account update through the API resets customer attributes with default values, even when those attributes aren't included in the request.
 1. **ACP2E-5346**: Fixes the issue where the `updateCustomerV2` GraphQL mutation takes longer to respond as a customer's saved address count increases, even when the update changes only an account field.
