@@ -18,7 +18,7 @@ QPT v1.1.87 includes the following patches:
 1. **ACP2E-5278**: Fixes the issue where exporting large datasets for Advanced Reporting fails.
 1. **ACP2E-5305**: Fixes the issue where a PHP 8.5 deprecation error appears when creating or editing a tax rate.
 1. **ACP2E-5320**: Fixes the issue where a partial customer account update through the API resets customer attributes with default values, even when those attributes aren't included in the request.
-1. **ACP2E-5346**: Fixes the issue where the updateCustomerV2 GraphQL mutation takes longer to respond as a customer's saved address count increases, even when the update changes only an account field.
+1. **ACP2E-5346**: Fixes the issue where the `updateCustomerV2` GraphQL mutation takes longer to respond as a customer's saved address count increases, even when the update changes only an account field.
 1. **ACP2E-5367**: Fixes the issue where guest visitors matching a Customer Segment cause unnecessary Full Page Cache fragmentation.
 1. **ACP2E-5375**: Fixes the issue where concurrent updates to subscriptions for the same database table can fail with a database deadlock or a *trigger already exists* error.
 1. **ACP2E-5379**: Fixes the issue where previewing an email template with variables generates an error.
@@ -31,7 +31,7 @@ QPT v1.1.87 includes the following patches:
 1. **ACP2E-5496**: Fixes the issue where checkout displays the original shipping rate instead of the negotiated $0.00 shipping amount in the order summary for a negotiable quote.
 1. **ACP2E-5498**: Fixes the issue where GraphQL requests to set billing or shipping addresses on a cart are rejected when the telephone number is omitted, even when Show Telephone is set to Optional.
 1. **ACP2E-5510**: Fixes the issue where switching an indexer from Update on Save to Update by Schedule fails with an error that a required change log table is missing.
-1. **ACP2E-5522**: Fixes the issue where the updateCustomerV2 GraphQL mutation doesn't save customer custom attribute values for customers on non-default websites when the X-Adobe-Company header is included in the request.
+1. **ACP2E-5522**: Fixes the issue where the `updateCustomerV2` GraphQL mutation doesn't save customer custom attribute values for customers on non-default websites when the X-Adobe-Company header is included in the request.
 1. **ACP2E-5532**: Fixes the issue where GraphQL cart operations respond slowly in stores that have many customer segments and cart price rule discounts based on customer segments, and they don't update when qualifying products are added to or removed from the cart.
 1. **ACP2E-3493**: Fixes the issue where expired persistent quotes aren't cleared when the persistent_clear_expired cron job runs.
 1. **ACP2E-5547**: Fixes the issue where a catalog price rule reduces a product's price to zero when a product attribute is explicitly empty for a store view.
