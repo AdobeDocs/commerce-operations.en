@@ -19,7 +19,7 @@ QPT v1.1.87 includes the following patches:
 1. **ACP2E-5305**: Fixes the issue where a PHP 8.5 deprecation error appears when creating or editing a tax rate.
 1. **ACP2E-5320**: Fixes the issue where a partial customer account update through the API resets customer attributes with default values, even when those attributes aren't included in the request.
 1. **ACP2E-5346**: Fixes the issue where the updateCustomerV2 GraphQL mutation takes longer to respond as a customer's saved address count increases, even when the update changes only an account field.
-1. **ACP2E-5367**: Fixes an issue where guest visitors matching a Customer Segment caused unnecessary Full Page Cache fragmentation.
+1. **ACP2E-5367**: Fixes the issue where guest visitors matching a Customer Segment cause unnecessary Full Page Cache fragmentation.
 1. **ACP2E-5375**: Fixes the issue where concurrent updates to subscriptions for the same database table can fail with a database deadlock or a "trigger already exists" error.
 1. **ACP2E-5379**: Fixes the issue where previewing an email template with variables generates an error.
 1. **ACP2E-5390**: Fixes issues with category URL management, including outdated store-view URL paths after URL Key changes, incorrect URL path updates when resetting URL Keys to Use Default Value, failures when moving categories in stores with a large number of URL rewrites, and missing URL path recalculations for moved categories and their subcategories.
