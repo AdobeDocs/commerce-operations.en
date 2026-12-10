@@ -1,6 +1,6 @@
 ---
 title: Patch release schedule
-description: Learn when Adobe plans to announce the release of new patches and security fixes for Adobe Commerce.
+description: Learn when Adobe plans to release monthly security patches, isolated security fixes, and other patches for each supported Adobe Commerce release line.
 exl-id: ae1e09cd-966f-44a3-9e4d-b90bb838429d
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -29,28 +29,88 @@ In addition to the scheduled quality, security, and beta patches listed on this 
 
 Adobe Commerce patch releases are released based on the following guidelines:
 
-- **Isolated security patch file**—Individual, non-cumulative [security patch files](versioning-policy.md#isolated-security-patch-file) are released independently to enable faster remediation and are incorporated into the next full security patch. To apply an isolated security patch file, customers must be on the latest security-only patch release (the latest -p version) for their supported release line, as isolated security fixes are tested exclusively against that version.
+- **Isolated critical security fixes**— Starting in January 2027, Adobe will release [isolated critical security fixes](versioning-policy.md#isolated-critical-security-fix) on a monthly cadence for release lines in standard or extended support. Adobe will issue these fixes **only in months when critical vulnerabilities with high Common Vulnerability Scoring System (CVSS) score need to be addressed**. No isolated critical security fixes will be released in months without such vulnerabilities. To help ensure that critical vulnerabilities can be remediated as promptly as possible, Adobe releases these isolated fixes in addition to the cumulative security '-p' releases. Customers can apply them promptly for interim protection while preparing to install the full cumulative security release.
 
-- **Security patches**—At minimium, [security patches](versioning-policy.md#security-patch-release) are released annually for all [supported](lifecycle-policy.md) release lines. These patches include all previously released security, compliance, and quality hotfixes.  Adobe may release additional security patches if necessary, but it is not guaranteed.
+- **Isolated security patch**— Beginning in January 2027, individual, non-cumulative [security patches](versioning-policy.md#isolated-security-patch) are released only for Adobe Commerce 2.4.4 and 2.4.5 during their respective [security-only transitional periods](lifecycle-policy.md#security-only-transitional-period), after extended support ends. These patches provide limited security fixes and do not include quality fixes. Customers must be on the latest security patch release (the latest `-p` version) for their release line, as isolated security patches are tested exclusively against that version.
 
-- **Patch**—A full [patch](versioning-policy.md#patch-release) for the Adobe Commerce 2.4.x LTS release line (3-year support period) is released annually (May).
+- **Security patches**—Beginning in January 2027, [security patches](versioning-policy.md#security-patch-release) (`-p` releases) are released monthly for all Adobe Commerce release lines in [standard or extended support](lifecycle-policy.md). These cumulative patches include all previously released security, compliance, and quality hotfixes for the applicable release line. To help ensure that critical vulnerabilities can be remediated as promptly as possible, Adobe releases isolated critical security fixes in addition to the cumulative security patches if applicable.
 
-- **Alpha patches**–One [alpha patch](versioning-policy.md#alpha-patch-release) for Adobe Commerce 2.4.x LTS release line is released annually.
+- **Patch**—A full [patch](versioning-policy.md#patch-release) for the Adobe Commerce 2.4.x LTS release line (3-year support period) is released annually.
+
 
 - **Beta patches**—One [beta patches](versioning-policy.md#beta-patch-release) for the Adobe Commerce 2.4.x LTS release line is released annually.
 
-See the following image for details:
+See the following calendars for details. Releases under the existing policy follow the 2026 calendar. No isolated security patches were released in November or December 2026. The 2027 calendar shows the monthly `-pN` cadence that begins in January 2027.
 
-<!-- The SVG source for the following image is located here: /help/assets/release/release-calendar.drawio.svg -->
+>[!BEGINTABS]
 
-![2026 Adobe Commerce release calendar](../assets/release/release-calendar.png)
+>[!TAB 2026]
 
+<!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar.drawio -->
+
+![2026 Adobe Commerce release calendar showing security patches and isolated security patches by month, with no isolated security patches released in November or December. A table with the same information follows.](../assets/release/release-calendar.png)
+
++++View the 2026 calendar as a table
+
+| Release date | Release | Security patches | Isolated security patches |
+| --- | --- | --- | --- |
+| January | None | None | None released |
+| February | None | None | None released |
+| March 10 | 2.4.9-beta1 | 2.4.8-p4, 2.4.7-p9, 2.4.6-p14, 2.4.5-p16, 2.4.4-p17 | None |
+| April 14 | None | None | None released |
+| May 12 | 2.4.9 | 2.4.8-p5, 2.4.7-p10, 2.4.6-p15, 2.4.5-p17, 2.4.4-p18 | None |
+| June 9 | None | None | None scheduled |
+| July 14 | None | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| August 11 | None | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| September 8 | None | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| October 13 | 2.4.10-alpha | None | 2.4.9, 2.4.8, 2.4.7, 2.4.6, 2.4.5, 2.4.4 |
+| November 10 | None | None | No isolated security patches released. |
+| December 8 | None | None | No isolated security patches released. |
+
++++
+
+>[!TAB 2027]
+
+<!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar-2027.drawio -->
+
+![2027 Adobe Commerce release calendar showing monthly security patches, optional isolated critical security fixes, and isolated security patches for 2.4.4 and 2.4.5. A table with the same information follows.](../assets/release/release-calendar-2027.png)
+
+>[!NOTE]
+>
+>Adobe Commerce `2.4.6-p24` in September and `2.4.6-p25` in October are security-only releases and do not provide new quality fixes. The 2.4.6 security-only transitional period runs from September 1, 2027, through May 31, 2028.
+
++++View the 2027 calendar as a table
+
+Isolated critical security fixes may be released each month from January through October for release lines in standard or extended support.
+
+| Release date | Release | Security patches | Isolated security patches |
+| --- | --- | --- | --- |
+| January 12 | None | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 |
+| February 8 | None | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 |
+| March 9 | None | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 |
+| April 13 | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 |
+| May 11 | None | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 |
+| June 8 | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | None |
+| July 13 | None | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | None |
+| August 10 | None | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | None |
+| September 14 | None | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | None |
+| October 12 | None | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | None |
+| November 9 | | None | None |
+| December 14 | | None | None |
+
++++
+
+>[!ENDTABS]
+
+>[!NOTE]
+>
+>Extended support patches are available only to Adobe Commerce customers on release lines in extended support. Beginning in January 2027, isolated security patches will be available only to Adobe Commerce customers on release lines in the [security-only transitional period](lifecycle-policy.md#security-only-transitional-period).
 
 ## Release notification channels
 
 Adobe notifies customers about new patch releases through the following channels:
 
-- [Adobe Security Bulletins and Advisories](https://helpx.adobe.com/security/security-bulletin.html#magento)
+- [Adobe Security Bulletins and Advisories](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
 - Email
 - In-product alerts
 
