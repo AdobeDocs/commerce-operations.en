@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1340" height="680" viewBox="0 0 1340 680" role="img" aria-labelledby="title desc">
 <title id="title">Commerce Upgrade Toolkit workflow</title>
-<desc id="desc">A software engineer installs the toolkit and uses a coding agent, with a human approver. Inside the toolkit, the upgrade-hop command runs the read-only Assess, Plan, and Analyze phases, and the upgrade-hop-execute command runs the Execute phase. You review and approve exact changes, each hop is validated, and reports are produced. If an intermediate hop was confirmed, the next round starts again at Assess. When all hops pass, the project is ready to deploy through a human-operated runbook.</desc>
+<desc id="desc">A software engineer installs the toolkit, approves changes, and proceeds with a coding agent that follows the toolkit's agent skills and guardrails. Inside the toolkit, the toolkit runs the read-only Assess, Plan, and Analyze phases, then the Execute phase. You review and approve exact changes, each hop is validated, and reports are produced. If an intermediate hop was confirmed, the next round starts again at Assess. When all hops pass, the project is ready to deploy through a human-operated runbook.</desc>
 <defs><marker id="a" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L12 6 L0 12 Z" fill="#2B2B2B"/></marker>
 <marker id="g" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L16 8 L0 16 Z" fill="#33C25B"/></marker></defs>
 <rect width="1340" height="680" fill="#FFFFFF"/>
 <g font-family="Adobe Clean, Segoe UI, Arial, Helvetica, sans-serif">
 <rect x="10" y="25" width="330" height="80" rx="40" fill="#EB1000"/>
 <text x="145" y="62" font-size="21" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Merchant/partner</text>
-<text x="145" y="87" font-size="16" fill="#FFFFFF" text-anchor="middle">Software engineer</text>
+<text x="145" y="87" font-size="16" fill="#FFFFFF" text-anchor="middle">Installs, approves, proceeds</text>
 <circle cx="295" cy="65" r="34" fill="#FFFFFF"/><circle cx="295" cy="55" r="10" fill="#EB1000"/><path d="M275 88 Q295 60 315 88 Z" fill="#EB1000"/>
 <rect x="380" y="30" width="240" height="70" rx="8" fill="#A9A9A9"/>
 <text x="500" y="61" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Install toolkit</text>
-<text x="500" y="87" font-size="16" fill="#FFFFFF" text-anchor="middle">One setup command</text>
+<text x="500" y="87" font-size="16" fill="#FFFFFF" text-anchor="middle">In your project</text>
 <rect x="700" y="30" width="240" height="70" rx="8" fill="#A9A9A9"/>
 <text x="820" y="61" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Coding agent</text>
 <text x="820" y="87" font-size="16" fill="#FFFFFF" text-anchor="middle">Copilot or Claude Code</text>
 <rect x="1010" y="25" width="320" height="80" rx="40" fill="#12B5B0"/>
-<text x="1170" y="62" font-size="21" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Merchant/partner</text>
-<text x="1170" y="87" font-size="16" fill="#FFFFFF" text-anchor="middle">Reviews and approves</text>
+<text x="1170" y="62" font-size="22" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Agent skills</text>
+<text x="1170" y="87" font-size="16" fill="#FFFFFF" text-anchor="middle">Guardrails and approval gates</text>
 <rect x="240" y="155" width="860" height="290" rx="40" fill="#CFE3FB" stroke="#1473E6" stroke-width="3"/>
 <text x="670" y="198" font-size="26" fill="#2B2B2B" text-anchor="middle" font-weight="bold">Run Commerce Upgrade Toolkit</text>
 <circle cx="670" cy="325" r="100" fill="#FFFFFF" stroke="#A0A0A0" stroke-width="3" stroke-dasharray="10 8"/>
@@ -25,17 +25,13 @@
 <text x="670" y="334" font-size="28" fill="#2B2B2B" text-anchor="middle">Upgrade</text>
 <text x="670" y="368" font-size="28" fill="#2B2B2B" text-anchor="middle">Toolkit</text>
 <rect x="275" y="225" width="270" height="62" rx="31" fill="#FF7B00"/>
-<text x="410" y="253" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1. Assess</text>
-<text x="410" y="278" font-size="16" fill="#FFFFFF" text-anchor="middle">/upgrade-hop</text>
+<text x="410" y="264" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1. Assess</text>
 <rect x="275" y="300" width="270" height="62" rx="31" fill="#FF7B00"/>
-<text x="410" y="328" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2. Plan</text>
-<text x="410" y="353" font-size="16" fill="#FFFFFF" text-anchor="middle">/upgrade-hop</text>
+<text x="410" y="339" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2. Plan</text>
 <rect x="275" y="375" width="270" height="62" rx="31" fill="#FF7B00"/>
-<text x="410" y="403" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3. Analyze</text>
-<text x="410" y="428" font-size="16" fill="#FFFFFF" text-anchor="middle">/upgrade-hop</text>
+<text x="410" y="414" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3. Analyze</text>
 <rect x="795" y="297" width="270" height="62" rx="31" fill="#0F78E0"/>
-<text x="930" y="325" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4. Execute</text>
-<text x="930" y="350" font-size="16" fill="#FFFFFF" text-anchor="middle">/upgrade-hop-execute</text>
+<text x="930" y="336" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4. Execute</text>
 <rect x="250" y="505" width="330" height="70" rx="35" fill="#FF7B00"/>
 <text x="415" y="548" font-size="23" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Review and approve</text>
 <text x="270" y="612" font-size="16" fill="#2B2B2B" text-anchor="start">Exact changes only</text>
