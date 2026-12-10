@@ -27,7 +27,7 @@ Continue learning about Adobe Commerce upgrades by using the resources on this p
             <li><a href="https://blog.adobe.com/">Adobe Blog</a></li>
             <li><a href="https://blog.adobe.com/">Adobe Developers Blog</a></li>
             <li><a href="https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/overview">Adobe Help Center</a></li>
-            <li><a href="https://helpx.adobe.com/security/security-bulletin.html">Adobe Security Bulletin</a></li>
+            <li><a href="https://www.adobe.com/trust/security/bulletins-and-advisories.html">Adobe Security Bulletin</a></li>
             <li><a href="https://developer.adobe.com/commerce/">Adobe Commerce on Adobe Developer Site</a></li>
             <li><a href="https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html">Adobe Commerce on cloud or on-premises release notes</a></li>
             <li><a href="https://solutionpartners.adobe.com/solution-partners.html">Solutions Partner Portal</a></li>

@@ -47,7 +47,7 @@ The cybersecurity landscape is fundamentally changing, and the defensive mechani
 
 At Adobe, we remain committed to addressing the evolving risks and ensuring that we setup our Adobe Commerce on Cloud customers to the highest security standards. This includes:
 
-1. Monthly isolated security fixes for faster and predictable protection against critical vulnerabilities
+1. Monthly security patch releases and isolated critical security fixes for faster and predictable protection against critical vulnerabilities
 
 2. Cloud Patches for Commerce Package to ensure delivery of Adobe patches and hot fixes that improve integration with Cloud environments and allow quick resolution of critical issues
 
@@ -152,8 +152,8 @@ Check the required actions for your Adobe Commerce version in the table below.
 
 | Current version of Adobe Commerce on Cloud | Required action | Deadline |
 | --- |--- |--- |
-| Version 2.4.4 or 2.4.5 | Upgrade to Adobe Commerce on Cloud version 2.4.9 (or the latest version) or migrate to [!DNL Adobe Commerce as a Cloud Service].<br>Reason: Versions 2.4.4 and 2.4.5 will receive only limited, isolated security fixes for the core application until May 31, 2027. This does not include quality fixes, compatibility support for application dependencies (for example, PHP), or platform dependency updates. See Adobe's [Lifecycle Policy](/help/release/lifecycle-policy.md). | June 1, 2027 |
-| Version 2.4.6 or 2.4.7 | Upgrade to Adobe Commerce on Cloud version 2.4.9 (or the latest version) or migrate to [!DNL Adobe Commerce as a Cloud Service].<br>Reason: Version 2.4.6 will receive extended support through August 30, 2027, and will receive only limited, isolated security fixes for the core application until May 31, 2028. Version 2.4.7 will receive standard support through May 31, 2027, and extended support through May 31, 2028. See Adobe's [Lifecycle Policy](/help/release/lifecycle-policy.md). | June 1, 2028 |
+| Version 2.4.4 or 2.4.5 | Upgrade to Adobe Commerce on Cloud version 2.4.9 (or the latest version) or migrate to [!DNL Adobe Commerce as a Cloud Service].<br>Reason: Versions 2.4.4 and 2.4.5 will receive only limited isolated security patches for the core application until May 31, 2027. This does not include quality fixes, compatibility support for application dependencies (for example, PHP), or platform dependency updates. See Adobe's [Lifecycle Policy](/help/release/lifecycle-policy.md). | June 1, 2027 |
+| Version 2.4.6 or 2.4.7 | Upgrade to Adobe Commerce on Cloud version 2.4.9 (or the latest version) or migrate to [!DNL Adobe Commerce as a Cloud Service].<br>Reason: Version 2.4.6 will receive extended support through August 31, 2027, and will receive security-only -p patches for the core application until May 31, 2028. Version 2.4.7 will receive standard support through May 31, 2027, and extended support through May 31, 2028. See Adobe's [Lifecycle Policy](/help/release/lifecycle-policy.md). | June 1, 2028 |
 | Version 2.4.8 or 2.4.9 | No Adobe Commerce on Cloud version upgrade action is needed. The third-party software dependency deadlines in Action 1 still apply.<br>Reason: No deadline has been set. | Not Applicable |
 
 #### Step 2: Determine the upgrade or migration path
