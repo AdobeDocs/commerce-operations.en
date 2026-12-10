@@ -42,9 +42,9 @@ A bare `/upgrade-hop` never rolls one phase into the next, and `/upgrade-hop-exe
 1. **Repeat if needed.** The toolkit always attempts a direct upgrade to your target first. If you confirm an intermediate version, the next `/upgrade-hop` starts a new round at Assess for your original target.
 1. **Deploy.** After every planned hop is complete and deferred items are resolved or signed off, run `/upgrade-hop-execute` again. Its Deploy phase checks readiness and produces a runbook. A human approves and performs the deployment.
 
->[!WARNING]
+>[!NOTE]
 >
->Back up the database and `app/etc/env.php`, including the encryption key, before each hop. Keep backups outside public reports and source control. Production deployment, infrastructure changes, and encryption-key operations remain human-controlled.
+>Back up your local database and the `app/etc/env.php` file, including the encryption key, before each hop. Keep backups outside public reports and source control. Production deployment, infrastructure changes, and encryption-key operations remain human-controlled.
 
 ## What the assessment covers
 
@@ -112,25 +112,32 @@ If you are not sure of the target, ask for a recommendation: "I want to upgrade 
 
 ### The journey in plain language
 
-| Step | You say | What happens | Your part |
+Follow the phases in order. Each prompt is an example. Use your own wording and replace `2.4.9` with your target version.
+
+| Phase | Example prompt | What the toolkit does | What you do |
 | --- | --- | --- | --- |
-| 1. Assess | "Assess upgrading to 2.4.9." | `/upgrade-hop` produces a read-only compatibility, services, third-party, and patch assessment as an HTML report. | Confirm your edition and target if you did not give them. |
-| 2. Review | "Which third-party modules and patches will cause problems?" | The agent answers from the assessment report. Nothing runs. | Read the answer. |
-| 3. Plan | "The assessment looks right. Build the task list." | `/upgrade-hop` derives an ordered task list from the assessment. | None. |
-| 4. Analyze | "Continue with the upgrade." | `/upgrade-hop` runs the next read-only phase (UCT findings), then stops. | None. |
-| 5. Status | "Where do things stand, and what should I do next?" | `/upgrade-help` shows read-only status and the exact next step. | None. |
-| 6. Execute | "The analysis looks good. Start the next task." | `/upgrade-hop-execute` runs the pre-execution gates, then one task at a time. | Confirm the backup and approve each exact change. |
-| 7. Resume | "Continue with the next task." | `/upgrade-hop-execute` runs the next runnable task. | Approvals as in step 6. |
-| 8. Deploy | "Everything is fixed. Prepare the deployment runbook." | `/upgrade-hop-execute` runs readiness checks and writes a runbook. It deploys nothing. | Run the runbook yourself. |
+| Assess | `Assess upgrading to 2.4.9.` | `/upgrade-hop` creates a read-only HTML assessment of compatibility, services, third-party modules, and patches. | Confirm your edition and target version if the agent asks. |
+| Plan | `The assessment looks right. Build the task list.` | `/upgrade-hop` creates an ordered task list from the assessment. It authorizes nothing. | Review the list. |
+| Analyze | `Continue with the upgrade.` | `/upgrade-hop` runs the UCT analysis, then stops. | Review the findings. |
+| Execute | `The analysis looks good. Start the next task.` | `/upgrade-hop-execute` runs the pre-execution checks, then one task at a time. | Confirm your backup and approve each exact change. |
+| Resume | `Continue with the next task.` | `/upgrade-hop-execute` runs the next runnable task. | Approve each exact change. |
+| Deploy | `Everything is fixed. Prepare the deployment runbook.` | `/upgrade-hop-execute` runs readiness checks and writes a runbook. It deploys nothing. | Run the runbook yourself. |
+
+At any point, you can ask for status or answers without changing anything:
+
+| Example prompt | What happens |
+| --- | --- |
+| `Where do things stand, and what should I do next?` | `/upgrade-help` shows read-only status and the exact next step. |
+| `Which third-party modules and patches will cause problems?` | The agent answers from the assessment report. Nothing runs. |
 
 ### Other things you can ask
 
-| You say | What it starts |
+| Example prompt | What it starts |
 | --- | --- |
-| "Upgrade straight to 2.4.9. Tell me if that is not possible." | The direct path. The agent asks once, with evidence, only if the path is blocked or the target is unpublished. |
-| "Our MariaDB is too old. What is the smallest upgrade that gets us to 10.6 or later?" | `/upgrade-hop --require mariadb=10.6` |
-| "How do I approve a sensitive change?" | `/upgrade-help approvals` |
-| "How do I set up UCT?" | `/upgrade-help uct` |
+| `Upgrade straight to 2.4.9. Tell me if that is not possible.` | The direct path. The agent asks once, with evidence, only if the path is blocked or the target is unpublished. |
+| `Our MariaDB is too old. What is the smallest upgrade that gets us to 10.6 or later?` | `/upgrade-hop --require mariadb=10.6` |
+| `How do I approve a sensitive change?` | `/upgrade-help approvals` |
+| `How do I set up UCT?` | `/upgrade-help uct` |
 
 ### When the agent stops to ask
 

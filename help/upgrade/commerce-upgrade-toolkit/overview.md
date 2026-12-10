@@ -18,9 +18,9 @@ The Commerce Upgrade Toolkit provides AI-guided, developer-approved workflows fo
 
 The toolkit works with an existing local or development Commerce checkout. It supports version upgrades, not extension development for Adobe Commerce as a Cloud Service (SaaS).
 
->[!IMPORTANT]
+>[!NOTE]
 >
->Use the toolkit in a local or development environment without production access or credentials. AI-generated plans, reports, and successful scans are not proof of compatibility or production readiness. Review and approve the environment, upgrade plan, and exact changes before execution.
+>Before you start an upgrade, back up your local database and the `app/etc/env.php` file. Use the toolkit in a local or development environment without production access or credentials. AI-generated plans, reports, and successful scans are not proof of compatibility or production readiness. Review and approve the environment, upgrade plan, and exact changes before execution.
 
 ## Who is this guide for?
 

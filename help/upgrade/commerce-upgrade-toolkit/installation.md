@@ -22,13 +22,14 @@ Set up the Commerce Upgrade Toolkit to assess, plan, and perform Adobe Commerce 
 | --- | --- |
 | Development environment | Node.js 22 or later and npm, installed on your host (macOS, Linux, or Windows through WSL) or inside the project's Linux development container. Native Windows setup is not supported. |
 | Commerce project | An existing local or development checkout with `composer.json` and `bin/magento`, writable by the normal development user. For host setup, the project path and its parent directories must not contain symbolic links. |
+| Backups | A backup of your local database and `app/etc/env.php`, including the encryption key, taken before you start each upgrade hop. Store the backups outside the project repository. |
 | Coding agent | GitHub Copilot or Claude Code, installed and authenticated. |
 | Documentation research | Python 3 with a trusted CA store and curl, available where the coding agent runs research. |
 | Compatibility assessment | Working UCT, successful required scans, and supported normalization. UCT is not required for installation. If UCT is missing, the agent can install a standalone copy into the project after you approve the exact commands. |
 
->[!WARNING]
+>[!NOTE]
 >
->Use a development environment without production access or credentials. Do not run setup as root or use `sudo` to install the toolkit.
+>Use a development environment without production access or credentials. Do not run setup as root or use `sudo` to install the toolkit. Before you start an upgrade, back up your local database and the `app/etc/env.php` file.
 
 ## Choose where to run setup
 
@@ -344,7 +345,7 @@ You can also describe what you want in plain language, for example: "Assess upgr
 - `bin/magento --version`
 - `php -v`
 
->[!WARNING]
+>[!NOTE]
 >
 >Do not approve commands broadly or turn on an allow-all option. Keep approval limited to exact, read-only commands.
 
