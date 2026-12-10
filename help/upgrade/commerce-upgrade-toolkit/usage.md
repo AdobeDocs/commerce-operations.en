@@ -1,6 +1,6 @@
 ---
 title: Use the Commerce Upgrade Toolkit
-description: Plan upgrade hops, assess compatibility, review reports, execute approved changes, and prepare a deployment runbook with the Commerce Upgrade Toolkit.
+description: Assess compatibility, plan and analyze upgrade hops, execute approved changes, and prepare a deployment runbook with the Commerce Upgrade Toolkit.
 feature: Upgrade
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -16,37 +16,50 @@ level_v2:
 
 After [installation](installation.md), open the Commerce checkout in your coding agent. Run the slash commands in **agent chat**, not in a terminal. The current coding-agent session coordinates the workflow; selecting a custom agent is not required.
 
-Start with `/upgrade-hop` without a version. Review and approve each hop separately rather than treating all commands as a script to run without review.
+The toolkit provides three commands. `/upgrade-hop` runs the read-only phases (Assess, Plan, and Analyze), `/upgrade-hop-execute` applies approved changes and prepares deployment, and `/upgrade-help` reports where you are. Start with `/upgrade-hop`. Review and approve each hop separately rather than treating the commands as a script to run without review.
 
 ## Command reference
 
-Replace `<version>` with the next reviewed target release. Do not enter the angle brackets or placeholder literally.
+Replace `<version>` with the target release you have reviewed. Do not enter the angle brackets or placeholder literally. Square brackets mark optional arguments.
 
 | Command | Purpose |
 | --- | --- |
-| `/upgrade-hop` | Discover the environment and propose a multi-hop roadmap. No UCT scan is required. |
-| `/upgrade-assess <version>` | Produce an optional, read-only HTML and Markdown compatibility assessment using baseline and target UCT scans. |
-| `/upgrade-hop <version>` | Analyze compatibility and blockers for the next approved hop. |
-| `/upgrade-hop-execute <version>` | Apply separately approved changes for one hop, with validation and safety gates. |
-| `/upgrade-deploy-prep` | Check deployment readiness and produce a human-operated runbook. Does not deploy. |
+| `/upgrade-hop [version] [--require component=minimum]` | Runs one read-only phase per run: **Assess**, then **Plan**, then **Analyze**. A bare run starts the next phase and stops. It asks for your edition and target, or recommends a version. Use `--require mariadb=10.6` to find the lowest release that meets a service requirement. |
+| `/upgrade-hop-execute [version]` | Applies separately approved changes for one hop, with validation and safety gates. Use `--task=ID` to select a task or `--chunk=N` to resume at a chunk. After every hop is complete, its **Deploy** phase produces readiness checks and a human-operated runbook. It does not deploy. |
+| `/upgrade-help [topic]` | Read-only guide. Shows where your upgrade stands, the exact next command, and answers how-to questions, such as `/upgrade-help approvals` or `/upgrade-help uct`. |
+
+A bare `/upgrade-hop` never rolls one phase into the next, and `/upgrade-hop-execute` never starts changing code without your confirmation. If you are not sure what to run, use `/upgrade-help`.
 
 ## Upgrade workflow
 
-![Commerce Upgrade Toolkit workflow: plan, review the next target, analyze UCT evidence, approve exact changes, execute and validate one hop, then repeat or prepare human-operated deployment.](../../assets/upgrade-guide/commerce-upgrade-toolkit-workflow.svg)
+![Commerce Upgrade Toolkit workflow: assess compatibility, plan an ordered task list, analyze UCT evidence, approve exact changes, execute and validate one hop, repeat if an intermediate hop was needed, then prepare a human-operated deployment runbook.](../../assets/upgrade-guide/commerce-upgrade-toolkit-workflow.svg)
 
-1. **Plan the roadmap.** Run `/upgrade-hop`. Confirm the local or development project and environment. Review the detected current version, proposed target, intermediate hops, and planning risks.
-1. **Select the next hop.** Use the next target from the approved roadmap. Resolve unclear targets or environments before analysis.
-1. **Analyze compatibility.** Run `/upgrade-hop <version>` and approve the scan scope. The workflow verifies UCT, captures the approved scan, and normalizes supported evidence before generating findings.
-1. **Review the pre-hop report.** Resolve missing evidence, quarantine findings, and other execution blockers. Approve the exact changes separately; a roadmap or report does not authorize fixes.
-1. **Execute and validate.** Run `/upgrade-hop-execute <version>`. Review backup and environment prerequisites, approve the proposed changes, and validate each chunk and the completed hop.
-1. **Repeat for the next hop.** A hop is complete only after its validation passes. Analyze the next planned target before executing it.
-1. **Prepare deployment.** Run `/upgrade-deploy-prep` after every planned hop is complete and deferred items are resolved or signed off. Readiness checks must pass before a runbook is produced. A human approves and performs deployment.
+1. **Assess.** Run `/upgrade-hop`. Confirm the local or development project and environment, your edition, and the target version. The toolkit produces a read-only HTML compatibility assessment that rates each area **High**, **Medium**, or **Small** complexity. The assessment does not include effort estimates.
+1. **Plan.** Run `/upgrade-hop` again. The toolkit turns the assessment into an ordered task list and writes the upgrade state. Planning authorizes nothing.
+1. **Analyze.** Run `/upgrade-hop` again. The toolkit gathers [Upgrade Compatibility Tool (UCT)](../upgrade-compatibility-tool/overview.md) findings and produces a pre-hop report. It reuses the assessment scan when the evidence still matches.
+1. **Review and approve.** Resolve missing evidence, quarantined findings, and other blockers. Approve the exact changes separately; a report or task list does not authorize fixes.
+1. **Execute and validate.** Run `/upgrade-hop-execute`. Confirm backups, approve each exact change, and validate each chunk and the completed hop. Tasks run in dependency order, and a task never skips an unfinished dependency.
+1. **Repeat if needed.** The toolkit always attempts a direct upgrade to your target first. If you confirm an intermediate version, the next `/upgrade-hop` starts a new round at Assess for your original target.
+1. **Deploy.** After every planned hop is complete and deferred items are resolved or signed off, run `/upgrade-hop-execute` again. Its Deploy phase checks readiness and produces a runbook. A human approves and performs the deployment.
 
 >[!WARNING]
 >
 >Back up the database and `app/etc/env.php`, including the encryption key, before each hop. Keep backups outside public reports and source control. Production deployment, infrastructure changes, and encryption-key operations remain human-controlled.
 
-## Example: plan and analyze an upgrade
+## What the assessment covers
+
+The Assess phase is read-only. It evaluates:
+
+- **Adobe Commerce core and platform.** The installed version is read from the project's lockfile. The toolkit recommends a target but never selects one without you.
+- **Services and PHP.** Required service versions and the PHP version for the target release.
+- **Third-party extensions.** Each extension is resolved with Composer against the target PHP platform. The report shows three separate columns: **Composer resolution**, **Adobe Commerce (UCT) compatibility**, and **PHP (PHPStan) compatibility**.
+- **Patches and customizations.** Patches are checked against a throwaway target-version tree.
+
+The assessment runs one UCT scan with `--ignore-current-version-compatibility-issues`. If the installed UCT does not support that option, the toolkit runs a baseline and target scan pair instead.
+
+Some assessment steps write only to the `var/commerce-upgrade/` directory and stop for your approval of the exact commands. See [approvals you may be asked for](#approvals-you-may-be-asked-for).
+
+## Example: assess, plan, analyze, and execute
 
 In agent chat, begin with:
 
@@ -54,35 +67,101 @@ In agent chat, begin with:
 /upgrade-hop
 ```
 
-Review the resulting roadmap. Suppose the reviewed roadmap identifies `2.4.8` as the next target. Analyze that hop with:
+Answer the prompts for your edition and target, and review the assessment report. Suppose you choose `2.4.8` as the target. Run `/upgrade-hop` again to build the task list, and once more to analyze:
 
 ```text
 /upgrade-hop 2.4.8
 ```
 
-The version is illustrative, not a recommendation for every project. Choose the version supported by your actual current version, environment, dependencies, and reviewed roadmap.
+The version is illustrative, not a recommendation for every project. Choose the version supported by your actual current version, environment, dependencies, and reviewed assessment.
 
-Review the pre-hop report and resolve blockers. Only after approving the exact changes, use:
+Review the pre-hop report and resolve blockers. Only after you approve the exact changes, run:
 
 ```text
 /upgrade-hop-execute 2.4.8
 ```
 
-If validation fails, keep the hop incomplete, resolve the failure, and resume through the execution gates. Do not skip ahead to the next hop.
+The version is optional on later runs. If validation fails, keep the hop incomplete, resolve the failure, and resume through the execution gates. Do not skip ahead.
 
-## Example: request a read-only assessment
-
-An assessment is optional and can run before or after planning. It does not replace hop analysis or execution approval.
-
-For a reviewed target such as `2.4.8`, run:
+To find the smallest upgrade that meets a service requirement, such as a MariaDB minimum, use:
 
 ```text
-/upgrade-assess 2.4.8
+/upgrade-hop --require mariadb=10.6
 ```
 
-A complete assessment requires successful baseline and target UCT captures and supported normalization. Installation or a successful version probe alone is not sufficient.
+If your release already complies, the toolkit proposes a services-only upgrade. For a compliance deadline, the report warns when the date is overdue or inside the two-business-day Adobe Commerce Cloud service-change notice.
 
-If UCT evidence is unavailable, choose **manual setup or repair**, **continue incomplete**, or **stop**. An incomplete assessment must show **UCT: Not assessed**, the reason, and required follow-up. Unavailable counts remain unavailable (`null`), not zero. Quarantined findings remain human-review blockers.
+## Use natural-language prompts
+
+You can drive the whole upgrade by describing what you want in agent chat. GitHub Copilot selects the matching skill from plain language. In Claude Code, the slash command is the most reliable trigger. Use it if a plain-language request does not start the workflow.
+
+Every approval gate still applies. A plain-language request is **not** an approval. Backups, exact changes, key rotation, and production deployment remain human-confirmed steps. Never include credentials, keys, or tokens in a prompt.
+
+Give the agent the full picture in your first message. Every answer you include is a question the agent does not have to stop and ask:
+
+```text
+Assess upgrading this project to Adobe Commerce 2.4.9.
+It is Adobe Commerce on cloud infrastructure, a local development checkout with no production access.
+Read source only through the toolkit's controlled reader and never open auth.json, .env files,
+env.php, or keys. If something cannot be read that way, mark it not assessed and keep going.
+Run UCT in the project container if it is available. If it is missing, tell me the exact install
+step and I will approve it.
+```
+
+If you are not sure of the target, ask for a recommendation: "I want to upgrade but don't know which version. Recommend one."
+
+### The journey in plain language
+
+| Step | You say | What happens | Your part |
+| --- | --- | --- | --- |
+| 1. Assess | "Assess upgrading to 2.4.9." | `/upgrade-hop` produces a read-only compatibility, services, third-party, and patch assessment as an HTML report. | Confirm your edition and target if you did not give them. |
+| 2. Review | "Which third-party modules and patches will cause problems?" | The agent answers from the assessment report. Nothing runs. | Read the answer. |
+| 3. Plan | "The assessment looks right. Build the task list." | `/upgrade-hop` derives an ordered task list from the assessment. | None. |
+| 4. Analyze | "Continue with the upgrade." | `/upgrade-hop` runs the next read-only phase (UCT findings), then stops. | None. |
+| 5. Status | "Where do things stand, and what should I do next?" | `/upgrade-help` shows read-only status and the exact next step. | None. |
+| 6. Execute | "The analysis looks good. Start the next task." | `/upgrade-hop-execute` runs the pre-execution gates, then one task at a time. | Confirm the backup and approve each exact change. |
+| 7. Resume | "Continue with the next task." | `/upgrade-hop-execute` runs the next runnable task. | Approvals as in step 6. |
+| 8. Deploy | "Everything is fixed. Prepare the deployment runbook." | `/upgrade-hop-execute` runs readiness checks and writes a runbook. It deploys nothing. | Run the runbook yourself. |
+
+### Other things you can ask
+
+| You say | What it starts |
+| --- | --- |
+| "Upgrade straight to 2.4.9. Tell me if that is not possible." | The direct path. The agent asks once, with evidence, only if the path is blocked or the target is unpublished. |
+| "Our MariaDB is too old. What is the smallest upgrade that gets us to 10.6 or later?" | `/upgrade-hop --require mariadb=10.6` |
+| "How do I approve a sensitive change?" | `/upgrade-help approvals` |
+| "How do I set up UCT?" | `/upgrade-help uct` |
+
+### When the agent stops to ask
+
+Reply with only the decision. For example, if the agent asks how it may read source files:
+
+```text
+Use the controlled reader for reviewed source paths, no secrets. Mark anything unreadable as not
+assessed and continue.
+```
+
+Stating that the project is a local instance tells the agent there is no production access, but it does not replace verified read exclusions, so the toolkit can still ask. A step that cannot be completed appears in the report as **Not assessed**, **Unknown**, or **Blocked**. It is never reported as passed.
+
+## Approvals you may be asked for
+
+The toolkit stops for approval before sensitive steps. You approve the exact command or change each time.
+
+| Stop | Why | If you decline |
+| --- | --- | --- |
+| Run notice for a local or development instance | Names the instance, the version pair, and the routine commands the run will use. The notice is displayed, not a question. | Not applicable. If the toolkit detects a production signal, it withdraws the notice and stops. |
+| Install UCT (only when it is missing) | Installs a standalone copy in `var/commerce-upgrade/uct-standalone`. The agent checks the installation afterward. | Pause, or continue incomplete with UCT shown as **Not assessed**. |
+| Patch dry-run tree | Runs two Composer commands that build a throwaway target-version tree. | Patch rows stay **Not assessed**. |
+| Third-party resolution | Runs Composer resolution against the target PHP platform. | Third-party Composer columns stay **Not assessed**. |
+| PHP compatibility tool | Installs PHPStan only in `var/commerce-upgrade/tools/phpstan/`. Project Composer files are unchanged. | PHP compatibility stays **Not assessed**. |
+| Exact changes | Each proposed change is approved individually. | The change is not applied. |
+| Sensitive changes | Security-sensitive code requires a typed approval. See the following paragraph. | The change is blocked. |
+
+Install UCT once before your first run and that stop disappears on later runs.
+
+For a sensitive change, run the approval command in your own terminal, as shown in the prompt, and type the full phrase `APPROVE` followed by the 12-character code it displays, for example `APPROVE 3fa9c0b17d2e`. Typing only `APPROVE` is rejected. Run `/upgrade-help approvals` for the exact steps.
+
+The toolkit reads source through a controlled reader. It does not open `auth.json`, `.env` files, `env.php`, or keys. Record backup references as a path outside the repository, or as a URI, `vault:` ID, or `ticket:` ID. Never include credentials.
 
 ## Planning without live discovery
 
@@ -90,34 +169,41 @@ If the local or development environment, source access, or discovery scope is no
 
 The provisional response separates known facts from proposals and lists unknowns, blocked actions, missing evidence or approvals, and next steps. It uses supplied non-secret facts and permitted public documentation. It does not inspect an unreviewed checkout, run project commands, or write project state and reports without the required approvals. Missing version evidence produces an unversioned checklist, not invented upgrade hops.
 
-To continue with live discovery, confirm that the exact local or development instance has no production credentials or access, and approve the displayed routine command and metadata scope. Review the resulting roadmap before hop analysis. Previously supplied facts are evidence, not consent to execute commands.
+To continue with live discovery, confirm that the exact local or development instance has no production credentials or access, and approve the displayed routine command and metadata scope. Review the resulting assessment before planning. Previously supplied facts are evidence, not consent to execute commands.
 
 ## Reports and how to use them
 
 | Stage | Output | Review focus |
 | --- | --- | --- |
-| Planning | Upgrade state and multi-hop roadmap with approved discovery and write scope; otherwise a provisional in-chat roadmap or checklist | Proposed sequence, environment assumptions, and planning risks. Not a compatibility assessment or execution approval. |
-| Optional assessment | Read-only HTML and Markdown assessment | Baseline and target evidence, compatibility findings, limitations, and required client input. Not execution approval. |
-| Hop analysis | Pre-hop report | Findings, proposed work, decisions, risks, and blockers for one target. |
-| Hop execution | Post-hop report and updated progress | Applied changes, validation results, and remaining work. Completion requires passing validation. |
-| Deployment preparation | Readiness verdict and deployment runbook | Readiness blockers and human-operated deployment instructions. |
+| Assess | Read-only HTML compatibility assessment, saved as `upgrade-assessment-{date}.html` in `.claude/reports/` or `.github/reports/` | Compatibility findings, complexity ratings, third-party and patch status, services, limitations, and required client input. Not execution approval. |
+| Plan | Upgrade state (`upgrade-state.md` in `.claude/context/` or `.github/context/`) and an upgrade roadmap, `output/upgrade-roadmap-{date}.html` | Task order, environment assumptions, and risks. Not execution approval. |
+| Analyze | Pre-hop report | Findings, proposed work, decisions, risks, and blockers for one target. |
+| Execute | Post-hop report and updated progress | Applied changes, validation results, and remaining work. Completion requires passing validation. |
+| Deploy | Readiness verdict and deployment runbook | Readiness blockers and human-operated deployment instructions. |
 
-Reports are self-contained local files in your Commerce project. The current agent session runs approved scans and normalization; the documentation agent composes reports. Assessment PDF or DOCX conversion is human-operated.
+Reports are self-contained local files in your Commerce project. The current agent session runs approved scans and normalization; the documentation agent composes reports. The assessment is HTML only.
 
-Report generation does not clear scan, quarantine, validation, or deployment-approval gates. Do not reuse stale reports after a failed capture or publication.
+The toolkit also records an audit log at `.commerce-upgrade/audit-log.jsonl`. It contains paths and hashes, never source code. Temporary working files are stored in `var/commerce-upgrade/`.
+
+Report generation does not clear scan, quarantine, validation, or deployment-approval gates. Do not reuse stale reports after a failed capture or publication. Do not edit `upgrade-state.md` by hand.
+
+## Resume an interrupted upgrade
+
+Run `/upgrade-help` first. It shows the current phase and the exact next command. Then run `/upgrade-hop-execute <version>` to continue from the progress table. Use `--chunk=N` to resume at a specific chunk or `--task=ID` to select a task. The toolkit does not let you skip an unfinished dependency.
 
 ## Prepare deployment
 
-After completing and validating all approved hops, run:
+After you complete and validate all approved hops, run:
 
 ```text
-/upgrade-deploy-prep
+/upgrade-hop-execute
 ```
 
-Review readiness blockers and resolve them before proceeding. The resulting runbook supports human-operated deployment; this command does not deploy the application.
+The Deploy phase checks deployment readiness. Review readiness blockers and resolve them before proceeding. The resulting runbook supports human-operated deployment; this command does not deploy the application.
 
 ## Further guidance
 
 - [Known limitations and considerations](limitations.md)
 - [Troubleshooting](troubleshooting.md)
+- [Upgrade runbook](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/upgrade-runbook.md)
 - [Detailed toolkit workflow and evidence-gate diagrams](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/upgrade-workflow.md)

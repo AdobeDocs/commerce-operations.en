@@ -14,7 +14,7 @@ level_v2:
 ---
 # Installation and setup
 
-Set up the Commerce Upgrade Toolkit to plan, assess, and perform Adobe Commerce upgrades with GitHub Copilot or Claude Code. Choose your host terminal or an existing Linux development container to install the toolkit and configure the Commerce project your coding agent uses.
+Set up the Commerce Upgrade Toolkit to assess, plan, and perform Adobe Commerce upgrades with GitHub Copilot or Claude Code. Choose your host terminal or an existing Linux development container to install the toolkit and configure the Commerce project your coding agent uses.
 
 ## Prerequisites
 
@@ -24,7 +24,7 @@ Set up the Commerce Upgrade Toolkit to plan, assess, and perform Adobe Commerce 
 | Commerce project | An existing local or development checkout with `composer.json` and `bin/magento`, writable by the normal development user. For host setup, the project path and its parent directories must not contain symbolic links. |
 | Coding agent | GitHub Copilot or Claude Code, installed and authenticated. |
 | Documentation research | Python 3 with a trusted CA store and curl, available where the coding agent runs research. |
-| Compatibility assessment | Working UCT, successful required scans, and supported normalization. UCT is not required for installation or planning-only roadmaps. |
+| Compatibility assessment | Working UCT, successful required scans, and supported normalization. UCT is not required for installation. If UCT is missing, the agent can install a standalone copy into the project after you approve the exact commands. |
 
 >[!WARNING]
 >
@@ -187,14 +187,14 @@ The CLI and plugin are installed in the container user's home, separately from C
 
 ## What setup does
 
-For either option, setup downloads the toolkit from npm, installs the selected workflows, and verifies their installed version and managed-file integrity. It does not install UCT or change your project's npm dependencies or lock file.
+For either option, setup downloads the toolkit from npm, installs the selected workflows, and verifies their installed version and managed-file integrity. It also copies the `upgrade-workflow.md` and `upgrade-runbook.md` guides into the project's `docs/` folder. It does not install UCT or change your project's npm dependencies or lock file.
 
 The toolkit plugin is the only plugin required. Do not substitute `aio commerce extensibility tools-setup`, which configures different tooling for Commerce extensibility.
 
 | Agent | Installed files | Version marker |
 | --- | --- | --- |
-| GitHub Copilot | `.github/` instructions, agents, skills, and helpers | `.github/context/.ccua-version` |
-| Claude Code | `.claude/` workflows and helpers, plus `CLAUDE.md` | `.claude/context/.ccua-version` |
+| GitHub Copilot | `.github/` instructions, agents, skills, and helpers | `.github/context/.commerce-upgrade-version` |
+| Claude Code | `.claude/` workflows and helpers, plus `CLAUDE.md` | `.claude/context/.commerce-upgrade-version` |
 
 Continue only after setup reports completion. A downloaded package or version marker alone does not prove that setup succeeded. Resolve reported errors before starting a workflow.
 
@@ -217,17 +217,16 @@ Enter 1 or 2 (or a name) [1]: 2
 Downloading @adobe/commerce-upgrade-toolkit@latest from npm...
 
 added 45 packages in 1s
-Downloaded toolkit v1.0.9 for GitHub Copilot
+Downloaded toolkit v1.0.15 for GitHub Copilot
 Installing toolkit in /path/to/commerce/project...
-CodeGraph disabled; use direct project read/search. Review preserved root rules and global registrations manually (docs/security-migration.md).
 
 ✅ Adobe Commerce Upgrade Toolkit (GitHub Copilot) setup complete
 
    Project:  /path/to/commerce/project
 
    Copied assets:
-     - .github/ccua-legal/LICENSE
-     - .github/ccua-legal/COPYRIGHT
+     - .github/commerce-upgrade-legal/LICENSE
+     - .github/commerce-upgrade-legal/COPYRIGHT
      - .github/agents/
      - .github/skills/
      - .github/instructions/
@@ -237,21 +236,19 @@ CodeGraph disabled; use direct project read/search. Review preserved root rules 
      - .github/copilot-settings-notes.md
      - .github/copilot-instructions.md
      - docs/upgrade-workflow.md
+     - docs/upgrade-runbook.md
      - .gitignore (updated)
 
    Next steps:
      1. Open the project in VS Code with GitHub Copilot Chat enabled.
-     2. Run the upgrade-hop skill to detect your environment and generate a hop roadmap.
-     3. Run upgrade-hop <version> to scan and analyse the first hop.
-     4. Run upgrade-hop-execute <version> to implement fixes for that hop.
-     5. Run upgrade-deploy-prep once all hops are complete.
-     6. Optional: run upgrade-assess <version> for a read-only upgrade assessment report.
-     7. See docs/upgrade-workflow.md for the full upgrade workflow diagram.
-     8. See .github/copilot-settings-notes.md for the Bash-permissions/hooks gaps Copilot cannot mechanically enforce.
+     2. Run the upgrade-hop skill. It assesses your upgrade first (read-only), then plans, then analyses; run it again for each next phase.
+     3. Run upgrade-hop-execute to implement fixes for the analysed hop; once all hops are complete it prepares the deploy runbook.
+     4. Not sure what to do next? Run the upgrade-help skill anytime; see docs/upgrade-runbook.md and docs/upgrade-workflow.md.
+     5. See .github/copilot-settings-notes.md for the Bash-permissions/hooks gaps Copilot cannot mechanically enforce.
    Security boundaries/repair: docs/security-migration.md (review before upgrades)
-✅ Agent instruction files match toolkit v1.0.9 (github-copilot)
+✅ Agent instruction files match toolkit v1.0.15 (github-copilot)
 
-Commerce Upgrade Tools setup complete (v1.0.9)!
+Commerce Upgrade Tools setup complete (v1.0.15)!
 Project: /path/to/commerce/project
 Agent: GitHub Copilot
 Restart your coding agent, then run /upgrade-hop to begin.
@@ -274,9 +271,8 @@ Enter 1 or 2 (or a name) [1]: 1
 Downloading @adobe/commerce-upgrade-toolkit@latest from npm...
 
 added 45 packages in 3s
-Downloaded toolkit v1.0.9 for Claude Code
+Downloaded toolkit v1.0.15 for Claude Code
 Installing toolkit in /path/to/commerce/project...
-CodeGraph disabled; use direct project read/search. Review preserved root rules and global registrations manually (docs/security-migration.md).
   ℹ️  CLAUDE.md already exists — skipped (keeping existing).
 
 ✅ Adobe Commerce Upgrade Toolkit (Claude Code) setup complete
@@ -284,32 +280,31 @@ CodeGraph disabled; use direct project read/search. Review preserved root rules 
    Project:  /path/to/commerce/project
 
    Copied assets:
-     - .claude/ccua-legal/LICENSE
-     - .claude/ccua-legal/COPYRIGHT
+     - .claude/commerce-upgrade-legal/LICENSE
+     - .claude/commerce-upgrade-legal/COPYRIGHT
      - .claude/commands/
      - .claude/agents/
      - .claude/skills/
      - .claude/guardrails/
-     - .claude/prompts/
      - .claude/hooks/
      - .claude/scripts/
      - .claude/context/
      - .claude/settings.json
+     - .claude/settings.json
+     - CLAUDE.md
      - docs/upgrade-workflow.md
+     - docs/upgrade-runbook.md
      - .gitignore (updated)
 
    Next steps:
      1. Open the project in your terminal and run: claude
-     2. Type /upgrade-hop to detect your environment and generate a hop roadmap.
-     3. Type /upgrade-hop <version> to scan and analyse the first hop.
-     4. Type /upgrade-hop-execute <version> to implement fixes for that hop.
-     5. Type /upgrade-deploy-prep once all hops are complete.
-     6. Optional: type /upgrade-assess <version> for a read-only upgrade assessment report.
-     7. See docs/upgrade-workflow.md for the full upgrade workflow diagram.
+     2. Type /upgrade-hop. It assesses your upgrade first (read-only), then plans, then analyses; run it again for each next phase.
+     3. Type /upgrade-hop-execute to implement fixes for the analysed hop; once all hops are complete it prepares the deploy runbook.
+     4. Not sure what to do next? Type /upgrade-help anytime; see docs/upgrade-runbook.md and docs/upgrade-workflow.md.
    Security boundaries/repair: docs/security-migration.md (review before upgrades)
-✅ Agent instruction files match toolkit v1.0.9 (claude-code)
+✅ Agent instruction files match toolkit v1.0.15 (claude-code)
 
-Commerce Upgrade Tools setup complete (v1.0.9)!
+Commerce Upgrade Tools setup complete (v1.0.15)!
 Project: /path/to/commerce/project
 Agent: Claude Code
 Restart your coding agent, then run /upgrade-hop to begin.
@@ -337,7 +332,21 @@ In **agent chat, not the terminal**, run:
 /upgrade-hop
 ```
 
-This creates a planning-only roadmap. Continue with [usage and upgrade workflow](usage.md) after reviewing the plan.
+The first run starts the Assess phase, a read-only compatibility assessment. The agent asks for your edition and target version, or recommends a target. Run `/upgrade-hop` again for each next phase. Continue with [usage and upgrade workflow](usage.md) for the full workflow, or run `/upgrade-help` at any time to see the next step.
+
+You can also describe what you want in plain language, for example: "Assess upgrading this project to Adobe Commerce 2.4.9." See [natural-language prompts](usage.md#use-natural-language-prompts).
+
+## Reduce editor approval prompts (optional)
+
+`/upgrade-hop` asks only for your edition and target. Any remaining "Allow" prompts come from your editor, not from the toolkit. To reduce them, configure your editor to automatically approve exact, read-only commands. For example, in Visual Studio Code you can add exact-command entries to the `chat.tools.terminal.autoApprove` setting for commands such as the following. Prefix each command with your environment's wrapper, such as `warden shell -c`, if you use one.
+
+- `node .claude/scripts/assess_tools.mjs next-steps`
+- `bin/magento --version`
+- `php -v`
+
+>[!WARNING]
+>
+>Do not approve commands broadly or turn on an allow-all option. Keep approval limited to exact, read-only commands.
 
 ## Update the toolkit
 

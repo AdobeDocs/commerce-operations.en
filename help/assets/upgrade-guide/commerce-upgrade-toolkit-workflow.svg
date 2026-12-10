@@ -1,43 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="860" viewBox="0 0 960 860" role="img" aria-labelledby="title desc">
   <title id="title">Commerce Upgrade Toolkit workflow</title>
-  <desc id="desc">Plan a roadmap, review the next target, analyze and normalize UCT evidence, resolve blockers and approve exact changes, then execute and validate one hop. Repeat for remaining hops. After all hops pass, prepare a runbook for human-operated deployment. Missing evidence or failed validation blocks progress.</desc>
+  <desc id="desc">Assess compatibility, plan an ordered task list, and analyze UCT evidence with the upgrade-hop command, one read-only phase per run. Review findings and approve exact changes, then execute and validate with the upgrade-hop-execute command. If an intermediate hop was confirmed, start a new round at Assess for the original target. After all hops pass, the Deploy phase of upgrade-hop-execute prepares a runbook for human-operated deployment. Missing evidence or failed validation blocks progress.</desc>
   <defs>
     <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
       <path d="M0 0 L10 5 L0 10 Z" fill="#4b4b4b"/>
     </marker>
   </defs>
-  <rect width="960" height="680" fill="#fff"/>
+  <rect width="960" height="860" fill="#fff"/>
   <g fill="#f5f8fc" stroke="#1473e6" stroke-width="2">
-    <rect x="240" y="20" width="480" height="70" rx="8"/>
-    <rect x="240" y="125" width="480" height="70" rx="8"/>
-    <rect x="240" y="230" width="480" height="80" rx="8"/>
-    <rect x="240" y="345" width="480" height="80" rx="8"/>
-    <rect x="240" y="460" width="480" height="80" rx="8"/>
-    <rect x="240" y="575" width="480" height="80" rx="8"/>
+    <rect x="240" y="20" width="480" height="80" rx="8"/>
+    <rect x="240" y="135" width="480" height="80" rx="8"/>
+    <rect x="240" y="250" width="480" height="80" rx="8"/>
+  </g>
+  <g fill="#fff8f0" stroke="#e68619" stroke-width="2">
+    <rect x="240" y="365" width="480" height="80" rx="8"/>
+  </g>
+  <g fill="#f5f8fc" stroke="#1473e6" stroke-width="2">
+    <rect x="240" y="480" width="480" height="80" rx="8"/>
+    <rect x="240" y="595" width="480" height="80" rx="8"/>
+    <rect x="240" y="710" width="480" height="80" rx="8"/>
   </g>
   <g fill="none" stroke="#4b4b4b" stroke-width="2" marker-end="url(#arrow)">
-    <path d="M480 90 V119"/>
-    <path d="M480 195 V224"/>
-    <path d="M480 310 V339"/>
-    <path d="M480 425 V454"/>
-    <path d="M480 540 V569"/>
-    <path d="M720 500 H850 V160 H726"/>
+    <path d="M480 100 V129"/>
+    <path d="M480 215 V244"/>
+    <path d="M480 330 V359"/>
+    <path d="M480 445 V474"/>
+    <path d="M480 560 V589"/>
+    <path d="M480 675 V704"/>
+    <path d="M720 635 H850 V60 H726"/>
   </g>
   <g font-family="Arial, sans-serif" font-size="18" fill="#222" text-anchor="middle">
-    <text x="480" y="48">Plan the roadmap</text>
-    <text x="480" y="73" font-size="15">/upgrade-hop (planning only; no UCT scan)</text>
-    <text x="480" y="153">Review the roadmap</text>
-    <text x="480" y="178" font-size="15">Confirm the next planned target and environment</text>
-    <text x="480" y="259">Analyze compatibility</text>
-    <text x="480" y="285" font-size="15">Approved UCT capture and supported normalization</text>
-    <text x="480" y="374">Review findings and resolve blockers</text>
-    <text x="480" y="400" font-size="15">Approve exact changes separately</text>
-    <text x="480" y="489">Execute and validate one hop</text>
-    <text x="480" y="515" font-size="15">Failed checks keep the hop incomplete</text>
-    <text x="480" y="604">Prepare deployment after all hops pass</text>
-    <text x="480" y="630" font-size="15">Readiness checks and runbook; human deploys</text>
-    <text x="788" y="335" font-size="15">More hops:</text>
-    <text x="788" y="359" font-size="15">repeat after</text>
-    <text x="788" y="383" font-size="15">validation</text>
+    <text x="480" y="52">1. Assess</text>
+    <text x="480" y="77" font-size="15">/upgrade-hop (read-only HTML assessment; High/Medium/Small)</text>
+    <text x="480" y="167">2. Plan</text>
+    <text x="480" y="192" font-size="15">/upgrade-hop (ordered task list; authorizes nothing)</text>
+    <text x="480" y="282">3. Analyze</text>
+    <text x="480" y="307" font-size="15">/upgrade-hop (UCT findings and pre-hop report)</text>
+    <text x="480" y="397">4. Review findings and approve exact changes</text>
+    <text x="480" y="422" font-size="15">Resolve blockers; approve each change separately</text>
+    <text x="480" y="512">5. Execute and validate</text>
+    <text x="480" y="537" font-size="15">/upgrade-hop-execute (tasks in dependency order)</text>
+    <text x="480" y="627">6. Complete the hop</text>
+    <text x="480" y="652" font-size="15">Failed checks keep the hop incomplete</text>
+    <text x="480" y="742">7. Deploy phase after all hops pass</text>
+    <text x="480" y="767" font-size="15">/upgrade-hop-execute (readiness checks and runbook; human deploys)</text>
+    <text x="788" y="250" font-size="15">Intermediate hop</text>
+    <text x="788" y="274" font-size="15">confirmed: next</text>
+    <text x="788" y="298" font-size="15">round starts at</text>
+    <text x="788" y="322" font-size="15">Assess</text>
   </g>
 </svg>

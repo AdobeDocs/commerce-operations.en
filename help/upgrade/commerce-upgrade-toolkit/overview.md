@@ -14,7 +14,7 @@ level_v2:
 ---
 # Commerce Upgrade Toolkit
 
-The Commerce Upgrade Toolkit provides AI-guided, developer-approved workflows for upgrading Adobe Commerce on cloud infrastructure (PaaS). Use GitHub Copilot or Claude Code to plan upgrade steps, assess compatibility, review proposed changes, and prepare a deployment runbook.
+The Commerce Upgrade Toolkit provides AI-guided, developer-approved workflows for upgrading Adobe Commerce on cloud infrastructure (PaaS). Use GitHub Copilot or Claude Code to assess compatibility, plan upgrade steps, review proposed changes, and prepare a deployment runbook.
 
 The toolkit works with an existing local or development Commerce checkout. It supports version upgrades, not extension development for Adobe Commerce as a Cloud Service (SaaS).
 
@@ -30,26 +30,31 @@ This guide is intended for developers and integrators who maintain Adobe Commerc
 
 | Capability | Description |
 | --- | --- |
-| Upgrade planning | Discover the current environment and propose a roadmap with intermediate upgrade steps, called *hops*. Planning does not require a UCT scan. |
-| Compatibility assessment | Produce a read-only HTML and Markdown assessment from baseline and target Upgrade Compatibility Tool (UCT) evidence. |
-| Hop analysis | Analyze the next approved target, classify compatibility findings, and produce a pre-hop report with risks and blockers. |
-| Approved execution | Apply separately approved changes for one hop, validate the changes, and record the results. |
-| Deployment preparation | Check readiness and produce a human-operated deployment runbook. The toolkit does not deploy. |
+| Compatibility assessment | The first phase of `/upgrade-hop`. Produces a read-only HTML assessment of core, services, PHP, third-party extension, and patch compatibility, with High, Medium, or Small complexity ratings. |
+| Upgrade planning | Turns the assessment into an ordered, dependency-aware task list and an upgrade roadmap. Planning authorizes nothing. |
+| Hop analysis | Gathers Upgrade Compatibility Tool (UCT) findings for the target, classifies them, and produces a pre-hop report with risks and blockers. |
+| Approved execution | Applies separately approved changes one task at a time with `/upgrade-hop-execute`, validates the changes, and records the results. |
+| Deployment preparation | The final phase of `/upgrade-hop-execute`. Checks readiness and produces a human-operated deployment runbook. The toolkit does not deploy. |
+| Status and help | `/upgrade-help` shows where your upgrade stands, the exact next command, and answers how-to questions. It is read-only. |
+| Service-requirement upgrades | `/upgrade-hop --require mariadb=10.6` finds the lowest release that meets a service requirement. |
+| Security gate | Scans AI-generated code changes before they are applied and requires typed human approval for sensitive changes. |
 
 ## How the toolkit relates to UCT
 
-The [Upgrade Compatibility Tool](../upgrade-compatibility-tool/overview.md) analyzes installed modules and core code against a target Commerce version. The Commerce Upgrade Toolkit uses UCT evidence as part of a broader planning, analysis, and validation workflow. It does not replace UCT or install it during toolkit setup.
+The [Upgrade Compatibility Tool](../upgrade-compatibility-tool/overview.md) analyzes installed modules and core code against a target Commerce version. The Commerce Upgrade Toolkit uses UCT evidence as part of a broader assessment, analysis, and validation workflow. It does not replace UCT.
 
-A complete compatibility assessment requires a working UCT executable, successful required scans, and supported normalization of the captured results. A planning-only roadmap is not a compatibility assessment. See [known limitations](limitations.md#compatibility-evidence).
+Toolkit setup does not install UCT. If UCT is missing when the assessment runs, the agent can install a standalone copy into the project's `var/commerce-upgrade/uct-standalone` directory, but only after you approve the exact commands.
+
+A complete compatibility assessment requires a working UCT executable, successful required scans, and supported normalization of the captured results. The task list produced by the Plan phase is not a compatibility assessment. See [known limitations](limitations.md#compatibility-evidence).
 
 ## Get started
 
-1. Review the prerequisites and [install the toolkit](installation.md) inside your Linux development environment.
+1. Review the prerequisites and [install the toolkit](installation.md) from your host terminal (macOS, Linux, or WSL) or inside your Linux development container.
 1. Open the same Commerce checkout in GitHub Copilot or Claude Code.
-1. Run `/upgrade-hop` in agent chat to create a planning-only roadmap.
-1. Review the roadmap before analyzing or executing the next hop.
+1. Run `/upgrade-hop` in agent chat. The first run starts with a read-only compatibility assessment. Run it again for each next phase: Plan, then Analyze.
+1. Review the results before running `/upgrade-hop-execute` to apply approved changes.
 
-See [usage and upgrade workflow](usage.md) for commands, examples, and a workflow diagram.
+See [usage and upgrade workflow](usage.md) for commands, examples, natural-language prompts, and a workflow diagram.
 
 If live discovery is not yet approved or available, `/upgrade-hop` can provide a provisional roadmap in chat from known, non-secret inputs. It does not run project commands or write project state without the required approvals. A provisional roadmap is not authorization to execute an upgrade. See [planning without live discovery](usage.md#planning-without-live-discovery).
 
@@ -58,7 +63,7 @@ If live discovery is not yet approved or available, `/upgrade-hop` can provide a
 | Guide | Description |
 | --- | --- |
 | [Installation and setup](installation.md) | Development environment requirements, CLI installation, agent setup, verification, and updates. |
-| [Usage and upgrade workflow](usage.md) | Planning, optional assessment, hop analysis, approved execution, reports, and deployment preparation. |
+| [Usage and upgrade workflow](usage.md) | Assessment, planning, hop analysis, approved execution, natural-language prompts, approvals, reports, and deployment preparation. |
 | [Troubleshooting](troubleshooting.md) | Installation, environment, UCT evidence, and interrupted-update recovery. |
 | [Known limitations and considerations](limitations.md) | Platform boundaries, incomplete assessments, approvals, data handling, and human-controlled operations. |
 
@@ -66,6 +71,8 @@ If live discovery is not yet approved or available, `/upgrade-hop` can provide a
 
 - [Commerce Upgrade Toolkit repository](https://github.com/adobe/commerce-upgrade-toolkit)
 - [Overview of the Commerce upgrade process](../overview.md)
+- [Upgrade runbook](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/upgrade-runbook.md)
+- [Toolkit setup guide](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [Report a toolkit issue](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
 Do not include customer code, credentials, personal data, or confidential material in public issues. Report suspected vulnerabilities through [Adobe's security reporting channel](https://helpx.adobe.com/security/alertus.html).
