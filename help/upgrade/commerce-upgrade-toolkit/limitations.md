@@ -41,7 +41,7 @@ If UCT was not run, the report shows **UCT: Not attempted** instead of a failure
 
 - Review the environment, assessment, next target, and scan scope before analysis. The toolkit recommends a target but never selects one for you.
 - Approve exact changes separately before execution. Neither a report nor an earlier planning approval grants permission to apply fixes. A plain-language request is not an approval. Sensitive changes require a typed `APPROVE` phrase that you enter yourself.
-- Back up the database and `app/etc/env.php`, including the encryption key, before each hop.
+- Back up your local database and the `app/etc/env.php` file, including the encryption key, before each hop.
 - Core and vendor changes are flagged, not applied as automatic remediation. Frontend analysis produces a review checklist rather than automatic theme edits.
 - Production deployment, infrastructure changes, and encryption-key operations remain human-controlled.
 - Complete and validate one approved hop before analyzing the next. The Deploy phase of `/upgrade-hop-execute` requires completed hops and resolved or signed-off deferred items.
