@@ -54,14 +54,15 @@ Toolkit setup does not install UCT. If UCT is missing when the assessment runs, 
 A complete compatibility assessment requires a working UCT executable, successful required scans, and supported normalization of the captured results. The task list produced by the Plan phase is not a compatibility assessment. See [known limitations](limitations.md#compatibility-evidence).
 
 ## Key terms {#key-terms}
+
 | Term | Definition |
 |---|---|
 | Hop | One upgrade from your current [!DNL Commerce] version to the next version that the toolkit applies. A hop includes assessment, planning, analysis, approval, execution, and validation. |
 | Intermediate version | A version between your current version and your target version. If a direct upgrade is not possible, you can confirm an intermediate version, and the toolkit completes one hop for it first. |
 | Scan results | The output of the [Upgrade Compatibility Tool](../upgrade-compatibility-tool/overview.md) (UCT) that the toolkit reads to assess your project. |
-| Quarantined finding | A scan finding that the toolkit sets aside because it cannot classify it automatically. You must review it before you continue. (confirm) |
-| Chunk | A group of related tasks that the toolkit validates together. Use `--chunk=N` to resume at a specific chunk. (confirm) |
-| Deferred item | A task that you postpone to a later hop or to after deployment. Resolve or approve all deferred items before you deploy. (confirm) |
+| Quarantined finding | A scan finding that the toolkit sets aside because it cannot classify it automatically. You must review it before you continue. |
+| Chunk | A group of related tasks that the toolkit validates together. Use `--chunk=N` to resume at a specific chunk. |
+| Deferred item | A task that you postpone to a later hop or to after deployment. Resolve or approve all deferred items before you deploy. |
 | Deployment runbook | A step-by-step guide that your team follows to deploy the upgraded project. The toolkit creates the runbook but does not deploy your project. |
 
 ## Get started
