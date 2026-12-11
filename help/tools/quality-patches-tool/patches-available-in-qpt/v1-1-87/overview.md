@@ -68,7 +68,7 @@ QPT v1.1.87 includes the following patches:
 1. **ACP2E-5257**: Fixes the issue where adding a product to the cart is slow for customers using shared catalogs, particularly in stores with large product catalogs or many shared catalog assignments.
 1. **ACP2E-5278**: Fixes the issue where exporting large datasets for [!DNL Advanced Reporting] fails.
 1. **ACP2E-5305**: Fixes the issue where a PHP 8.5 deprecation error appears when creating or editing a tax rate.
-1. **ACP2E-5320**: Fixes the issue where a partial customer account update through the API resets customer attributes with default values, even when those attributes aren't included in the request.
+1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: Fixes the issue where a partial customer account update through the API resets customer attributes with default values, even when those attributes aren't included in the request.
 1. **ACP2E-5346**: Fixes the issue where the `updateCustomerV2` GraphQL mutation takes longer to respond as a customer's saved address count increases, even when the update changes only an account field.
 1. **ACP2E-5367**: Fixes the issue where guest visitors matching a customer segment cause unnecessary **[!UICONTROL Full Page Cache]** fragmentation.
 1. **ACP2E-5375**: Fixes the issue where concurrent updates to subscriptions for the same database table can fail with a database deadlock or a *trigger already exists* error.
