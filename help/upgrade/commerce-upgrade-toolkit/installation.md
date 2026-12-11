@@ -18,7 +18,9 @@ level_v2:
 >
 >The Commerce Upgrade Toolkit is currently available in beta. Features, commands, and behavior might change before general availability.
 
-Set up the Commerce Upgrade Toolkit to assess, plan, and perform Adobe Commerce upgrades with GitHub Copilot or Claude Code. Choose your host terminal or an existing Linux development container to install the toolkit and configure the Commerce project your coding agent uses.
+Set up the Commerce Upgrade Toolkit to assess, plan, and perform Adobe Commerce upgrades with GitHub Copilot or Claude Code. Choose your host terminal or an existing Linux development container to install the toolkit plugin and configure the Commerce project your coding agent uses.
+
+The Commerce Upgrade Toolkit uses the [Upgrade Compatibility Tool](../upgrade-compatibility-tool/overview.md) (UCT) to assess your project, then guides you through planning and applying the upgrade.
 
 ## Prerequisites
 
@@ -35,9 +37,22 @@ Set up the Commerce Upgrade Toolkit to assess, plan, and perform Adobe Commerce 
 >
 >Use a development environment without production access or credentials. Do not run setup as root or use `sudo` to install the toolkit. Before you start an upgrade, back up your local database and the `app/etc/env.php` file.
 
+## What setup does
+
+The `aio commerce upgrade tools-setup` command downloads the toolkit from npm, installs the workflows for your selected agent, and verifies their installed version and managed-file integrity. It also copies the `upgrade-workflow.md` and `upgrade-runbook.md` guides into the project's `docs/` folder. It does not install UCT or change your project's npm dependencies or lock file.
+
+The setup command prompts "Which agent toolkit would you like to install into this project?" This means choosing GitHub Copilot or Claude Code for your project. The toolkit plugin (`@adobe/commerce-upgrade-toolkit`) provides the setup command and is the only plugin required. Do not substitute `aio commerce extensibility tools-setup`, which configures different tooling for Commerce extensibility.
+
+| Agent | Installed files | Version marker |
+| --- | --- | --- |
+| GitHub Copilot | `.github/` instructions, agents, skills, and helpers | `.github/context/.commerce-upgrade-version` |
+| Claude Code | `.claude/` workflows and helpers, plus `CLAUDE.md` | `.claude/context/.commerce-upgrade-version` |
+
+Continue only after setup reports completion. A downloaded package or version marker alone does not prove that setup succeeded. Resolve reported errors before starting a workflow.
+
 ## Choose where to run setup
 
-Both options download the toolkit from npm and copy its workflow files into the same Commerce project. Host setup does not require installing Node.js, Adobe I/O CLI, or the toolkit plugin in your Commerce container.
+To set up the toolkit, install Adobe I/O CLI and the toolkit plugin, run setup and choose GitHub Copilot or Claude Code, then open the project in that agent. The agent choice is the same for both options. Both options download the toolkit from npm and copy its workflow files into the same Commerce project. Option A installs Node.js, Adobe I/O CLI, and the toolkit plugin on your host, so you don't need to install them in your Commerce container.
 
 - **Option A: Host terminal** — Use macOS, Linux, or Windows through WSL. Choose this option if you work on macOS or the development container cannot reach the npm registry.
 - **Option B: Linux development container** — Use this option if you prefer to install the CLI and plugin inside the container. The container must have Node.js 22 or later and access to the npm registry.
@@ -89,7 +104,7 @@ Run the following steps in your host terminal. On Windows, use WSL rather than a
    aio commerce upgrade tools-setup
    ```
 
-   Use the project's host path without symbolic links in it or its parent directories. Use `cd -P /path/to/commerce/project` to resolve a linked path before running setup. Choose **GitHub Copilot** or **Claude Code** when prompted.
+   Use the project's host path without symbolic links in it or its parent directories. Use `cd -P /path/to/commerce/project` to resolve a linked path before running setup. Choose **GitHub Copilot** or **Claude Code** when prompted. See [example setup output](#example-setup-output).
 
 If the project's filesystem cannot provide the protected writes required by setup, use a local volume or the toolkit's [temporary Linux container fallback](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#fallback-temporary-linux-container). On macOS, some network or external volumes do not support the required inode-based `/.vol` paths.
 
@@ -186,28 +201,15 @@ If the plugin is already installed, update it with `aio plugins:update`, then ve
    aio commerce upgrade tools-setup --agent "GitHub Copilot"
    ```
 
-   For Claude Code, use `--agent "Claude Code"`.
+   For Claude Code, use `--agent "Claude Code"`. See [example setup output](#example-setup-output).
 
 The CLI and plugin are installed in the container user's home, separately from Commerce source. If that home is not persisted, reinstall the CLI and plugin after the container is recreated.
 
-## What setup does
-
-For either option, setup downloads the toolkit from npm, installs the selected workflows, and verifies their installed version and managed-file integrity. It also copies the `upgrade-workflow.md` and `upgrade-runbook.md` guides into the project's `docs/` folder. It does not install UCT or change your project's npm dependencies or lock file.
-
-The toolkit plugin is the only plugin required. Do not substitute `aio commerce extensibility tools-setup`, which configures different tooling for Commerce extensibility.
-
-| Agent | Installed files | Version marker |
-| --- | --- | --- |
-| GitHub Copilot | `.github/` instructions, agents, skills, and helpers | `.github/context/.commerce-upgrade-version` |
-| Claude Code | `.claude/` workflows and helpers, plus `CLAUDE.md` | `.claude/context/.commerce-upgrade-version` |
-
-Continue only after setup reports completion. A downloaded package or version marker alone does not prove that setup succeeded. Resolve reported errors before starting a workflow.
-
-### Example setup output
+## Example setup output
 
 The following examples show setup output for GitHub Copilot and Claude Code after the plugin is installed. Project paths are placeholders; version numbers, package counts, and timing vary by installation.
 
-#### GitHub Copilot
+### GitHub Copilot
 
 ```shell-session
 aio commerce upgrade tools-setup
@@ -259,7 +261,7 @@ Agent: GitHub Copilot
 Restart your coding agent, then run /upgrade-hop to begin.
 ```
 
-#### Claude Code
+### Claude Code
 
 This example uses a project that already contains `CLAUDE.md`. Setup preserves the existing file.
 
@@ -315,7 +317,7 @@ Agent: Claude Code
 Restart your coding agent, then run /upgrade-hop to begin.
 ```
 
-### Setup options
+## Setup options
 
 | Option | Purpose |
 | --- | --- |

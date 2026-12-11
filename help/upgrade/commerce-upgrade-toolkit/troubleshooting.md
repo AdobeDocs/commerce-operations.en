@@ -14,39 +14,50 @@ level_v2:
 ---
 # Troubleshooting
 
-Resolve the reported error before restarting a workflow. A failed setup, scan, or normalization is not a successful assessment and must not be replaced with stale reports.
+Resolve reported errors before restarting a workflow. A failed setup, scan, or normalization is not a successful assessment and must not be replaced with stale reports.
 
 ## Installation and environment issues
 
-Run environment checks in the same place you run setup, either your host terminal (macOS, Linux, or WSL) or the Linux development shell, and as the same user that performs setup.
+Tools installed on your host computer are not available inside a Docker container, and tools installed for one user are not available to another. Run each check in the same environment, and as the same user, that you used for setup:
+
+If you ran setup in a container, run the checks in that container.
+
+If you ran setup on your host, run the checks in the same host terminal, macOS, Linux, or [!DNL Windows Subsystem for Linux] (WSL).
 
 | Symptom | Recovery |
 | --- | --- |
 | `aio: command not found` inside Docker | Install Adobe I/O CLI for the container's development user and add `$HOME/.local/bin` to `PATH`. Host installation does not install it in the container. |
 | CLI or plugin disappears after recreating the container | Persist the development user's home or install the tools in the development image using the environment's supported configuration. Otherwise, reinstall. |
 | npm reports `EACCES` | Use the user-owned installation prefix described in [installation](installation.md). Ask the environment maintainer to resolve incorrect home or cache ownership. Do not run setup as root. |
-| Node.js is missing or older than 22 | Update the development image, recreate and re-enter the container, then check `node --version` there. Host runtime changes do not update the container. |
-| Setup command is unrecognized, or macOS is reported as unsupported | Install or update `@adobe/commerce-upgrade-toolkit` for the same user, then run `aio commerce upgrade tools-setup --help`. Plugin versions before 1.0.9 refuse macOS hosts, so run `aio plugins:update`. A separate Commerce CLI plugin is not required. |
+| Node.js is missing or older than 22 | Update the development image, recreate and re-enter the container, then run `node --version` in the container. If you use [!DNL Warden], see [Update Node.js in Warden](#update-nodejs-in-warden).<br>Host runtime changes do not update the container. |
+| Setup command is unrecognized | Install or update `@adobe/commerce-upgrade-toolkit` for the same user. Then run `aio commerce upgrade tools-setup --help` to confirm the command is available. You do not need a separate [!DNL Commerce] CLI plugin. |
+| Setup reports that macOS is unsupported | Plugin versions earlier than 1.0.9 do not support macOS hosts. Run `aio plugins:update` to update the plugin, then run the setup command again. |
 | `getaddrinfo ENOTFOUND registry.npmjs.org` or another network error | The environment cannot reach the npm registry. If you are setting up inside a container, run setup from your host terminal instead. |
 | npm download returns `403` or `404` | Check registry and package availability. If your configured package access requires authentication, use the appropriate npm permissions. Never commit credentials. |
-| Setup reports that the project path cannot be used for protected file writes | The path or a parent directory contains a symbolic link, or the filesystem does not support protected writes. Use the real path (for example, `cd -P /path/to/project`), move the project to a local volume, or use the toolkit's [temporary Linux container fallback](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#fallback-temporary-linux-container). Native Windows setup is not supported; use WSL. |
-| `node`, `php`, or a scanner is reported as unavailable, such as `scanner-unavailable` or `php-tokenizer-unavailable` | The tool is not on the `PATH` of the shell that runs the toolkit helpers. Tools installed with Homebrew are in `/opt/homebrew/bin`. Add the directory to `PATH` and rerun. The toolkit reports the searched `PATH` but never runs a copy it finds elsewhere. |
+| Setup reports that the project path cannot be used for protected file writes | The path or a parent directory contains a symbolic link, or the filesystem does not support protected writes. Use the real path (for example, `cd -P /path/to/project`), move the project to a local volume, or use the toolkit's [temporary Linux container fallback](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#fallback-temporary-linux-container). Native Windows setup is not supported. Use WSL. |
+| `node`, `php`, or a scanner is reported as unavailable, such as `scanner-unavailable` or `php-tokenizer-unavailable` | The tool is not on the `PATH` of the shell that runs the toolkit helpers. Tools installed with Homebrew are in  `/opt/homebrew/bin` (Apple Silicon) or  `/usr/local/bin` for Intel Macs. Add the directory to `PATH` and rerun. The toolkit reports the searched `PATH` but never runs a copy it finds elsewhere. |
 | `composer.json` or `bin/magento` is missing | Select the mounted Commerce project root in the development service, not a host path or a database container. |
-| Installed workflows are not visible to the agent | Verify the bind mount or two-way synchronization exposes the same checkout. Wait for synchronization, then restart or reload the agent session. |
+| Installed workflows are not visible to the agent | Verify that the bind mount or two-way synchronization exposes the same checkout. Wait for synchronization, then restart or reload the agent session. |
 
-For Warden, set `NODE_VERSION=22` in the project's `.env` file, run `warden env up -d`, re-enter `warden shell`, and check `node --version` again. See the [toolkit setup guide](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#nodejs-and-user-permissions) for details. For other images, follow the development environment's image-customization instructions.
+## Update Node.js in Warden
+To update Node.js in a [!DNL Warden] environment:
+1. Set `NODE_VERSION=22` in the project `.env` file.
+1. Run `warden env up -d`.
+1. Run `warden shell` to re-enter the container.
+1. Run `node --version` to confirm the version.
+For more information, see the [toolkit setup guide](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#nodejs-and-user-permissions). For other images, follow the development environment's image-customization instructions.
 
-## UCT and compatibility evidence
+## Upgrade Compatibility Tool and compatibility evidence
 
-Distinguish a missing executable from a failed scan or unsupported report format. These require different recovery actions.
+Distinguish a missing Upgrade Compatibility Tool (UCT) executable from a failed scan or unsupported report format. These require different recovery actions.
 
 | Symptom | Recovery |
 | --- | --- |
-| UCT is missing | The toolkit checks registered Magento, Composer, and reviewed standalone executables first. Toolkit setup does not install UCT, but the agent can install a standalone copy in `var/commerce-upgrade/uct-standalone` after you approve the exact commands. In-project Composer changes remain human-run. |
+| UCT is missing | The Commerce Upgrade toolkit checks registered Magento, Composer, and reviewed standalone executables first. Toolkit setup does not install UCT, but the agent can install a standalone copy in `var/commerce-upgrade/uct-standalone` after you approve the exact commands. In-project Composer changes remain human-run.  |
 | UCT capture is empty, or the capture path changed | The project directory might not be shared between the host and the container. Approve the isolated runner with `--from-container <php container>`. Do not retry the same capture. |
 | UCT runner image not found | The runner never pulls images. Use `--from-container`, or build the runner image by following the `uct-install` skill. |
 | UCT report is reported as unusable, invalid, or stale | Rerun the scan with `--rescan`. A report counts only when it is well formed and matches the current evidence. |
-| UCT shows **Not attempted** | No UCT probe ran. Approve the UCT install or capture step, or choose to continue incomplete. |
+| UCT shows **Not attempted** | No UCT probe ran. Approve the UCT install or capture step, or choose the **continue incomplete** option. |
 | The Cloud metapackage version differs from the installed product version | This is informational (`versionDivergence`), not a blocker. The toolkit reads the installed version from the lockfile. |
 | UCT probe or scan fails | Resolve the reported PHP, environment, access, or configuration error. Rerun approved commands and verify a successful capture for the intended version. |
 | A scan succeeds but normalization rejects the schema or diagnostic | Preserve the capture as audit-only evidence. Human-reviewed, sanitized fixtures and adapter support are required. Reinstalling UCT is not the remedy. |
@@ -83,9 +94,9 @@ Before live discovery or scans, confirm the exact local or development environme
 
 ## Interrupted updates or publication
 
-An error after publication does not mean that no files changed. Stop affected agent and setup sessions. Inspect the reviewed workspace before retrying; do not automatically roll back user changes, recreate missing markers, or consume mixed or stale reports.
+An error after publication does not mean that no files changed. Stop affected agent and setup sessions. Inspect the reviewed workspace before retrying. Do not automatically roll back user changes, recreate missing markers, or consume mixed or stale reports.
 
-For preserved installations and interrupted legacy cleanup, follow the toolkit's [existing-install repair guidance](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/security-migration.md#repair-an-existing-installation-before-resuming-upgrades). Recovery requires review of the exact project, environment, and effects. Do not remove a lock merely because it is old or contains an unfamiliar process identifier.
+For preserved installations and interrupted legacy cleanup, follow the toolkit's [existing-install repair guidance](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/security-migration.md#repair-an-existing-installation-before-resuming-upgrades). Recovery requires review of the exact project, environment, and effects. Do not remove a lock only because it is old or contains an unfamiliar process identifier.
 
 ## Get help
 

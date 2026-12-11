@@ -14,9 +14,14 @@ level_v2:
 ---
 # Usage and upgrade workflow
 
-After [installation](installation.md), open the Commerce checkout in your coding agent. Run the slash commands in **agent chat**, not in a terminal. The current coding-agent session coordinates the workflow; selecting a custom agent is not required.
+After you complete installation, open your Commerce project root in your coding agent. This is the directory that contains `composer.json` and `bin/magento`. Run the slash commands in the agent chat, not in a terminal. The current agent session coordinates the workflow, so you do not need to select a custom agent.
 
-The toolkit provides three commands. `/upgrade-hop` runs the read-only phases (Assess, Plan, and Analyze), `/upgrade-hop-execute` applies approved changes and prepares deployment, and `/upgrade-help` reports where you are. Start with `/upgrade-hop`. Review and approve each hop separately rather than treating the commands as a script to run without review.
+The toolkit provides three commands:
+- `/upgrade-hop` runs the read-only phases (Assess, Plan, and Analyze)
+- `/upgrade-hop-execute` applies approved changes and prepares deployment
+- `/upgrade-help` reports where you are. 
+A hop is one upgrade from one Commerce version to the next.
+Start with `/upgrade-hop`. Review and approve each hop separately rather than treating the commands as a script to run without review.
 
 ## Command reference
 
@@ -32,15 +37,26 @@ A bare `/upgrade-hop` never rolls one phase into the next, and `/upgrade-hop-exe
 
 ## Upgrade workflow
 
-![Commerce Upgrade Toolkit workflow: assess compatibility, plan an ordered task list, analyze UCT evidence, approve exact changes, execute and validate one hop, repeat if an intermediate hop was needed, then prepare a human-operated deployment runbook.](../../assets/upgrade-guide/commerce-upgrade-toolkit-workflow.svg)
+![Upgrade workflow diagram showing the Assess, Plan, Analyze, Approve, Execute, and Deploy phases.](../../assets/upgrade-guide/commerce-upgrade-toolkit-workflow.svg)
 
-1. **Assess.** Run `/upgrade-hop`. Confirm the local or development project and environment, your edition, and the target version. The toolkit produces a read-only HTML compatibility assessment that rates each area **High**, **Medium**, or **Small** complexity. The assessment does not include effort estimates.
-1. **Plan.** Run `/upgrade-hop` again. The toolkit turns the assessment into an ordered task list and writes the upgrade state. Planning authorizes nothing.
-1. **Analyze.** Run `/upgrade-hop` again. The toolkit gathers [Upgrade Compatibility Tool (UCT)](../upgrade-compatibility-tool/overview.md) findings and produces a pre-hop report. It reuses the assessment scan when the evidence still matches.
-1. **Review and approve.** Resolve missing evidence, quarantined findings, and other blockers. Approve the exact changes separately; a report or task list does not authorize fixes.
-1. **Execute and validate.** Run `/upgrade-hop-execute`. Confirm backups, approve each exact change, and validate each chunk and the completed hop. Tasks run in dependency order, and a task never skips an unfinished dependency.
-1. **Repeat if needed.** The toolkit always attempts a direct upgrade to your target first. If you confirm an intermediate version, the next `/upgrade-hop` starts a new round at Assess for your original target.
-1. **Deploy.** After every planned hop is complete and deferred items are resolved or signed off, run `/upgrade-hop-execute` again. Its Deploy phase checks readiness and produces a runbook. A human approves and performs the deployment.
+1. **Assess.** Run `/upgrade-hop`. Confirm the local or development project and environment, your edition, and the target version.
+   The toolkit produces a read-only HTML compatibility assessment that rates each area **High**, **Medium**, or **Small** complexity.
+1. **Plan.** Run `/upgrade-hop` again.
+    The toolkit turns the assessment into an ordered task list and writes the upgrade state. Planning does not change your project.
+
+1. **Analyze.** Run `/upgrade-hop` again.
+     The toolkit gathers [Upgrade Compatibility Tool (UCT)](../upgrade-compatibility-tool/overview.md) findings and produces a pre-hop report. It reuses the assessment scan when the evidence still matches.
+1. **Review and approve** the pre-hop report and resolve any blockers. Then approve each change you want the toolkit to make. 
+    Blockers include missing scan results and quarantined findings the toolkit set aside for review. For help, see [Troubleshoot the Commerce Upgrade Toolkit](troubleshooting.md). A report or task list does not approve changes.
+1. **Execute and validate.** Run `/upgrade-hop-execute`. Confirm backups, approve each exact change, and validate each chunk and the completed hop.
+   Tasks run in dependency order, and a task never skips an unfinished dependency.
+   
+1. **Execute and validate.** Run `/upgrade-hop-execute`. Confirm that you have current backups, and approve each change before the toolkit makes it.
+   The toolkit runs tasks in dependency order, then validates each group of tasks and the completed hop.
+1. **Repeat if needed.** 
+    If the toolkit cannot upgrade directly to your target version, it recommends an intermediate version. Confirm the intermediate version, then complete the Assess through Execute and validate phases for that hop. When the hop is complete, run `/upgrade-hop` again. The toolkit starts a new hop at the Assess phase and aims for your original target version. Repeat until the toolkit reports that your project is at the target version. Then continue to deploy.
+1. **Deploy.** After you complete all planned hops and resolve or approve all deferred items, run `/upgrade-hop-execute`.
+   The toolkit checks deployment readiness and creates a deployment runbook. It does not deploy your project. You approve and perform the deployment.
 
 >[!NOTE]
 >
@@ -50,10 +66,10 @@ A bare `/upgrade-hop` never rolls one phase into the next, and `/upgrade-hop-exe
 
 The Assess phase is read-only. It evaluates:
 
-- **Adobe Commerce core and platform.** The installed version is read from the project's lockfile. The toolkit recommends a target but never selects one without you.
-- **Services and PHP.** Required service versions and the PHP version for the target release.
-- **Third-party extensions.** Each extension is resolved with Composer against the target PHP platform. The report shows three separate columns: **Composer resolution**, **Adobe Commerce (UCT) compatibility**, and **PHP (PHPStan) compatibility**.
-- **Patches and customizations.** Patches are checked against a throwaway target-version tree.
+- **Adobe Commerce core and platform**—The installed version is read from the project's lockfile. The toolkit recommends a target but never selects one without you.
+- **Services and PHP**—Required service versions and the PHP version for the target release.
+- **Third-party extensions**—Each extension is resolved with Composer against the target PHP platform. The report shows three separate columns: **Composer resolution, Adobe Commerce (UCT) compatibility, and PHP (PHPStan) compatibility**
+- **Patches and customizations**—Patches are checked against a throwaway target-version tree.
 
 The assessment runs one UCT scan with `--ignore-current-version-compatibility-issues`. If the installed UCT does not support that option, the toolkit runs a baseline and target scan pair instead.
 
