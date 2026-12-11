@@ -18,8 +18,8 @@ Review these boundaries before [installing](installation.md) or [starting an upg
 
 ## Supported scope
 
-- The toolkit helps you upgrade an existing Adobe Commerce on cloud infrastructure (PaaS) project from one Adobe Commerce version to another.
-- Setup requires Node.js 22 or later and a writable Commerce checkout. Run it from your host terminal on Linux, macOS, or Windows via WSL, or from the project’s Linux development container.
+- The Commerce Upgrade Toolkit helps you upgrade an existing Adobe Commerce on cloud infrastructure (PaaS) project from one Adobe Commerce version to another. It is not tooling for Adobe Commerce as a Cloud Service (SaaS) extension development.
+- Setup requires Node.js 22 or later and a writable Commerce checkout. It runs on Linux, on macOS, or on Windows through Windows Subsystem for Linux (WSL). Native Windows setup is not supported. You can run setup from your host terminal or inside the project’s Linux development container.
 - On macOS, setup relies on inode-based `/.vol` (volfs) paths. If your project is on a network or external volume where these paths do not resolve, setup stops with an error rather than using an unsafe fallback. Use a local volume or the temporary Linux container fallback described in the [toolkit setup guide](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#fallback-temporary-linux-container).
 - The project path and its parent directories must not contain symbolic links. On macOS, system paths such as `/var`, `/tmp`, and `/etc` are symbolic links. Use `cd -P` to resolve the real path.
 - Plugin versions before 1.0.9 refuse macOS hosts.
