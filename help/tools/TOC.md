@@ -1139,6 +1139,7 @@ color: red
            - [ACP2E-5050: Viewing or saving RMA in Admin doesn't display RMA number in Action Logs report](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
         - v1.1.87 {#v1-1-87}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+           - [ACP2E-5320: Partial customer update through API resets attributes to default values](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)
     - [Check patch for Adobe Commerce issue with Quality Patches Tool](quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md)
 - Command-line tools reference {#cli-reference}
     - [Adobe Commerce (on-premises)](reference/commerce-on-premises.md)
