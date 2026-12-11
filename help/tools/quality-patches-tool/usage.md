@@ -1,6 +1,6 @@
 ---
 title: Installation and usage
-description: Learn how to use the Quality Patches Tool to apply and manage patches for Adobe Commerce. Discover testing, application, and patch management techniques.
+description: Learn how to use the Quality Patches Tool to review, apply, revert, and manage quality patches for Adobe Commerce.
 exl-id: f9ad37e9-2d0f-4bc8-a98b-6d60b6f56d42
 feature: Configuration, Install
 type: Troubleshooting
@@ -23,23 +23,30 @@ level_v2:
 ---
 # Installation and usage
 
-The [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) delivers individual patches developed by Adobe and the Magento Open Source community. It allows you to apply, revert, and view general information about all individual patches that are available for the installed version of Adobe Commerce. You can apply patches to Adobe Commerce projects regardless of who developed the patch. For example, you can apply a patch developed by the community to Adobe Commerce projects.
+The [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) (QPT) provides a curated collection of quality fixes developed by Adobe and the Magento Open Source community. Use QPT to review, apply, revert, and manage patches for your Adobe Commerce or Magento Open Source installation.
 
-Watch this [technical video](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html) and learn how to use the Quality Patches Tool for Adobe Commerce.
+QPT complements the regular Adobe Commerce release cycle by distributing a focused set of fixes selected for broad impact across the merchant base outside of scheduled product releases. Individual bug fixes might not be available through QPT, and patch availability varies by Adobe Commerce version. If a patch is unavailable, it does not necessarily indicate that the issue is unsupported.
+
+QPT is intended for targeted issue resolution, not ongoing maintenance. For a long-term quality fix strategy, upgrade to the latest supported version of Adobe Commerce. QPT patches are designed to apply on top of security patches and might not apply to a clean `-p` version.
+
+QPT does not replace Adobe Commerce upgrades, security update procedures, or custom development.
+
+Watch the [technical video](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html) to learn how to use the Quality Patches Tool.
 
 >[!INFO]
 >
->See [Apply individual patches](#apply-individual-patches) for instructions on applying patches to your Adobe Commerce projects. See [[!DNL Quality Patches Tool]: Search for patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) to review a full list of released patches.
+>See [Apply individual patches](#apply-individual-patches) for instructions about applying patches to your Adobe Commerce projects.
+>See [[!DNL Quality Patches Tool]: Search for patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) to view released patches and their supported Adobe Commerce versions.
 
 >[!WARNING]
 >
->It is not recommended to use the [!DNL Quality Patches Tool] to apply large numbers of patches because it increases the complexity of your code and makes upgrading to a new version more difficult.
+>Applying a large number of patches can increase codebase complexity and make future upgrades more difficult. When possible, upgrade to a supported Adobe Commerce release instead of relying on numerous individual patches.
 
 ## Install
 
->[!INFO]
->
->If it is not already installed, you must install [[!DNL Git]](https://github.com/git-guides/install-git) or [Patch](https://man7.org/linux/man-pages/man1/patch.1.html) before installing the [!DNL Quality Patches Tool]. Add the `magento/quality-patches` Composer package to your `composer.json` file:
+For Adobe Commerce on cloud infrastructure, the `magento/quality-patches` package is included in the ECE-Tools package. For on-premises deployments and Magento Open Source, add the package to your project.
+
+Before installing the package on an on-premises deployment or Magento Open Source project, install either [[!DNL Git]](https://github.com/git-guides/install-git) or [Patch](https://man7.org/linux/man-pages/man1/patch.1.html). Then add the `magento/quality-patches` Composer package to `composer.json`:
 
 ```shell
 composer require magento/quality-patches
@@ -47,13 +54,13 @@ composer require magento/quality-patches
 
 ## View individual patches
 
-To view the list of individual patches available for your version of Adobe Commerce:
+To view the patches available for your Adobe Commerce version:
 
 ```shell
 ./vendor/bin/magento-patches status
 ```
 
-You will see output similar to the following:
+Example output:
 
 | Id | Title | Type | Status | Details |
 |--- |--- |--- |--- |--- |
@@ -69,45 +76,55 @@ You will see output similar to the following:
 
 Adobe Commerce 2.3.5.
 
-The status table includes:
+Available patches are determined by:
+- The installed Adobe Commerce version.
+- The installed QPT version.
+- Patch compatibility requirements.
 
--  **Type**:
-    -  `Optional` — All patches from the [!DNL Quality Patches Tool] and the [Commerce on Cloud Infrastructure Guide > Apply patches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) package are optional for Adobe Commerce installations.
-    -  `Deprecated` — Adobe has deprecated the individual patch. If you have applied the patch, we recommend that you revert it. The revert operation also removes the patch from the status table.
+### Patch types
 
--  **Status**:
-    -  `Applied` — The patch has been applied.
-    -  `Not applied` — The patch has not been applied.
-    -  `N/A` — The status of the patch cannot be defined due to conflicts.
+| Type | Description |
+|--- |--- |
+| Optional | All patches from the [!DNL Quality Patches Tool] and the [Commerce on Cloud Infrastructure Guide > Apply patches](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html) package are optional for Adobe Commerce installations. |
+| Deprecated | A patch that is no longer recommended for use and has typically been replaced by an alternative patch. If you have applied the patch, we recommend that you revert it. After the patch is reverted, it is removed from the status table. |
 
--  **Details**:
-    -  `Affected components` — The list of affected modules.
-    -  `Required patches` — The list of patches that must be applied for an indicated patch to work properly (dependencies).
-    -  `Recommended replacement` — The patch that is a recommended replacement for a deprecated patch.
+### Patch status
 
->[!INFO]
->
->After upgrading to a new version of Adobe Commerce, you must re-apply patches if the patches are not included in the new version. See [Re-apply patches after an upgrade](#re-apply-patches-after-an-upgrade).
+| Status | Description |
+|--- |--- |
+| Applied | The patch has been applied. |
+| Not applied | The patch has not been applied. |
+| N/A | The patch status cannot be determined due to conflicts. |
+
+### Patch details
+
+| Detail | Description |
+|--- |--- |
+| Affected components | The Adobe Commerce modules affected by the issue. |
+| Required patches | Patches that must be applied before the selected patch can function correctly. |
+| Recommended replacement | A patch that is a recommended replacement for a deprecated patch. |
 
 ## Apply individual patches {#apply-individual-patches}
 
 >[!WARNING]
 >
->It is a best practice to test all patches in a staging or development environment before deploying to production. It is also recommended to back up your data before applying a patch. See [Backup and rollback the file system, media, and database](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Test patches in a development or staging environment before deploying to production. Create a backup before applying patches. See [Back up and roll back the file system, media, and database](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
 
-To apply a single patch, run the following command where `MAGETWO-XXXX` is the patch ID specified in the status table:
+Before applying a patch, review the patch description to determine whether the issue affects your environment.
 
-```shell
-./vendor/bin/magento-patches apply MAGETWO-XXXX
-```
-
-You can also apply several patches at the same time by separating each additional patch ID with a space:
+To apply a single patch, run the following command where `ACP2E-XXXX` is the patch ID specified in the status table:
 
 ```shell
-./vendor/bin/magento-patches apply MAGETWO-XXXX MAGETWO-YYYY
+./vendor/bin/magento-patches apply ACP2E-XXXX
 ```
 
-You must clean the cache after applying patches to see changes in the Adobe Commerce application:
+You can also apply multiple patches by separating patch IDs with spaces:
+
+```shell
+./vendor/bin/magento-patches apply ACP2E-XXXX ACP2E-YYYY
+```
+
+After applying a patch, clean the cache before validating the changes:
 
 ```shell
 ./bin/magento cache:clean
@@ -115,24 +132,24 @@ You must clean the cache after applying patches to see changes in the Adobe Comm
 
 >[!INFO]
 >
->Consider keeping a list of applied patches in a separate location. You might need to re-apply some of them after upgrading to a new version of Adobe Commerce. See [Re-apply patches after an upgrade](#re-apply-patches-after-an-upgrade).
+>After upgrading to a new Adobe Commerce version, reapply any patches that are not included in that version. See [Re-apply patches after an upgrade](#re-apply-patches-after-an-upgrade). Before upgrading, Adobe recommends maintaining a record of the patches applied to your project. This record can help you identify any patches that may need to be reapplied after the upgrade.
 
 ## Revert individual patches
 
 >[!WARNING]
 >
->It is a best practice to test all patches in a staging or development environment before deploying to production. It is also recommended to back up your data before applying a patch. See [Backup and rollback the file system, media, and database](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Test patch reversion in a development or staging environment before deploying to production. Create a backup before reverting patches. See [Back up and roll back the file system, media, and database](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
 
-To revert a single patch, run the following command where `MAGETWO-XXXX` is the patch ID specified in the status table:
+To revert a single patch, run the following command where `ACP2E-XXXX` is the patch ID specified in the status table:
 
 ```shell
-./vendor/bin/magento-patches revert MAGETWO-XXXX
+./vendor/bin/magento-patches revert ACP2E-XXXX
 ```
 
-Also, you can revert several patches at the same time by separating each additional patch ID with a space:
+To revert multiple patches:
 
 ```shell
-./vendor/bin/magento-patches revert MAGETWO-XXXX MAGETWO-YYYY
+./vendor/bin/magento-patches revert ACP2E-XXXX ACP2E-YYYY
 ```
 
 To revert all applied patches:
@@ -141,25 +158,25 @@ To revert all applied patches:
 ./vendor/bin/magento-patches revert --all
 ```
 
-You must clean the cache after reverting patches to see changes in the Adobe Commerce application:
+After reverting patches, clean the cache before validating the changes:
 
 ```shell
 ./bin/magento cache:clean
 ```
 
-## Get updates
+## Update QPT
 
-Adobe Commerce periodically releases new individual patches. You must update the [!DNL Quality Patches Tool] to get new individual patches:
+Adobe periodically releases new individual patches. To access newly released patches, update the [!DNL Quality Patches Tool] to the latest version:
 
 ```shell
 composer update magento/quality-patches
 ```
 
-View the added patches:
+To view newly available patches, run:
 
 >[!TIP]
 >
->New add patches display at the bottom of the table.
+>Patches added in the latest release are displayed at the bottom of the table.
 
 ```shell
 ./vendor/bin/magento-patches status
@@ -167,25 +184,23 @@ View the added patches:
 
 ## Re-apply patches after an upgrade {#re-apply-patches-after-an-upgrade}
 
-When you upgrade to a new version of Adobe Commerce, you must re-apply patches if the patches are not included in the new version.
-
-To re-apply patches:
+After upgrading Adobe Commerce, reapply any patches that are not included in the upgraded version.
 
 1. Update the [!DNL Quality Patches Tool]:
 
    ```shell
-   composer update magento/quality-patches.
+   composer update magento/quality-patches
    ```
 
-1. Open the list of previously applied patches, which was recommended in [Apply individual patches](#apply-individual-patches).
+1. Review the record of previously applied patches that you maintained before the upgrade. See the recommendation in [Apply individual patches](#apply-individual-patches).
 
-1. Apply the patches:
+1. Apply any patches that are still required:
 
    ```shell
-   ./vendor/bin/magento-patches apply MAGETWO-XXXX
+   ./vendor/bin/magento-patches apply ACP2E-XXXX
    ```
 
-   The best practice is to apply patches one at a time.
+   Applying patches individually can make validation and troubleshooting easier.
 
 1. Clean the cache:
 
@@ -199,4 +214,4 @@ To re-apply patches:
 
 ## Logging
 
-The [!DNL Quality Patches Tool] logs all operations in the `<Magento_root>/var/log/patch.log` file.
+The [!DNL Quality Patches Tool] records all operations in the `<Commerce_root>/var/log/patch.log` file.
