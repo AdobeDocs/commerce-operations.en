@@ -14,6 +14,10 @@ level_v2:
 ---
 # Installation and setup
 
+>[!NOTE]
+>
+>The Commerce Upgrade Toolkit is currently available in beta. Features, commands, and behavior might change before general availability.
+
 Set up the Commerce Upgrade Toolkit to assess, plan, and perform Adobe Commerce upgrades with GitHub Copilot or Claude Code. Choose your host terminal or an existing Linux development container to install the toolkit and configure the Commerce project your coding agent uses.
 
 ## Prerequisites

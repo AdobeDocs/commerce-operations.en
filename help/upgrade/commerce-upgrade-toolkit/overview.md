@@ -14,6 +14,10 @@ level_v2:
 ---
 # Commerce Upgrade Toolkit
 
+>[!NOTE]
+>
+>The Commerce Upgrade Toolkit is currently available in beta. Features, commands, and behavior might change before general availability.
+
 The Commerce Upgrade Toolkit provides AI-guided, developer-approved workflows for upgrading Adobe Commerce on cloud infrastructure (PaaS). Use GitHub Copilot or Claude Code to assess compatibility, plan upgrade steps, review proposed changes, and prepare a deployment runbook.
 
 The toolkit works with an existing local or development Commerce checkout. It supports version upgrades, not extension development for Adobe Commerce as a Cloud Service (SaaS).
