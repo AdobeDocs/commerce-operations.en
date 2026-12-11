@@ -30,7 +30,7 @@ QPT complements the regular Adobe Commerce release cycle. It distributes a focus
 
 Individual bug fixes might not be available through QPT. The tool is intended for targeted issue resolution, not ongoing maintenance. For a long-term quality fix strategy, upgrade to the latest supported version of Adobe Commerce.
 
-QPT patches are designed to apply on top of security patches. They might not apply to a clean `-p` version.
+QPT patches address quality issues and do not replace required security updates. Before applying a patch, keep your installation current with the applicable security patch release and follow the [Adobe Commerce security patching policy](/help/release/security-patching-policy.md).
 
 >[!NOTE]
 >

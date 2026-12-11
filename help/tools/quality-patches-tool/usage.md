@@ -27,7 +27,7 @@ The [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) (Q
 
 QPT complements the regular Adobe Commerce release cycle by distributing a focused set of fixes selected for broad impact across the merchant base outside of scheduled product releases. Individual bug fixes might not be available through QPT, and patch availability varies by Adobe Commerce version. If a patch is unavailable, it does not necessarily indicate that the issue is unsupported.
 
-QPT is intended for targeted issue resolution, not ongoing maintenance. For a long-term quality fix strategy, upgrade to the latest supported version of Adobe Commerce. QPT patches are designed to apply on top of security patches and might not apply to a clean `-p` version.
+QPT is intended for targeted issue resolution, not ongoing maintenance. For a long-term quality fix strategy, upgrade to the latest supported version of Adobe Commerce. QPT patches address quality issues and do not replace required security updates. Before applying a patch, keep your installation current with the applicable security patch release and follow the [Adobe Commerce security patching policy](/help/release/security-patching-policy.md).
 
 QPT does not replace Adobe Commerce upgrades, security update procedures, or custom development.
 
