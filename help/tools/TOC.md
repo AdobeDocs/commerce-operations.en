@@ -1139,6 +1139,7 @@ color: red
            - [ACP2E-5050: Viewing or saving RMA in Admin doesn't display RMA number in Action Logs report](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
         - v1.1.87 {#v1-1-87}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+           - [ACP2E-5379: Error when previewing an email template with variables](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
            - [ACP2E-5510: Indexer fails to switch to Update by Schedule with missing change log table error](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)
            - [ACP2E-5305: PHP 8.5 deprecation error when creating or editing a tax rate](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
            - [ACP2E-5257: Slow add to cart with Shared Catalogs in stores with large product catalogs](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)
