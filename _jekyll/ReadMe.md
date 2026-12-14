@@ -1,17 +1,3 @@
----
-product_v2:
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-level_v2:
-  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
-    internal-label: Experienced
----
-
 # Overview
 
 This project uses Rake tasks to automate parts of the documentation workflow. Most tasks are shared across ExL Commerce docs repositories and come from the [`adobe-comdox-exl-rake-tasks`](https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks) gem. A few tasks below are specific to this repository.
@@ -97,6 +83,34 @@ Matching rows, duplicates, plain-text project headings, source sentences when pr
 The input must already exist. Run `bundle exec rake whatsnew_consolidated` separately when you want to refresh it. The feedback task does not fetch remote content, read project configuration, or regenerate its input.
 
 Missing or malformed input fails the task without replacing an existing filtered include. The input file is never modified, and the filtered output is published atomically.
+
+### `check_product_availability_versions`
+
+Checks the extension and service versions in [`_data/product-availability.yml`](_data/product-availability.yml) against their linked release notes. Use this task to refresh the product availability data and identify entries that need manual review.
+
+Only the version in each product's support row marked `(latest)` is updated. Versions in all other support rows remain unchanged.
+
+**Usage:**
+
+```sh
+bundle exec rake check_product_availability_versions
+```
+
+The task takes no arguments and requires network access to the linked release notes. It checks each entry under `extensions` and `services` using its `docs.Release Notes` URL and the support row whose `core` value contains `latest`.
+
+The current version must contain only a two- or three-part version number, such as `1.2` or `1.2.3`. The task requests the release notes URL with a `.md` suffix, without any fragment. After skipping the first heading, it uses the first version number in a heading that does not contain an alpha or beta marker.
+
+> **Note:** When you add a new extension or service, set `docs.Release Notes` to a page that includes the latest version number in a heading after the page title. Supported heading examples include `## Version 1.2.3`, `## Live Search 4.7.2`, and `### 2.15.0`. The task expects the version headings in newest-first order. A version number only in body text or a table cannot be detected. For examples, check the existing extension and service entries in [`_data/product-availability.yml`](_data/product-availability.yml) and their linked release notes.
+
+**Output:**
+
+- Updates the `version` immediately after each product's `(latest)` support row when the detected version differs. This is a difference check, not a newer-version comparison.
+- Preserves other support rows, comments, and formatting in the data file.
+- Writes `tmp/product-availability-report.md` and prints the report to the console, including version changes and entries that need manual review.
+
+Missing release notes URLs, unusable current versions, fetch failures, and release notes without a detectable version leave the affected entry unchanged and appear in the report. These entries do not fail the task, so review the report even when the command succeeds.
+
+The task updates only the YAML data and report. It does not regenerate the product availability include.
 
 ### `get_released_versions`
 
