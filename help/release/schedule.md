@@ -1,6 +1,6 @@
 ---
 title: Patch release schedule
-description: Learn when Adobe plans to release monthly security patches, isolated security fixes, and other patches for each supported Adobe Commerce release line.
+description: Learn when Adobe plans to release monthly security patches, isolated critical security fixes, and other patches for each supported Adobe Commerce release line.
 exl-id: ae1e09cd-966f-44a3-9e4d-b90bb838429d
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -81,22 +81,22 @@ See the following calendars for details. Releases under the existing policy foll
 
 +++View the 2027 calendar as a table
 
-Isolated critical security fixes may be released each month from January through October for release lines in standard or extended support.
+Isolated critical security fixes may be released when applicable for release lines in standard or extended support.
 
-| Release date | Release | Security patches | Isolated security patches |
-| --- | --- | --- | --- |
-| January 12 | None | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 |
-| February 8 | None | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 |
-| March 9 | None | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 |
-| April 13 | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 |
-| May 11 | None | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 |
-| June 8 | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | None |
-| July 13 | None | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | None |
-| August 10 | None | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | None |
-| September 14 | None | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | None |
-| October 12 | None | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | None |
-| November 9 | | None | None |
-| December 14 | | None | None |
+| Release date | Release | Security patches | Isolated security patches | Isolated critical security fixes |
+| --- | --- | --- | --- | --- |
+| January 12 | None | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 | If applicable |
+| February 8 | None | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 | If applicable |
+| March 9 | None | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 | If applicable |
+| April 13 | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 | If applicable |
+| May 11 | None | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 | If applicable |
+| June 8 | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | None | If applicable |
+| July 13 | None | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | None | If applicable |
+| August 10 | None | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | None | If applicable |
+| September 14 | None | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | None | If applicable |
+| October 12 | None | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | None | If applicable |
+| November 9 | None | None | None | If applicable |
+| December 14 | None | None | None | If applicable |
 
 +++
 
