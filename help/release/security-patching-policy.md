@@ -53,7 +53,7 @@ Adobe Commerce 2.4.6 continues to receive security-only `-pN` releases from Sept
 
 ## Isolated critical security fixes
 
-Beginning in January 2027, Adobe will release [isolated critical security fixes](versioning-policy.md#isolated-critical-security-fix) monthly for the release lines in standard or extended support when a vulnerability has a CVSS score of 9.0 or higher. Applying them is optional, and the corresponding `-pN` release includes each fix. They do not replace upgrading to the latest `-pN` release. During the security-only transitional period, Adobe Commerce 2.4.4 and 2.4.5 receive isolated security patches instead, while 2.4.6 receives security-only `-pN` releases.
+Beginning in January 2027, Adobe will release [isolated critical security fixes](versioning-policy.md#isolated-critical-security-fix) monthly for the release lines in standard or extended support when a critical vulnerability has a high CVSS score. Applying them is optional, and the corresponding `-pN` release includes each fix. They do not replace upgrading to the latest `-pN` release. During the security-only transitional period, Adobe Commerce 2.4.4 and 2.4.5 receive isolated security patches instead.
 
 ## Isolated security patches during the security-only transitional period
 
@@ -109,7 +109,7 @@ No. Beginning in January 2027, release lines in standard or extended support wil
 
 ### How do isolated critical security fixes differ from isolated security patches?
 
-Beginning in January 2027, isolated critical security fixes will provide optional, single-update fixes for release lines in standard or extended support, and the corresponding `-pN` release will include them. They will be released only for vulnerabilities with a CVSS score of 9.0 or higher. Under this policy, isolated security patches are only for Adobe Commerce 2.4.4 and 2.4.5 during their security-only transitional periods. These two release lines receive no new `-pN` releases. Adobe Commerce 2.4.6 receives security-only `-pN` releases during its transitional period instead.
+Beginning in January 2027, isolated critical security fixes will provide optional, single-update fixes for release lines in standard or extended support, and the corresponding `-pN` release will include them. They will be released only for critical vulnerabilities with a high CVSS score. Under this policy, isolated security patches are only for Adobe Commerce 2.4.4 and 2.4.5 during their security-only transitional periods. These two release lines receive no new `-pN` releases.
 
 ### Does every older release line receive isolated security patches?
 
