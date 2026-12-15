@@ -3,7 +3,7 @@ title: Software lifecycle policy
 description: Learn about Adobe Commerce standard support, extended support, and the security-only transitional period, with end-of-support dates for each release line.
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
-last-update: 2026-09-18
+last-update: 2026-12-09
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
