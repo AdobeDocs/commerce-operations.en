@@ -63,7 +63,7 @@ This sub-section provides a detailed description of the issues fixed by the patc
 QPT v1.1.87 includes the following patches:
 
 1. **AC-17867**: Fixes the issue where legacy [!DNL Redis], [!DNL Valkey], file, and L1/L2 cache configurations stop working after upgrading to Adobe Commerce 2.4.9.
-1. **ACP2E-5167**: Fixes the issue where the [!DNL Customer Grid] indexer is invalidated during deployment even when its configuration hasn't changed, triggering an unnecessary full reindex.
+1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: Fixes the issue where the [!DNL Customer Grid] indexer is invalidated during deployment even when its configuration hasn't changed, triggering an unnecessary full reindex.
 1. **ACP2E-5252**: Fixes the issue where saving a product for a specific store view as an Admin user with limited permissions can disable the product, even though its status is configured at the global scope and wasn't changed.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: Fixes the issue where adding a product to the cart is slow for customers using Shared Catalogs, particularly in stores with large product catalogs or many Shared Catalog assignments.
 1. **ACP2E-5278**: Fixes the issue where exporting large datasets for [!DNL Advanced Reporting] fails.
