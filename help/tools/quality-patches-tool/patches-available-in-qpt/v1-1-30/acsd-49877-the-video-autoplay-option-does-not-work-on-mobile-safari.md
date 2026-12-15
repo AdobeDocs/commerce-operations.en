@@ -32,9 +32,7 @@ The ACSD-49877 fixes the issue where the autoplay option on mobile [!DNL Safari]
 
 * Adobe Commerce (all deployment methods) 2.3.7 - 2.4.6
 
->[!NOTE]
->
->The patch might become applicable to other versions with new [!DNL Quality Patches Tool] releases. To check if the patch is compatible with your Adobe Commerce version, update the [!magento/quality-patches] package to the latest version and check the compatibility on the [[!DNL Quality Patches Tool]: Search for patches]. Use the patch ID as a search keyword to locate the patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Issue
 
