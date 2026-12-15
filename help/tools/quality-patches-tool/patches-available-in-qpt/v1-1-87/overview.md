@@ -88,6 +88,6 @@ QPT v1.1.87 includes the following patches:
 1. **ACP2E-5547**: Fixes the issue where a catalog price rule reduces a product's price to zero when a product attribute is explicitly empty for a store view.
 1. **ACP2E-5550**: Fixes the issue where configurable product variants don't receive all matching catalog price rule discounts when the rules have equal priorities.
 1. **ACP2E-5240**: Fixes the issue where some inventory reservations aren't cleared when an error occurs during order placement.
-1. **AC-15054**: Fixes the issue where products not assigned to the current website can still be added to the cart and purchased.
+1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)**: Fixes the issue where products not assigned to the current website can still be added to the cart and purchased.
 
 Use the menu on the left to navigate to a specific patch page.

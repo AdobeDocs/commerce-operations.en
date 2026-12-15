@@ -1139,6 +1139,7 @@ color: red
            - [ACP2E-5050: Viewing or saving RMA in Admin doesn't display RMA number in Action Logs report](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
         - v1.1.87 {#v1-1-87}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+           - [AC-15054: Products not assigned to the current website can be added to cart and purchased](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)
            - [ACP2E-5367: Full Page Cache fragmentation for guest visitors matching a Customer Segment](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
            - [ACP2E-5346: UpdateCustomerV2 mutation response time increases with customer address count](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
            - [ACP2E-5457: Checkout fails with Manage Stock disabled during concurrent order processing](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
