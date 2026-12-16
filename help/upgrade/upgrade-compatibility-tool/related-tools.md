@@ -31,3 +31,5 @@ There are tools related to the [!DNL Upgrade Compatibility Tool], which can be u
    >[!DNL AmpersandHQ] is not an Adobe official tool.
 
 - **[!DNL Quality Patches Tool]**: A command-line tool that delivers quality patches for Adobe Commerce. See the [[!DNL Quality patches tool] user guide](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html){target="_blank"} for more information.
+
+- **Commerce Upgrade Toolkit**: An AI-guided workflow for upgrading Adobe Commerce on cloud infrastructure (PaaS). It uses [!DNL Upgrade Compatibility Tool] (UCT) results to support upgrade assessment, planning, and developer-approved changes, and is currently available in beta. For details, see the [Commerce Upgrade Toolkit overview](../commerce-upgrade-toolkit/overview.md).
