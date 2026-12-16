@@ -58,7 +58,6 @@ Distinguish a missing Upgrade Compatibility Tool (UCT) executable from a failed 
 | --- | --- |
 | UCT is missing | The Commerce Upgrade toolkit checks registered Magento, Composer, and reviewed standalone executables first. Toolkit setup does not install UCT, but the agent can install a standalone copy in `var/commerce-upgrade/uct-standalone` after you approve the exact commands. In-project Composer changes remain human-run.  |
 | UCT capture is empty, or the capture path changed | The project directory might not be shared between the host and the container. Do not retry the same capture. Approve the isolated runner. Use `--from-container <php container>` only if its image has compatible PHP and Node.js and starts under the runner's restrictions. Otherwise, use a dedicated runner image. |
---
 | UCT runner image not found | The runner never pulls images. Use `--image <local image>` to select a compatible image that is already available, or build the dedicated runner image by following the `uct-install` skill. |
 | UCT report is reported as unusable, invalid, or stale | In agent chat, run `/upgrade-hop --phase=assess --rescan` for an assessment or `/upgrade-hop --phase=analyze --rescan` for a pre-hop report. A report counts only when it is well formed and matches the current evidence. |
 | UCT shows **Not attempted** | No UCT probe ran. Approve the UCT install or capture step, or choose the **continue incomplete** option. |

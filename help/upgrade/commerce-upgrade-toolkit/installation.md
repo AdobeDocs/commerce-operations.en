@@ -41,7 +41,7 @@ The following requirements apply to installation. Additional requirements for yo
 
 The `aio commerce upgrade tools-setup` command downloads the toolkit from npm and installs workflow files for your selected coding agent in your Commerce project. It verifies the installed version and managed-file integrity, then copies `upgrade-workflow.md` and `upgrade-runbook.md` into the project's `docs/` folder. Setup writes toolkit files but does not install UCT or modify application code, project npm dependencies, or the project npm lock file.
 
-When prompted to select an agent toolkit for your project, choose [!UICONTROL GitHub Copilot] or [!UICONTROL Claude Code]. The `@adobe/commerce-upgrade-toolkit` plugin provides the setup command and is the only plugin required. Do not substitute `aio commerce extensibility tools-setup`, which configures different tooling for Commerce extensibility.
+When prompted to select an agent toolkit for your project, choose GitHub Copilot or Claude Code. The `@adobe/commerce-upgrade-toolkit` plugin provides the setup command and is the only plugin required. Do not substitute `aio commerce extensibility tools-setup`, which configures different tooling for Commerce extensibility.
 
 | Agent | Installed files | Version marker |
 | --- | --- | --- |
@@ -252,7 +252,7 @@ For GitHub Copilot, use `.github/` instead of `.claude/` in the helper path.
 
 Keep `bin/magento --version` subject to per-run approval because it executes PHP from the checkout and its dependencies.
 
-If a command runs through an environment wrapper, include the wrapper when configuring its approval. For example, match `warden shell -c 'php -v'` rather than `php -v` if that is the exact command the agent runs. Leave commands that run directly on the host unwrapped.
+If a command runs through an environment wrapper, include the wrapper in its configured pattern. For example, replace `"/^php -v$/"` with `"/^warden shell -c 'php -v'$/"` to match `warden shell -c 'php -v'`. Leave commands that run directly on the host unwrapped.
 
 >[!NOTE]
 >
