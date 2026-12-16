@@ -32,7 +32,7 @@ You can use the [!DNL Upgrade Compatibility Tool] via:
 - Integrating the [!DNL Upgrade Compatibility Tool] with the [[!DNL Site-Wide Analysis Tool]](../upgrade-compatibility-tool/integrate-analysis-tool.md).
 - A run configuration within the [Magento PHPStorm plugin](../upgrade-compatibility-tool/run-configuration-phpstorm-plugin.md).
 
-For AI-guided upgrades of Adobe Commerce on cloud infrastructure (PaaS), you can use the [Commerce Upgrade Toolkit](../commerce-upgrade-toolkit/overview.md), currently available in beta. The toolkit uses [!DNL Upgrade Compatibility Tool] (UCT) results to support upgrade assessment, planning, and developer-approved changes. It complements UCT rather than replacing it.
+For AI-guided upgrades of Adobe Commerce on cloud infrastructure (PaaS), use the [Commerce Upgrade Toolkit](../commerce-upgrade-toolkit/overview.md), currently available in beta. The toolkit uses [!DNL Upgrade Compatibility Tool] (UCT) results to support upgrade assessment, planning, and developer-approved changes. It complements UCT rather than replacing it.
 
 ## Workflow
 

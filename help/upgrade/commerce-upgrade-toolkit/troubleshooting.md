@@ -29,7 +29,7 @@ If you ran setup on your host, run the checks in the same host terminal, macOS, 
 | `aio: command not found` inside Docker | Install Adobe I/O CLI for the container's development user and add `$HOME/.local/bin` to `PATH`. Host installation does not install it in the container. |
 | CLI or plugin disappears after recreating the container | Persist the development user's home or install the tools in the development image using the environment's supported configuration. Otherwise, reinstall. |
 | npm reports `EACCES` | Use the user-owned installation prefix described in [installation](installation.md). Ask the environment maintainer to resolve incorrect home or cache ownership. Do not run setup as root. |
-| Node.js is missing or older than 22 | Update the development image, recreate and re-enter the container, then run `node --version` in the container. If you use [!DNL Warden], see [Update Node.js in Warden](#update-nodejs-in-warden).<br>Host runtime changes do not update the container. |
+| Node.js is missing or older than 22 | Update Node.js to version 22 or later in the environment where you run setup. For host setup, update Node.js in your host or WSL shell, then run `node --version`. For container setup, update the development image, recreate and re-enter the container, then run `node --version`. If you use [!DNL Warden], see [Update Node.js in Warden](#update-nodejs-in-warden).<br>Host runtime changes do not update the container. |
 | Setup command is unrecognized | Install or update `@adobe/commerce-upgrade-toolkit` for the same user. Then run `aio commerce upgrade tools-setup --help` to confirm the command is available. You do not need a separate [!DNL Commerce] CLI plugin. |
 | Setup reports that macOS is unsupported | Plugin versions earlier than 1.0.9 do not support macOS hosts. Run `aio plugins:update` to update the plugin, then run the setup command again. |
 | `getaddrinfo ENOTFOUND registry.npmjs.org` or another network error | The environment cannot reach the npm registry. If you are setting up inside a container, run setup from your host terminal instead. |
@@ -40,11 +40,14 @@ If you ran setup on your host, run the checks in the same host terminal, macOS, 
 | Installed workflows are not visible to the agent | Verify that the bind mount or two-way synchronization exposes the same checkout. Wait for synchronization, then restart or reload the agent session. |
 
 ## Update Node.js in Warden
+
 To update Node.js in a [!DNL Warden] environment:
+
 1. Set `NODE_VERSION=22` in the project `.env` file.
 1. Run `warden env up -d`.
 1. Run `warden shell` to re-enter the container.
 1. Run `node --version` to confirm the version.
+
 For more information, see the [toolkit setup guide](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#nodejs-and-user-permissions). For other images, follow the development environment's image-customization instructions.
 
 ## Upgrade Compatibility Tool and compatibility evidence
@@ -90,7 +93,7 @@ If an official documentation fetch returns HTTP `403`, the controlled curl fallb
 
 Request a [provisional roadmap](usage.md#planning-without-live-discovery) and provide known, non-secret version and edition details. Leave uncertain values unknown rather than guessing. The response identifies blocked actions and their required evidence or approvals without running project commands or making unauthorized writes.
 
-Before live discovery or scans, confirm the exact local or development environment and approve the displayed routine scope. Do not remove safety instructions or grant blanket shell access to bypass a blocker. Missing UCT evidence still requires an explicit incomplete-assessment choice and does not authorize execution.
+Before live discovery or scans, confirm the exact local or development environment, review the routine run notice, and respond to any separate approval requests. Do not remove safety instructions or grant blanket shell access to bypass a blocker. If required UCT evidence is unavailable, explicitly choose whether to continue with an incomplete assessment. That choice does not authorize execution.
 
 ## Interrupted updates or publication
 

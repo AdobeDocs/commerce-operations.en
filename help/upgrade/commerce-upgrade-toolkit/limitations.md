@@ -49,11 +49,13 @@ If UCT was not run, the report shows **UCT: Not attempted** instead of a failure
 ## Security gate and source analysis
 
 - The security gate scans proposed code changes with [!DNL Semgrep] rules. These rules match code patterns, so they do not detect the following:
+
   - Data that flows across files.
   - Missing access-control checks on GraphQL or SOAP-only declarations.
   - A missing `ADMIN_RESOURCE`.
- 
-  The toolkit does not set up [!DNL Psalm] taint analysis, which tracks untrusted input through your code. To use it, configure [!DNL Psalm] yourself. See [[Security analysis in Psalm](https://psalm.dev/docs/security_analysis/)](https://psalm.dev/docs/security_analysis/).
+
+  The toolkit does not set up [!DNL Psalm] taint analysis, which tracks untrusted input through your code. To use it, configure [!DNL Psalm] yourself. See [Security analysis in Psalm](https://psalm.dev/docs/security_analysis/).
+
 - The gate scans the proposed files, not the surrounding project. A missing scanner, PHPCS, or PHPUnit is never counted as passed.
 - Findings that already existed on identical lines before a change are shown as pre-existing and do not block an unrelated edit. New or edited code is always checked.
 - Approval records are stored in the project. The gate rejects incomplete records but cannot prove that a human typed them. Keep agent write access away from the security gate records.
