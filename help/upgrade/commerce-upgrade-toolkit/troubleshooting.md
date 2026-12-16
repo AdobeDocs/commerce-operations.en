@@ -59,15 +59,15 @@ Distinguish a missing Upgrade Compatibility Tool (UCT) executable from a failed 
 | UCT is missing | The Commerce Upgrade toolkit checks registered Magento, Composer, and reviewed standalone executables first. Toolkit setup does not install UCT, but the agent can install a standalone copy in `var/commerce-upgrade/uct-standalone` after you approve the exact commands. In-project Composer changes remain human-run.  |
 | UCT capture is empty, or the capture path changed | The project directory might not be shared between the host and the container. Approve the isolated runner with `--from-container <php container>`. Do not retry the same capture. |
 | UCT runner image not found | The runner never pulls images. Use `--from-container`, or build the runner image by following the `uct-install` skill. |
-| UCT report is reported as unusable, invalid, or stale | Rerun the scan with `--rescan`. A report counts only when it is well formed and matches the current evidence. |
+| UCT report is reported as unusable, invalid, or stale | In agent chat, run `/upgrade-hop --phase=assess --rescan` for an assessment or `/upgrade-hop --phase=analyze --rescan` for a pre-hop report. A report counts only when it is well formed and matches the current evidence. |
 | UCT shows **Not attempted** | No UCT probe ran. Approve the UCT install or capture step, or choose the **continue incomplete** option. |
 | The Cloud metapackage version differs from the installed product version | This is informational (`versionDivergence`), not a blocker. The toolkit reads the installed version from the lockfile. |
 | UCT probe or scan fails | Resolve the reported PHP, environment, access, or configuration error. Rerun approved commands and verify a successful capture for the intended version. |
 | A scan succeeds but normalization rejects the schema or diagnostic | Preserve the capture as audit-only evidence. Human-reviewed, sanitized fixtures and adapter support are required. Reinstalling UCT is not the remedy. |
 | Findings are quarantined | Keep them visible as human-review blockers. Do not treat quarantine as a clean scan or erase its counts. |
 | PHP or UCT is shown as not assessed | Review the stated reason and human-run follow-up. Explicitly incomplete reports do not authorize remediation. |
-| Baseline or target evidence is missing from the assessment | Repair the failed or missing capture and rerun `/upgrade-hop` with approval. Required captures and supported normalization are necessary for completeness. |
-| Third-party or patch rows show **Not assessed** | You declined, or the toolkit could not run, the Composer resolution or patch dry-run tree. The row shows the reason and follow-up. Rerun the Assess phase and approve the step, or follow the stated human-run action. |
+| Baseline or target evidence is missing from the assessment | Resolve the capture problem, then run `/upgrade-hop --phase=assess --rescan` in agent chat. Required captures and supported normalization are necessary for completeness. |
+| Third-party or patch rows show **Not assessed** | Review the reason and follow-up for the affected row. Run `/upgrade-hop --phase=assess` in agent chat and approve the missing step, or follow the stated human-run action. |
 
 Choose **manual setup or repair**, **continue incomplete**, or **stop** when required evidence is unavailable. After human-run repair, the agent re-probes the executable. Confirmation that a tool was installed is not evidence that a scan succeeded.
 
