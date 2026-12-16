@@ -12,26 +12,26 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 ---
+
 # Installation and setup
+
+Set up the Commerce Upgrade Toolkit to assess, plan, and perform Adobe Commerce upgrades with GitHub Copilot or Claude Code. Choose your host terminal or an existing Linux development container to install the toolkit plugin and configure the Commerce project your coding agent uses.
 
 >[!NOTE]
 >
 >The Commerce Upgrade Toolkit is currently available in beta. Features, commands, and behavior might change before general availability.
 
-Set up the Commerce Upgrade Toolkit to assess, plan, and perform Adobe Commerce upgrades with GitHub Copilot or Claude Code. Choose your host terminal or an existing Linux development container to install the toolkit plugin and configure the Commerce project your coding agent uses.
-
 The Commerce Upgrade Toolkit uses the [Upgrade Compatibility Tool](../upgrade-compatibility-tool/overview.md) (UCT) to assess your project, then guides you through planning and applying the upgrade.
 
 ## Prerequisites
+
+The following requirements apply to installation. Additional requirements for your first assessment are listed under [Open the project in your coding agent](#open-the-project-in-your-coding-agent).
 
 | Requirement | Details |
 | --- | --- |
 | Development environment | Node.js 22 or later and npm, installed on your host (macOS, Linux, or Windows through WSL) or inside the project's Linux development container. Native Windows setup is not supported. |
 | Commerce project | An existing local or development checkout with `composer.json` and `bin/magento`, writable by the normal development user. For host setup, the project path and its parent directories must not contain symbolic links. |
-| Backups | A backup of your local database and `app/etc/env.php`, including the encryption key, taken before you start each upgrade hop. Store the backups outside the project repository. |
 | Coding agent | GitHub Copilot or Claude Code, installed and authenticated. |
-| Documentation research | Python 3 with a trusted CA store and curl, available where the coding agent runs research. |
-| Compatibility assessment | Working UCT, successful required scans, and supported normalization. UCT is not required for installation. If UCT is missing, the agent can install a standalone copy into the project after you approve the exact commands. |
 
 >[!NOTE]
 >
@@ -39,9 +39,9 @@ The Commerce Upgrade Toolkit uses the [Upgrade Compatibility Tool](../upgrade-co
 
 ## What setup does
 
-The `aio commerce upgrade tools-setup` command downloads the toolkit from npm, installs the workflows for your selected agent, and verifies their installed version and managed-file integrity. It also copies the `upgrade-workflow.md` and `upgrade-runbook.md` guides into the project's `docs/` folder. It does not install UCT or change your project's npm dependencies or lock file.
+The `aio commerce upgrade tools-setup` command downloads the toolkit from npm and installs workflow files for your selected coding agent in your Commerce project. It verifies the installed version and managed-file integrity, then copies `upgrade-workflow.md` and `upgrade-runbook.md` into the project's `docs/` folder. Setup writes toolkit files but does not install UCT or modify application code, project npm dependencies, or the project npm lock file.
 
-The setup command prompts "Which agent toolkit would you like to install into this project?" This means choosing GitHub Copilot or Claude Code for your project. The toolkit plugin (`@adobe/commerce-upgrade-toolkit`) provides the setup command and is the only plugin required. Do not substitute `aio commerce extensibility tools-setup`, which configures different tooling for Commerce extensibility.
+When prompted to select an agent toolkit for your project, choose [!UICONTROL GitHub Copilot] or [!UICONTROL Claude Code]. The `@adobe/commerce-upgrade-toolkit` plugin provides the setup command and is the only plugin required. Do not substitute `aio commerce extensibility tools-setup`, which configures different tooling for Commerce extensibility.
 
 | Agent | Installed files | Version marker |
 | --- | --- | --- |
@@ -52,7 +52,9 @@ Continue only after setup reports completion. A downloaded package or version ma
 
 ## Choose where to run setup
 
-To set up the toolkit, install Adobe I/O CLI and the toolkit plugin, run setup and choose GitHub Copilot or Claude Code, then open the project in that agent. The agent choice is the same for both options. Both options download the toolkit from npm and copy its workflow files into the same Commerce project. Option A installs Node.js, Adobe I/O CLI, and the toolkit plugin on your host, so you don't need to install them in your Commerce container.
+Choose one setup environment below. In either environment, install Adobe I/O CLI and the toolkit plugin, then run setup and select [!UICONTROL GitHub Copilot] or [!UICONTROL Claude Code]. Both options copy workflow files into the same Commerce project. You do not need to install the toolkit in both places.
+
+For Option A, Node.js, Adobe I/O CLI, and the toolkit plugin run on your host. You do not need to install them in your Commerce container.
 
 - **Option A: Host terminal** — Use macOS, Linux, or Windows through WSL. Choose this option if you work on macOS or the development container cannot reach the npm registry.
 - **Option B: Linux development container** — Use this option if you prefer to install the CLI and plugin inside the container. The container must have Node.js 22 or later and access to the npm registry.
@@ -63,7 +65,7 @@ To set up the toolkit, install Adobe I/O CLI and the toolkit plugin, run setup a
 | Coding agent | On the host, with access to the same Commerce checkout and installed workflow files. |
 | Magento, Composer, and UCT commands | In the project's existing development environment, through the command wrapper detected by the workflows, or directly in a plain Linux shell. |
 
-Follow one setup option below. You do not need to install the toolkit in both places.
+After completing your chosen option, continue to [Open the project in your coding agent](#open-the-project-in-your-coding-agent).
 
 ## Option A: Set up from the host terminal
 
@@ -76,7 +78,7 @@ Run the following steps in your host terminal. On Windows, use WSL rather than a
    npm --version
    ```
 
-   Confirm Node.js is version 22 or later before continuing.
+   Confirm Node.js is version 22 or later before continuing. If Node.js is missing or older than version 22, install or update it.
 
 1. Install Adobe I/O CLI and verify it:
 
@@ -104,9 +106,11 @@ Run the following steps in your host terminal. On Windows, use WSL rather than a
    aio commerce upgrade tools-setup
    ```
 
-   Use the project's host path without symbolic links in it or its parent directories. Use `cd -P /path/to/commerce/project` to resolve a linked path before running setup. Choose **GitHub Copilot** or **Claude Code** when prompted. See [example setup output](#example-setup-output).
+   Use the project's host path without symbolic links in it or its parent directories. Use `cd -P /path/to/commerce/project` to resolve a linked path before running setup. Choose **[!UICONTROL GitHub Copilot]** or **[!UICONTROL Claude Code]** when prompted. See [example setup output](#example-setup-output).
 
 If the project's filesystem cannot provide the protected writes required by setup, use a local volume or the toolkit's [temporary Linux container fallback](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#fallback-temporary-linux-container). On macOS, some network or external volumes do not support the required inode-based `/.vol` paths.
+
+Confirm that setup reports completion, then continue to [Open the project in your coding agent](#open-the-project-in-your-coding-agent). You do not need to complete Option B.
 
 ## Option B: Set up inside the Linux development container
 
@@ -180,6 +184,8 @@ If the plugin is already installed, update it with `aio plugins:update`, then ve
 
 ### Set up the Commerce project
 
+Run setup from your Commerce project root to install the workflows for your selected coding agent.
+
 1. Go to the Commerce project root **inside Linux**:
 
    ```bash
@@ -195,7 +201,7 @@ If the plugin is already installed, update it with `aio plugins:update`, then ve
    aio commerce upgrade tools-setup
    ```
 
-1. Select **GitHub Copilot** or **Claude Code** when prompted. To select an agent explicitly:
+1. Select **[!UICONTROL GitHub Copilot]** or **[!UICONTROL Claude Code]** when prompted. To select an agent explicitly:
 
    ```bash
    aio commerce upgrade tools-setup --agent "GitHub Copilot"
@@ -205,11 +211,92 @@ If the plugin is already installed, update it with `aio plugins:update`, then ve
 
 The CLI and plugin are installed in the container user's home, separately from Commerce source. If that home is not persisted, reinstall the CLI and plugin after the container is recreated.
 
+Confirm that setup reports completion, then continue to [Open the project in your coding agent](#open-the-project-in-your-coding-agent). You do not need to complete Option A.
+
+## Open the project in your coding agent
+
+Open the same Commerce checkout in GitHub Copilot or Claude Code, then restart or reload the agent session.
+
+Before starting your first assessment, review these requirements. They are not required to install the toolkit.
+
+| Requirement | Details |
+| --- | --- |
+| Backups | A backup of your local database and `app/etc/env.php`, including the encryption key, taken before you start each upgrade hop. Store the backups outside the project repository. |
+| Documentation research | Python 3 with a trusted CA store and curl, available where the coding agent runs research. |
+| Compatibility assessment | A complete assessment requires working UCT, successful required scans, and supported normalization. If UCT is missing, the agent can install a standalone copy into the project after you approve the exact commands. |
+
+For either setup option, the agent can run on the host if the installed files are visible in the same checkout through the project's bind mount or two-way synchronization. Wait for synchronization before reloading.
+
+The workflows detect Warden, Cloud Docker, Markshust, other Docker setups, or a plain Linux shell, and run Magento, Composer, and UCT commands in that development environment through the appropriate wrapper, such as `warden shell --`. Installing workflow files on the host does not grant permission to run project operations outside the approved development environment.
+
+In **agent chat, not the terminal**, run:
+
+```text
+/upgrade-hop
+```
+
+The first run starts the Assess phase, a read-only compatibility assessment. The agent asks for your edition and target version, or recommends a target. Run `/upgrade-hop` again for each next phase. Continue with [usage and upgrade workflow](usage.md) for the full workflow, or run `/upgrade-help` at any time to see the next step.
+
+You can also describe what you want in plain language, for example: "Assess upgrading this project to Adobe Commerce 2.4.9." See [natural-language prompts](usage.md#use-natural-language-prompts).
+
+## Reduce editor approval prompts (optional)
+
+Your coding agent or editor may separately request permission to run terminal commands. To reduce these prompts, configure approvals for exact, read-only commands using your agent or editor permission settings.
+
+The following examples use the Claude Code installation:
+
+- `node .claude/scripts/assess_tools.mjs next-steps`
+- `php -v`
+
+For GitHub Copilot, use `.github/` instead of `.claude/` in the helper path.
+
+Keep `bin/magento --version` subject to per-run approval because it executes PHP from the checkout and its dependencies.
+
+If a command runs through an environment wrapper, include the wrapper when configuring its approval. For example, match `warden shell -c 'php -v'` rather than `php -v` if that is the exact command the agent runs. Leave commands that run directly on the host unwrapped.
+
+>[!NOTE]
+>
+>Do not approve commands broadly or turn on an allow-all option. Keep approval limited to exact, read-only commands. These permissions do not replace toolkit workflow approvals.
+
+## Update the toolkit
+
+Update the CLI plugin in the same place you installed it (the host for Option A, or the container for Option B) and as the same user:
+
+```bash
+aio plugins:update
+```
+
+Plugin versions before 1.0.9 refuse macOS hosts, so update the plugin before rerunning setup.
+
+From the Commerce project root in that same environment, rerun setup and select the same agent:
+
+```bash
+aio commerce upgrade tools-setup
+```
+
+Setup preserves project-owned instructions and state, reports changes to managed files, and rejects downgrades. Plugin updates are separate from updating project-installed workflows. Rerun project setup after updating the plugin, then restart or reload the coding agent.
+
+Before resuming a preserved installation, stop existing agent sessions and review the toolkit's [existing-install repair guidance](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/security-migration.md). Updating managed assets does not revoke previously granted host permissions or remove all legacy hooks.
+
+See [troubleshooting](troubleshooting.md) if installation or updating fails.
+
+## Setup command options {#setup-options}
+
+Use these options with `aio commerce upgrade tools-setup` to select the coding agent, project directory, or toolkit version.
+
+| Option | Purpose |
+| --- | --- |
+| `--agent`, `-a` | Select `GitHub Copilot` or `Claude Code`. Prompts if omitted. |
+| `--project`, `-p` | Select an existing Commerce project. Defaults to the current directory. |
+| `--tools-version`, `-v` | Select an exact toolkit version or npm tag. Defaults to `latest`. |
+
 ## Example setup output
 
 The following examples show setup output for GitHub Copilot and Claude Code after the plugin is installed. Project paths are placeholders; version numbers, package counts, and timing vary by installation.
 
 ### GitHub Copilot
+
+This example shows a completed GitHub Copilot installation, including the copied workflow files and next steps.
 
 ```shell-session
 aio commerce upgrade tools-setup
@@ -316,63 +403,3 @@ Project: /path/to/commerce/project
 Agent: Claude Code
 Restart your coding agent, then run /upgrade-hop to begin.
 ```
-
-## Setup options
-
-| Option | Purpose |
-| --- | --- |
-| `--agent`, `-a` | Select `GitHub Copilot` or `Claude Code`. Prompts if omitted. |
-| `--project`, `-p` | Select an existing Commerce project. Defaults to the current directory. |
-| `--tools-version`, `-v` | Select an exact toolkit version or npm tag. Defaults to `latest`. |
-
-## Open the project in your coding agent
-
-Open the same Commerce checkout in GitHub Copilot or Claude Code, then restart or reload the agent session.
-
-For either setup option, the agent can run on the host if the installed files are visible in the same checkout through the project's bind mount or two-way synchronization. Wait for synchronization before reloading.
-
-The workflows detect Warden, Cloud Docker, Markshust, other Docker setups, or a plain Linux shell, and run Magento, Composer, and UCT commands in that development environment through the appropriate wrapper, such as `warden shell --`. Installing workflow files on the host does not grant permission to run project operations outside the approved development environment.
-
-In **agent chat, not the terminal**, run:
-
-```text
-/upgrade-hop
-```
-
-The first run starts the Assess phase, a read-only compatibility assessment. The agent asks for your edition and target version, or recommends a target. Run `/upgrade-hop` again for each next phase. Continue with [usage and upgrade workflow](usage.md) for the full workflow, or run `/upgrade-help` at any time to see the next step.
-
-You can also describe what you want in plain language, for example: "Assess upgrading this project to Adobe Commerce 2.4.9." See [natural-language prompts](usage.md#use-natural-language-prompts).
-
-## Reduce editor approval prompts (optional)
-
-`/upgrade-hop` asks only for your edition and target. Any remaining "Allow" prompts come from your editor, not from the toolkit. To reduce them, configure your editor to automatically approve exact, read-only commands. For example, in Visual Studio Code you can add exact-command entries to the `chat.tools.terminal.autoApprove` setting for commands such as the following. Prefix each command with your environment's wrapper, such as `warden shell -c`, if you use one.
-
-- `node .claude/scripts/assess_tools.mjs next-steps`
-- `bin/magento --version`
-- `php -v`
-
->[!NOTE]
->
->Do not approve commands broadly or turn on an allow-all option. Keep approval limited to exact, read-only commands.
-
-## Update the toolkit
-
-Update the CLI plugin in the same place you installed it (the host for Option A, or the container for Option B) and as the same user:
-
-```bash
-aio plugins:update
-```
-
-Plugin versions before 1.0.9 refuse macOS hosts, so update the plugin before rerunning setup.
-
-From the Commerce project root in that same environment, rerun setup and select the same agent:
-
-```bash
-aio commerce upgrade tools-setup
-```
-
-Setup preserves project-owned instructions and state, reports changes to managed files, and rejects downgrades. Plugin updates are separate from updating project-installed workflows; rerun project setup after updating the plugin, then restart or reload the coding agent.
-
-Before resuming a preserved installation, stop existing agent sessions and review the toolkit's [existing-install repair guidance](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/security-migration.md). Updating managed assets does not revoke previously granted host permissions or remove all legacy hooks.
-
-See [troubleshooting](troubleshooting.md) if installation or updating fails.

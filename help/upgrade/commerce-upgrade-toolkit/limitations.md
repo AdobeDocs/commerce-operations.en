@@ -1,5 +1,5 @@
 ---
-title: Commerce Upgrade Toolkit limitations and considerations
+title: Commerce Upgrade Toolkit Limitations and Considerations
 description: Understand platform support, UCT evidence requirements, data handling, and human-controlled operations before using the Commerce Upgrade Toolkit.
 feature: Upgrade
 product_v2:
@@ -19,7 +19,7 @@ Review these boundaries before [installing](installation.md) or [starting an upg
 ## Supported scope
 
 - The Commerce Upgrade Toolkit helps you upgrade an existing Adobe Commerce on cloud infrastructure (PaaS) project from one Adobe Commerce version to another. It is not tooling for Adobe Commerce as a Cloud Service (SaaS) extension development.
-- Setup requires Node.js 22 or later and a writable Commerce checkout. It runs on Linux, on macOS, or on Windows through Windows Subsystem for Linux (WSL). Native Windows setup is not supported. You can run setup from your host terminal or inside the project’s Linux development container.
+- Setup requires Node.js 22 or later and a writable Commerce checkout. It runs on Linux, on macOS, or on Windows through Windows Subsystem for Linux (WSL). Native Windows setup is not supported. You can run setup from your host terminal or inside the project's Linux development container.
 - On macOS, setup relies on inode-based `/.vol` (volfs) paths. If your project is on a network or external volume where these paths do not resolve, setup stops with an error rather than using an unsafe fallback. Use a local volume or the temporary Linux container fallback described in the [toolkit setup guide](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#fallback-temporary-linux-container).
 - The project path and its parent directories must not contain symbolic links. On macOS, system paths such as `/var`, `/tmp`, and `/etc` are symbolic links. Use `cd -P` to resolve the real path.
 - Plugin versions before 1.0.9 refuse macOS hosts.
@@ -49,11 +49,13 @@ If UCT was not run, the report shows **UCT: Not attempted** instead of a failure
 ## Security gate and source analysis
 
 - The security gate scans proposed code changes with [!DNL Semgrep] rules. These rules match code patterns, so they do not detect the following:
+
   - Data that flows across files.
   - Missing access-control checks on GraphQL or SOAP-only declarations.
   - A missing `ADMIN_RESOURCE`.
- 
-  The toolkit does not set up [!DNL Psalm] taint analysis, which tracks untrusted input through your code. To use it, configure [!DNL Psalm] yourself. See [[Security analysis in Psalm](https://psalm.dev/docs/security_analysis/)](https://psalm.dev/docs/security_analysis/).
+
+  The toolkit does not set up [!DNL Psalm] taint analysis, which tracks untrusted input through your code. To use it, configure [!DNL Psalm] yourself. See [Security analysis in Psalm](https://psalm.dev/docs/security_analysis/).
+
 - The gate scans the proposed files, not the surrounding project. A missing scanner, PHPCS, or PHPUnit is never counted as passed.
 - Findings that already existed on identical lines before a change are shown as pre-existing and do not block an unrelated edit. New or edited code is always checked.
 - Approval records are stored in the project. The gate rejects incomplete records but cannot prove that a human typed them. Keep agent write access away from the security gate records.
