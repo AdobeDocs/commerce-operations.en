@@ -196,7 +196,7 @@ Install UCT once before your first run and that stop disappears on later runs.
 
 For a sensitive change, run the approval command in your own terminal, as shown in the prompt, and type the full phrase `APPROVE` followed by the 12-character code it displays, for example `APPROVE 3fa9c0b17d2e`. Typing only `APPROVE` is rejected. Run `/upgrade-help approvals` for the exact steps.
 
-The toolkit reads source through a controlled reader. It does not open `auth.json`, `.env` files, `env.php`, or keys. Record backup references as a path outside the repository, or as a URI, `vault:` ID, or `ticket:` ID. Never include credentials.
+ The controlled reader blocks known credential paths, including `auth.json`, `.env` files, and `env.php`. Its exclusions do not apply to native agent tools or shell commands. Before using native file tools, use a reviewed, secret-free snapshot and verify host read exclusions. See the [toolkit security guidance](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/security-migration.md) in the Upgrade toolkit GitHub source repository. Record backup references as a path outside the repository, or as a URI, `vault:` ID, or `ticket:` ID. Never include credentials.
 
 ## Planning without live discovery
 
