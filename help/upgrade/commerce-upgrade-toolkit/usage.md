@@ -103,7 +103,7 @@ Answer the prompts for your edition and target, and review the assessment report
 
 The version is illustrative, not a recommendation for every project. Choose the version supported by your actual current version, environment, dependencies, and reviewed assessment.
 
-Review the pre-hop report and resolve blockers. Only after you approve the exact changes, run:
+Review the pre-hop report and resolve any blockers, then run the following command. When prompted, review and approve each exact change before the toolkit applies it:
 
 ```text
 /upgrade-hop-execute 2.4.8
