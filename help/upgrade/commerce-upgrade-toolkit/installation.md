@@ -246,10 +246,11 @@ Your coding agent or editor may separately request permission to run terminal co
 The following examples use the Claude Code installation:
 
 - `node .claude/scripts/assess_tools.mjs next-steps`
-- `bin/magento --version`
 - `php -v`
 
 For GitHub Copilot, use `.github/` instead of `.claude/` in the helper path.
+
+Keep `bin/magento --version` subject to per-run approval because it executes PHP from the checkout and its dependencies.
 
 If a command runs through an environment wrapper, include the wrapper when configuring its approval. For example, match `warden shell -c 'php -v'` rather than `php -v` if that is the exact command the agent runs. Leave commands that run directly on the host unwrapped.
 
