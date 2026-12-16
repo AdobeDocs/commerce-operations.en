@@ -60,7 +60,7 @@ A bare `/upgrade-hop` never rolls one phase into the next, and `/upgrade-hop-exe
 
 1. **Execute and validate.** Run `/upgrade-hop-execute`. Confirm that you have current backups, and approve each change before the toolkit makes it.
 
-   The toolkit runs tasks in dependency order, then validates each group of tasks and the completed hop.
+   Rerun `/upgrade-hop-execute` after each task until the toolkit reports that the hop is complete. The toolkit runs one runnable task per invocation in dependency order and validates each group of tasks and the completed hop.
 
 1. **Repeat if needed.**
 
