@@ -41,7 +41,7 @@ The following requirements apply to installation. Additional requirements for yo
 
 The `aio commerce upgrade tools-setup` command downloads the toolkit from npm and installs workflow files for your selected coding agent in your Commerce project. It verifies the installed version and managed-file integrity, then copies `upgrade-workflow.md` and `upgrade-runbook.md` into the project's `docs/` folder. Setup writes toolkit files but does not install UCT or modify application code, project npm dependencies, or the project npm lock file.
 
-When prompted to select an agent toolkit for your project, choose GitHub Copilot or Claude Code. The `@adobe/commerce-upgrade-toolkit` plugin provides the setup command and is the only plugin required. Do not substitute `aio commerce extensibility tools-setup`, which configures different tooling for Commerce extensibility.
+When prompted to select an agent toolkit for your project, choose [!UICONTROL GitHub Copilot] or [!UICONTROL Claude Code]. The `@adobe/commerce-upgrade-toolkit` plugin provides the setup command and is the only plugin required. Do not substitute `aio commerce extensibility tools-setup`, which configures different tooling for Commerce extensibility.
 
 | Agent | Installed files | Version marker |
 | --- | --- | --- |
@@ -52,7 +52,7 @@ Continue only after setup reports completion. A downloaded package or version ma
 
 ## Choose where to run setup
 
-Choose one setup environment below. In either environment, install Adobe I/O CLI and the toolkit plugin, then run setup and select GitHub Copilot or Claude Code. Both options copy workflow files into the same Commerce project. You do not need to install the toolkit in both places.
+Choose one setup environment below. In either environment, install Adobe I/O CLI and the toolkit plugin, then run setup and select [!UICONTROL GitHub Copilot] or [!UICONTROL Claude Code]. Both options copy workflow files into the same Commerce project. You do not need to install the toolkit in both places.
 
 For Option A, Node.js, Adobe I/O CLI, and the toolkit plugin run on your host. You do not need to install them in your Commerce container.
 
@@ -106,7 +106,7 @@ Run the following steps in your host terminal. On Windows, use WSL rather than a
    aio commerce upgrade tools-setup
    ```
 
-   Use the project's host path without symbolic links in it or its parent directories. Use `cd -P /path/to/commerce/project` to resolve a linked path before running setup. Choose **GitHub Copilot** or **Claude Code** when prompted. See [example setup output](#example-setup-output).
+   Use the project's host path without symbolic links in it or its parent directories. Use `cd -P /path/to/commerce/project` to resolve a linked path before running setup. Choose **[!UICONTROL GitHub Copilot]** or **[!UICONTROL Claude Code]** when prompted. See [example setup output](#example-setup-output).
 
 If the project's filesystem cannot provide the protected writes required by setup, use a local volume or the toolkit's [temporary Linux container fallback](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md#fallback-temporary-linux-container). On macOS, some network or external volumes do not support the required inode-based `/.vol` paths.
 
@@ -201,7 +201,7 @@ Run setup from your Commerce project root to install the workflows for your sele
    aio commerce upgrade tools-setup
    ```
 
-1. Select **GitHub Copilot** or **Claude Code** when prompted. To select an agent explicitly:
+1. Select **[!UICONTROL GitHub Copilot]** or **[!UICONTROL Claude Code]** when prompted. To select an agent explicitly:
 
    ```bash
    aio commerce upgrade tools-setup --agent "GitHub Copilot"
