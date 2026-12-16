@@ -93,7 +93,6 @@ Run the following steps in your host terminal. On Windows, use WSL rather than a
 
    ```bash
    aio plugins:install @adobe/commerce-upgrade-toolkit
-   aio commerce upgrade tools-setup --help
    ```
 
    If the plugin is already installed, update it with `aio plugins:update`, then verify the setup help. Plugin versions before 1.0.9 refuse macOS hosts.

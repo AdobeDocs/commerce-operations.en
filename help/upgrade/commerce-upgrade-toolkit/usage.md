@@ -95,10 +95,10 @@ In agent chat, begin with:
 /upgrade-hop
 ```
 
-Answer the prompts for your edition and target, and review the assessment report. Suppose you choose `2.4.8` as the target. Run `/upgrade-hop` again to build the task list, and once more to analyze:
+Answer the prompts for your edition and target, and review the assessment report. Suppose you choose `2.4.9` as the target. Run `/upgrade-hop` again to build the task list, and once more to analyze:
 
 ```text
-/upgrade-hop 2.4.8
+/upgrade-hop 2.4.9
 ```
 
 The version is illustrative, not a recommendation for every project. Choose the version supported by your actual current version, environment, dependencies, and reviewed assessment.
@@ -106,18 +106,10 @@ The version is illustrative, not a recommendation for every project. Choose the 
 Review the pre-hop report and resolve any blockers, then run the following command. When prompted, review and approve each exact change before the toolkit applies it:
 
 ```text
-/upgrade-hop-execute 2.4.8
+/upgrade-hop-execute 2.4.9
 ```
 
 The version is optional on later runs. If validation fails, keep the hop incomplete, resolve the failure, and resume through the execution gates. Do not skip ahead.
-
-To find the smallest upgrade that meets a service requirement, such as a MariaDB minimum, use:
-
-```text
-/upgrade-hop --require mariadb=10.6
-```
-
-If your release already complies, the toolkit proposes a services-only upgrade. For a compliance deadline, the report warns when the date is overdue or inside the two-business-day Adobe Commerce Cloud service-change notice.
 
 ## Use natural-language prompts
 
