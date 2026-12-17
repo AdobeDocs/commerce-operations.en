@@ -1139,6 +1139,7 @@ color: red
            - [ACP2E-5050: Viewing or saving RMA in Admin doesn't display RMA number in Action Logs report](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
         - v1.1.87 {#v1-1-87}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+           - [ACP2E-3493: Expired persistent quotes not cleared by persistent_clear_expired cron job](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
            - [ACP2E-5252: Product status changes unexpectedly when restricted Admin user saves store view changes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)
            - [ACP2E-5375: Database deadlock or "trigger already exists" error on concurrent subscription updates](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)
            - [ACP2E-5240: Inventory reservations not cleared after error during order placement](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)
