@@ -1140,6 +1140,8 @@ color: red
         - v1.1.87 {#v1-1-87}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
            - [ACP2E-5375: Database deadlock or "trigger already exists" error on concurrent subscription updates](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)
+           - [ACP2E-5240: Inventory reservations not cleared after error during order placement](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)
+           - [ACP2E-5441: GraphQL product prices returned without tax when catalog and shipping prices display Including Tax](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)
            - [ACP2E-5532: Slow GraphQL cart operations with many customer segments and segment-based cart price rules](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)
            - [ACP2E-5477: Lock wait timeout when updating a Shared Catalog while category permissions are processed concurrently](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)
            - [ACP2E-5547: Catalog price rule reduces product price to zero when attribute is empty for Store View](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)
