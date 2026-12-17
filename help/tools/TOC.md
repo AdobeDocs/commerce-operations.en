@@ -1140,6 +1140,11 @@ color: red
         - v1.1.87 {#v1-1-87}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
            - [ACP2E-5240: Inventory reservations not cleared after error during order placement](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)
+           - [ACP2E-5441: GraphQL product prices returned without tax when catalog and shipping prices display Including Tax](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)
+           - [ACP2E-5532: Slow GraphQL cart operations with many customer segments and segment-based cart price rules](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)
+           - [ACP2E-5477: Lock wait timeout when updating a Shared Catalog while category permissions are processed concurrently](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)
+           - [ACP2E-5547: Catalog price rule reduces product price to zero when attribute is empty for Store View](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)
+           - [ACP2E-5167: Customer Grid indexer triggers full reindex on deployment when configuration is unchanged](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)
            - [AC-15054: Products not assigned to the current website can be added to cart and purchased](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)
            - [ACP2E-5367: Full Page Cache fragmentation for guest visitors matching a Customer Segment](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
            - [ACP2E-5346: UpdateCustomerV2 mutation response time increases with customer address count](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
