@@ -64,7 +64,7 @@ QPT v1.1.87 includes the following patches:
 
 1. **AC-17867**: Fixes the issue where legacy [!DNL Redis], [!DNL Valkey], file, and L1/L2 cache configurations stop working after upgrading to Adobe Commerce 2.4.9.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)**: Fixes the issue where the [!DNL Customer Grid] indexer is invalidated during deployment even when its configuration hasn't changed, triggering an unnecessary full reindex.
-1. **ACP2E-5252**: Fixes the issue where saving a product for a specific store view as an Admin user with limited permissions can disable the product, even though its status is configured at the global scope and wasn't changed.
+1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)**: Fixes the issue where saving a product for a specific store view as an Admin user with limited permissions can disable the product, even though its status is configured at the **[!UICONTROL Global]** scope and wasn't changed.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: Fixes the issue where adding a product to the cart is slow for customers using Shared Catalogs, particularly in stores with large product catalogs or many Shared Catalog assignments.
 1. **ACP2E-5278**: Fixes the issue where exporting large datasets for [!DNL Advanced Reporting] fails.
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)**: Fixes the issue where concurrent updates to subscriptions for the same database table can fail with a database deadlock or a "trigger already exists" error.
@@ -77,7 +77,6 @@ QPT v1.1.87 includes the following patches:
 1. **ACP2E-5326**: Fixes the issue where reverting a parent category's URL key to its default value for a store view leaves subcategory URL paths overridden, even when they match the values used for all store views, unless a subcategory has its own URL key override.
 1. **ACP2E-5411**: Fixes the issue where a company user's active access tokens are unexpectedly revoked when they save their account information.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)**: Fixes the issue where GraphQL product prices are returned without tax when **[!UICONTROL Display Product Prices in Catalog]** and **[!UICONTROL Display Shipping Amount]** are both set to `Including Tax`.
-1. **ACP2E-5457**: Fixes the issue where customers can't complete checkout for products when **[!UICONTROL Manage Stock]** is disabled during concurrent order processing.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)**: Fixes the issue where updating a Shared Catalog can result in a lock wait timeout while category permissions are processed concurrently.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: Fixes the issue where customers can't complete checkout for products when **[!UICONTROL Manage Stock]** is disabled during concurrent order processing.
 1. **ACP2E-5496**: Fixes the issue where checkout displays the original shipping rate instead of the negotiated $0.00 shipping amount in the order summary for a negotiable quote.
