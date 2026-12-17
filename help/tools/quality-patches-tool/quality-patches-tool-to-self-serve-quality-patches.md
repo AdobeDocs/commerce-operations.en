@@ -22,19 +22,25 @@ level_v2:
 ---
 # [!DNL Quality Patches Tool]: A self-service tool for quality patches
 
-[!DNL Quality Patches Tool] allows you to apply, revert, and view general information about quality patches available for your installed version of Adobe Commerce (both on-premises and on cloud infrastructure) or Magento Open Source.
+[!DNL Quality Patches Tool] allows you to find, apply, revert, and review quality patches available for your installed version of Adobe Commerce (on-premises or cloud infrastructure) or Magento Open Source.
 
-The tool provides faster self-service issue resolution, allowing you to easily apply patches suggested by Adobe Commerce Support for issues you might experience with Adobe Commerce.
+The tool enables faster self-service issue resolution by helping you apply patches suggested by Adobe Commerce Support for issues that affect your installation.
+
+QPT complements the regular Adobe Commerce release cycle. It distributes a focused set of fixes selected for broad impact across the merchant base outside of scheduled product releases.
+
+Individual bug fixes might not be available through QPT. The tool is intended for targeted issue resolution, not ongoing maintenance. For a long-term quality fix strategy, upgrade to the latest supported version of Adobe Commerce.
+
+QPT patches address quality issues and do not replace required security updates. Before applying a patch, keep your installation current with the applicable security patch release and follow the [Adobe Commerce security patching policy](/help/release/security-patching-policy.md).
 
 >[!NOTE]
 >
->You should use the tool to pull in necessary quality fixes as needed on a case-by-case basis only and not as a long-term approach to maintaining Adobe Commerce and Magento Open Source code. Upgrading to the latest version of Adobe Commerce or Magento Open Source is still the best method for resolving quality issues and should be prioritized.
+>Use QPT to address specific quality issues on a case-by-case basis. Prioritize upgrading to the latest supported version of Adobe Commerce or Magento Open Source to resolve quality issues and maintain your installation.
 
 ## Get and use the [!DNL Quality Patches Tool]
 
-The tool is available as a composer package. For Adobe Commerce on cloud infrastructure, the package is included in the ECE-Tools package.
+The tool is available as a Composer package. For Adobe Commerce on cloud infrastructure, the package is included in the ECE-Tools package.
 
-Having installed the tool, you can check for available patches and apply or revert them at any time.
+After installing the tool, you can check for available patches and apply or revert them as needed.
 
 ## Related reading
 
@@ -42,3 +48,4 @@ Having installed the tool, you can check for available patches and apply or reve
 * Quality Patches Tool release notes {#quality-patches-tool-release-notes}
   * [Quality Patches Tool v1.0.3-1.0.26 release notes](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [Quality Patches Tool v1.1.0-1.1.X release notes](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+  * [[!DNL Quality Patches Tool]: Search for patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
