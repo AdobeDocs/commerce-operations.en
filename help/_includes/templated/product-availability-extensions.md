@@ -30,7 +30,7 @@
       </tr>
       <tr>
           <td>Adobe Commerce Admin UI SDK</td>
-          <td>5.2.0</td>
+          <td>5.2.1</td>
           <td>2.0+</td>
           <td>1.3+</td>
           <td>1.3+</td>
@@ -95,9 +95,9 @@
       </tr>
       <tr>
           <td>AI Product Discovery</td>
-          <td>2.1.3</td>
-          <td>2.1.3</td>
-          <td>2.1.3</td>
+          <td>2.1.4</td>
+          <td>2.1.4</td>
+          <td>2.1.4</td>
           <td>not supported</td>
           <td>not supported</td>
           <td>not supported</td>
