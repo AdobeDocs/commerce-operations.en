@@ -2,8 +2,132 @@
 title: What's new
 description: This page contains the changes made in the last 60 days. Minor updates,
   such as copy editing, are excluded from this list.
-updated: Tue Dec 15 21:22:57 2026
+updated: Fri Dec 18 15:07:46 2026
 entries:
+- description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-5252:
+    Product status changes unexpectedly when restricted Admin user saves store view
+    changes](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-17'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2414
+  merge_commit: c368e23a22977924c8a32391882b0b3696738c4f
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-5375:
+    Database deadlock or "trigger already exists" error on concurrent subscription
+    updates](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-17'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2421
+  merge_commit: d88a5d0834d1f62017209be6916e20faf5726e49
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-5390:
+    Category URL management issues with URL Key changes and moving categories in stores
+    with many URL rewrites](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-17'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2423
+  merge_commit: f50b7fd6ae72abfaca1e9a7d6cce7f4dbd90fcc7
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-3493:
+    Expired persistent quotes not cleared by persistent_clear_expired cron job](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-17'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2435
+  merge_commit: 638a3cef7b3bbc02a85569069ac49ce244d7f079
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-5240:
+    Inventory reservations not cleared after error during order placement](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-17'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2438
+  merge_commit: 4f08c322ea020541cf5b366eaf06b2e6dcd42b8b
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: Added [Commerce Upgrade Toolkit](https://experienceleague.adobe.com/en/docs/commerce-operations/upgrade-guide/commerce-upgrade-toolkit/overview)
+    documentation, including installation, usage, troubleshooting, and known limitations.
+  versions: ''
+  type: new-topic
+  date: '2026-12-16'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2366
+  merge_commit: 3ec942aef40568f11ec5d8558052744ab1edba99
+  contributor: glo32232_adobe
+  labels:
+  - new-topic
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-5441:
+    GraphQL product prices returned without tax when catalog and shipping prices display
+    Including Tax](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-16'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2426
+  merge_commit: c9b745fc8300ea1aa447b7d27f5aae84296cacd3
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-5477:
+    Lock wait timeout when updating a Shared Catalog while category permissions are
+    processed concurrently](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-16'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2428
+  merge_commit: 9673dc70a4962cc49272a4c4e476a9882ca7b47a
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+- description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-5532:
+    Slow GraphQL cart operations with many customer segments and segment-based cart
+    price rules](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-16'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2434
+  merge_commit: b19cfe94aba33ace535b9182a66b36c5e2660834
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
+- description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-5547:
+    Catalog price rule reduces product price to zero when attribute is empty for Store
+    View](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547).'
+  versions: ''
+  type: new-topic, qpt
+  date: '2026-12-16'
+  link: enterprise:Adobe-Enterprise-Docs/commerce-operations.en/pull/2436
+  merge_commit: fb804c172255579761a20d8513d5ee40fa376271
+  contributor: barnato_adobe
+  labels:
+  - new-topic
+  - qpt
+  - ai-reviewed
 - description: 'Added detailed description of the QPT 1.1.87 fix for [ACP2E-5167:
     Customer Grid indexer triggers full reindex on deployment when configuration is
     unchanged](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167).'
