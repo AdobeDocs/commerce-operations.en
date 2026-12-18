@@ -37,9 +37,7 @@ The ACSD-50949 patch fixes the issue where the price filter in advanced search d
 
 * Adobe Commerce (all deployment methods) 2.4.2 - 2.4.6-p1
 
->[!NOTE]
->
->The patch might become applicable to other versions with new [!DNL Quality Patches Tool] releases. To check if the patch is compatible with your Adobe Commerce version, update the `magento/quality-patches` package to the latest version and check the compatibility on the [[!DNL Quality Patches Tool]: Search for patches page](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html). Please note that the issue is scheduled to be fixed in Adobe Commerce 2.4.7.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Issue
 
