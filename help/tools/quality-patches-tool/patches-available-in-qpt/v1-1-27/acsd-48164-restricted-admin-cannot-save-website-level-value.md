@@ -20,6 +20,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+last-update: 2026-12-18
 ---
 # ACSD-48164: restricted admin cannot save website-level value
 
@@ -35,9 +36,7 @@ The ACSD-48164 patch fixes the issue where a restricted admin cannot save a webs
 
 * Adobe Commerce (all deployment methods) 2.3.7 - 2.4.6
 
->[!NOTE]
->
->The patch might become applicable to other versions with new [!DNL Quality Patches Tool] releases. To check if the patch is compatible with your Adobe Commerce version, update the `magento/quality-patches` package to the latest version and check the compatibility on the [[!DNL Quality Patches Tool]: Search for patches page](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html). Use the patch ID as a search keyword to locate the patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Issue
 

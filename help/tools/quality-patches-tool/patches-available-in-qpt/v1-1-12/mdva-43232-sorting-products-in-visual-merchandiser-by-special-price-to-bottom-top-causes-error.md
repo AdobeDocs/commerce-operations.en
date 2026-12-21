@@ -28,6 +28,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+last-update: 2026-08-19
 ---
 # MDVA-43232: Sorting products in visual merchandiser by Special Price to Top (or Bottom) causes an error
 
@@ -43,9 +44,7 @@ The MDVA-43232 patch fixes the issue where sorting products in visual merchandis
 
 * Adobe Commerce (all deployment methods) 2.3.4 - 2.4.3
 
->[!NOTE]
->
->The patch might become applicable to other versions with new Quality Patches Tool releases. To check if the patch is compatible with your Adobe Commerce version, update the `magento/quality-patches` package to the latest version and check the compatibility on the [[!DNL Quality Patches Tool]: Search for patches page](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Use the patch ID as a search keyword to locate the patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Issue
 
