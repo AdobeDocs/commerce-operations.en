@@ -5,6 +5,7 @@ feature: Categories, Page Builder, Products
 role: Admin
 exl-id: 5bceddfa-5fbf-4ebe-a233-de7720764849
 type: Troubleshooting
+last-update: 2026-12-18
 ---
 # ACSD-49628: [!DNL Page Builder] CORS errors prevent product save
 

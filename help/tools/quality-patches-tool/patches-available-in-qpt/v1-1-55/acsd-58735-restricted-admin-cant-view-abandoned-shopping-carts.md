@@ -26,6 +26,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+last-update: 2026-12-18
 ---
 # ACSD-58735: Restricted admin can’t view abandoned shopping carts on customer account  for associated website
 
