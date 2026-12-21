@@ -34,6 +34,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+last-update: 2026-08-19
 ---
 # MDVA-38447: "Not visible individually" configurable child products are returned in GraphQL response and slow MySQL query
 
