@@ -24,6 +24,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+last-update: 2026-08-19
 ---
 # MDVA-40399: Partial invoices for same order can't be created simultaneously via API
 
