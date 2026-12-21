@@ -34,9 +34,7 @@ The ACSD-60303 patch fixes the issue where an order from Admin cannot be placed 
 
 * Adobe Commerce (all deployment methods) 2.4.4-p9 - 2.4.4-p10, 2.4.5-p8 - 2.4.5-p9, 2.4.6-p6 - 2.4.6-p7
 
->[!NOTE]
->
->The patch might become applicable to other versions with new [!DNL Quality Patches Tool] releases. To check if the patch is compatible with your Adobe Commerce version, update the `magento/quality-patches` package to the latest version and check the compatibility on the [[!DNL Quality Patches Tool]: Search for patches page](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html). Use the patch ID as a search keyword to locate the patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Issue
 
