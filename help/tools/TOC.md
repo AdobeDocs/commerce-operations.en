@@ -1140,6 +1140,7 @@ color: red
         - v1.1.87 {#v1-1-87}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
            - [ACP2E-5496: Checkout shows original shipping rate instead of negotiated $0.00 for negotiable quote](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
+           - [ACP2E-5498: GraphQL address requests rejected without telephone number when Show Telephone is Optional](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
            - [ACP2E-5390: Category URL management issues with URL Key changes and moving categories in stores with many URL rewrites](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
            - [ACP2E-3493: Expired persistent quotes not cleared by persistent_clear_expired cron job](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
            - [ACP2E-5252: Product status changes unexpectedly when restricted Admin user saves store view changes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)

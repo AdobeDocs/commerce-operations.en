@@ -64,7 +64,7 @@ class ConsolidatedWhatsnew
       raise Error, 'Feedback input and output paths must be different'
     end
 
-    blocks = File.read(input_path).lines.map(&:chomp).slice_before { |line| line.start_with?('## ') }.to_a
+    blocks = File.read(input_path, encoding: 'UTF-8').lines.map(&:chomp).slice_before { |line| line.start_with?('## ') }.to_a
     preamble = (blocks.shift || []).reject { |line| line.strip.empty? }
     expected_preamble = blocks.empty? ? [TITLE, EMPTY_MESSAGE] : [TITLE, INTRO]
     unless preamble == expected_preamble

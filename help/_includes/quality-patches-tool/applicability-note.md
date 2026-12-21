@@ -1,3 +1,3 @@
 >[!NOTE]
 >
->The patch might become applicable to other versions with new Quality Patches Tool releases. To check if the patch is compatible with your Adobe Commerce version, update the `magento/quality-patches` package to the latest version and check the compatibility on the [[!DNL Quality Patches Tool]: Search for patches page](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Use the patch ID as a search keyword to locate the patch.
+>Patch applicability can change with newer [!DNL Quality Patches Tool] releases. Before applying this patch, update the `magento/quality-patches` package to the latest available version and check compatibility on the [[!DNL Quality Patches Tool]: Search for patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) page. Use the patch ID as a search keyword to confirm the latest applicable versions and whether this patch has been replaced.

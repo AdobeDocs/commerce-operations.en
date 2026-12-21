@@ -5,6 +5,7 @@ feature: GraphQL, Page Builder, Products
 role: Admin, Developer
 type: Troubleshooting
 exl-id: 3aee28e1-1293-42d0-a62c-5021e8f75518
+last-update: 2026-12-18
 ---
 # ACSD-65750: [!DNL GraphQL] "route" query returns products out of order in [!DNL Page Builder] Products content type
 
