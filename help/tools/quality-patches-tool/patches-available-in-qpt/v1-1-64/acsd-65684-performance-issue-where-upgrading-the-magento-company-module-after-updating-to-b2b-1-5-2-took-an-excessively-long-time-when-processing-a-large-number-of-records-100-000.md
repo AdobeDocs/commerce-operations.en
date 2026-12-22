@@ -22,7 +22,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-last-update: 2026-12-18
+last-update: 2026-12-21
 ---
 # ACSD-65684: Upgrading `Magento_Company` in [!DNL B2B] 1.5.2 is slow with over 100,000 records in `company_structure`
 
