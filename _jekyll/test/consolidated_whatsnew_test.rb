@@ -356,8 +356,9 @@ class ConsolidatedWhatsnewTest < Minitest::Test
     assert_includes error.message, 'fetcher is required'
   end
 
-  def test_feedback_rake_entry_point_does_not_fetch_or_regenerate_input
-    source = feedback_input(project_section('Guide', [ROW.sub('Technical', 'Feedback')]))
+  def test_feedback_rake_entry_point_preserves_utf8_under_ascii_default_without_fetching_or_regenerating
+    row = ROW.sub('documentation', "Hyv\u00E4 documentation").sub('Technical', 'Feedback')
+    source = feedback_input(project_section('Guide', [row]))
     File.write(@input, source)
     script = <<~'RUBY'
       load 'Rakefile'
@@ -369,11 +370,11 @@ class ConsolidatedWhatsnewTest < Minitest::Test
       end
       Rake::Task[:whatsnew_feedback].invoke
     RUBY
-    stdout, stderr, status = Open3.capture3('bundle', 'exec', 'ruby', '-rrake', '-e', script, @input, @output,
+    stdout, stderr, status = Open3.capture3('bundle', 'exec', 'ruby', '-EUS-ASCII', '-rrake', '-e', script, @input, @output,
                                            chdir: File.expand_path('..', __dir__))
     assert status.success?, "#{stdout}\n#{stderr}"
     assert_includes stdout, @output
-    assert_includes File.read(@output), ROW.sub('Technical', 'Feedback')
+    assert_includes File.read(@output, encoding: 'UTF-8'), row
     assert_equal source, File.read(@input)
   end
 end

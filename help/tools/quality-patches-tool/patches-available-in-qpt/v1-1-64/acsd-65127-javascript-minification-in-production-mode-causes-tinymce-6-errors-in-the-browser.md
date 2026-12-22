@@ -24,6 +24,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+last-update: 2026-12-21
 ---
 # ACSD-65127: JavaScript minification in production mode causes [!DNL TinyMCE] 6 errors in the browser
 
@@ -39,9 +40,7 @@ The ACSD-65127 patch fixes the issue where enabling JavaScript minification in p
 
 * Adobe Commerce (all deployment methods) 2.4.4 - 2.4.7-p5
 
->[!NOTE]
->
->The patch might become applicable to other versions with new [!DNL Quality Patches Tool] releases. To check if the patch is compatible with your Adobe Commerce version, update the `magento/quality-patches` package to the latest version and check the compatibility on the [[!DNL Quality Patches Tool]: Search for patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) page. Use the patch ID as a search keyword to locate the patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Issue
 
