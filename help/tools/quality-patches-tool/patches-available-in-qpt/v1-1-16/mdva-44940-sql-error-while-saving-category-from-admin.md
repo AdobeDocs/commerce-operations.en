@@ -26,6 +26,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+last-update: 2026-12-21
 ---
 # MDVA-44940: SQL error while saving category from admin
 
@@ -41,9 +42,7 @@ The MDVA-44940 patch fixes the issue where an SQL error occurs while saving a ca
 
 * Adobe Commerce (all deployment methods) 2.4.3 - 2.4.4
 
->[!NOTE]
->
->The patch might become applicable to other versions with new Quality Patches Tool releases. To check if the patch is compatible with your Adobe Commerce version, update the `magento/quality-patches` package to the latest version and check the compatibility on the [[!DNL Quality Patches Tool]: Search for patches page](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Use the patch ID as a search keyword to locate the patch.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Issue
 
