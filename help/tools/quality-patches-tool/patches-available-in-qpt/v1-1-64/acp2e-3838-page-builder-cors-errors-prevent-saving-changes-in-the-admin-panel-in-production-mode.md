@@ -5,7 +5,7 @@ feature: Page Builder, Page Content, Admin Workspace
 role: Admin, Developer
 exl-id: 0d590c0e-e21c-4553-a0a3-9332e22796f3
 type: Troubleshooting
-last-update: 2026-12-18
+last-update: 2026-12-21
 ---
 # ACP2E-3838: [!DNL Page Builder] CORS errors prevent saving changes in the admin panel in production mode
 

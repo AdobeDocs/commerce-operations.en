@@ -1140,6 +1140,12 @@ color: red
         - v1.1.87 {#v1-1-87}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
            - [ACP2E-5522: GraphQL updateCustomerV2 mutation doesn't save custom attributes on non-default websites with X-Adobe-Company header](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)
+           - [ACP2E-5550: Configurable product variants miss matching catalog price rule discounts when rules have equal priorities](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)
+           - [ACP2E-5326: Subcategory URL paths remain overridden after resetting parent category [!UICONTROL URL Key] to [!UICONTROL Use Default Value]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
+           - [AC-17867: Legacy cache backward compatibility with Symfony L2 cache](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
+           - [ACP2E-5411: Customer access tokens revoked when saving account information when company is enabled](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
+           - [ACP2E-5278: Unable to export large datasets from Advanced Reporting](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
+           - [ACP2E-5496: Checkout shows original shipping rate instead of negotiated $0.00 for negotiable quote](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
            - [ACP2E-5498: GraphQL address requests rejected without telephone number when Show Telephone is Optional](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
            - [ACP2E-5390: Category URL management issues with URL Key changes and moving categories in stores with many URL rewrites](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
            - [ACP2E-3493: Expired persistent quotes not cleared by persistent_clear_expired cron job](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
