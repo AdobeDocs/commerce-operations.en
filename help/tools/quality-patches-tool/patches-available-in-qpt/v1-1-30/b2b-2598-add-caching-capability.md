@@ -41,7 +41,7 @@ topic_v2:
 industry_v2:
   - id: aad1e361-483a-40cf-9a88-144325515074
     internal-label: Retail
-last-update: 2026-12-18
+last-update: 2026-12-21
 ---
 # B2B-2598: Adds caching capability to `storeConfig`, `currency`, `country`, `countries`, and `availableStores` GraphQl queries
 
