@@ -19,6 +19,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+last-update: 2026-12-21
 ---
 # ACSD-48313: **[!UICONTROL configurable_variations]** column not parsed if attribute value contains comma
 

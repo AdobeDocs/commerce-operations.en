@@ -80,7 +80,7 @@ The task matches `Feedback` as a complete, comma-separated Type value, ignoring 
 
 Matching rows, duplicates, plain-text project headings, source sentences when present, and project and row order remain unchanged. Projects with no matching entries are omitted. If nothing matches, the output contains one overall no-feedback message.
 
-The input must already exist. Run `bundle exec rake whatsnew_consolidated` separately when you want to refresh it. The feedback task does not fetch remote content, read project configuration, or regenerate its input.
+The input must already exist and use UTF-8 encoding. The task reads it explicitly as UTF-8, regardless of Ruby's default encoding. Run `bundle exec rake whatsnew_consolidated` separately when you want to refresh it. The feedback task does not fetch remote content, read project configuration, or regenerate its input.
 
 Missing or malformed input fails the task without replacing an existing filtered include. The input file is never modified, and the filtered output is published atomically.
 

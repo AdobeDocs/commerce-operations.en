@@ -5,6 +5,7 @@ feature: Page Builder
 role: Admin, Developer
 exl-id: 48a7fc36-e98a-4a4e-bed3-248d7d73f6cb
 type: Troubleshooting
+last-update: 2026-12-21
 ---
 # ACSD-52041: Page Builder rendering doesn't release locks
 

@@ -5,6 +5,7 @@ feature: Page Builder
 role: Admin, Developer
 exl-id: 3d1167d2-0a75-48ac-bc31-5bbd3c4a409e
 type: Troubleshooting
+last-update: 2026-12-21
 ---
 # ACSD-59514: Forms in Admin with [!DNL Page Builder] throw error in browser console
 

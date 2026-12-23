@@ -5,6 +5,7 @@ feature: Page Builder, Page Content
 role: Admin
 exl-id: 03fc2865-04b6-4330-b80c-8d694baa8c88
 type: Troubleshooting
+last-update: 2026-12-21
 ---
 # ACSD-51379: Changes to page's text content via [!DNL Page Builder] aren't saved
 

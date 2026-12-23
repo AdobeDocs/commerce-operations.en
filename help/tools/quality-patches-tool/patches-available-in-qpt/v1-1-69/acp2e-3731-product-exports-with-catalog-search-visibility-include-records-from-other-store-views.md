@@ -19,6 +19,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
+last-update: 2026-12-21
 ---
 # ACP2E-3731: Product exports with [!UICONTROL Catalog, Search] visibility include records from other store views
 
