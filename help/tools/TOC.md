@@ -1139,6 +1139,7 @@ color: red
            - [ACP2E-5050: Viewing or saving RMA in Admin doesn't display RMA number in Action Logs report](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
         - v1.1.87 {#v1-1-87}
            - [Overview: [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+           - [AC-17867: Legacy cache backward compatibility with Symfony L2 cache](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
            - [ACP2E-5411: Customer access tokens revoked when saving account information when company is enabled](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
            - [ACP2E-5278: Unable to export large datasets from Advanced Reporting](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
            - [ACP2E-5496: Checkout shows original shipping rate instead of negotiated $0.00 for negotiable quote](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
